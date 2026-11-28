@@ -1,24 +1,24 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 28/11/2026 20:10 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 28/11/2026 20:20 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 19 | 317 |
-| 📩 Enviados a tu Telegram | 6 | 97 |
+| 🔎 Clips revisados por la IA | 29 | 327 |
+| 📩 Enviados a tu Telegram | 10 | 101 |
 | ✅ Aprobados | 4 | 24 |
 | ❌ Descartados | 0 | 13 |
 | 🚀 Enviados a publicar | 4 | 22 |
 
-**Pendientes de revisar en Telegram:** 12
+**Pendientes de revisar en Telegram:** 13
 
 ## Últimas rondas automáticas
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-11-28 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46184123709) |
+| ✅ | 2026-11-28 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46184123709) |
 | ✅ | 2026-11-28 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46162860122) |
 | ✅ | 2026-11-28 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46142560228) |
 | ✅ | 2026-11-28 08:01 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46123818929) |
@@ -29,6 +29,10 @@ _Actualizado: 28/11/2026 20:10 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-11-28 20:15 | marinaifx | ¡Marinaifx confiesa su amor por Epona! 🐴 | 9/10 | 470 | ⏳ pendiente |
+| 2026-11-28 20:15 | Staryuuki | ¡Staryuuki alucina con esto en GTA! 🚗 | 9/10 | 429 | ⏳ pendiente |
+| 2026-11-28 20:15 | polispol1 | ¡Momentos de tensión para Polispol! 😨 | 8/10 | 336 | ⏳ pendiente |
+| 2026-11-28 20:15 | marinaifx | Marinaifx contra los búlgaros 🇪🇸 | 7/10 | 321 | ⏳ pendiente |
 | 2026-11-28 16:03 | Peereira7 | Peereira7 y su consejo para emprendedores ⚡ | 8/10 | 325 | ⏳ pendiente |
 | 2026-11-28 12:06 | marinaifx | El momento más traumático de @marinaifx en Sevilla 😂 | 8/10 | 389 | ⏳ pendiente |
 | 2026-11-28 12:06 | VEGETTA777 | La cruda realidad de @VEGETTA777 en GTA VI 💸 | 9/10 | 500 | ⏳ pendiente |
@@ -40,10 +44,6 @@ _Actualizado: 28/11/2026 20:10 UTC · se actualiza solo cada pocos minutos_
 | 2026-11-27 16:06 | IlloJuan | IlloJuan no puede con esta canción en GTA VI 😂 | 10/10 | 334 | 🚀 publicado |
 | 2026-11-27 12:10 | jennsanli | El momento más romántico de @jennsanli en GTA VI 😂 | 9/10 | 490 | ⏳ pendiente |
 | 2026-11-27 12:10 | IlloJuan | La reacción de @IlloJuan a la física de GTA VI 💀 | 9/10 | 382 | ⏳ pendiente |
-| 2026-11-27 12:10 | aldo_geo | @aldo_geo sufriendo con el tutorial de GTA VI 🤣 | 7/10 | 490 | ⏳ pendiente |
-| 2026-11-27 08:04 | Rubius | El fail más físico de Rubius en GTA 🚀 | 10/10 | 394 | ⏳ pendiente |
-| 2026-11-27 08:04 | juansguarnizo | JuanSGuarnizo y su peor inversión en GTA 💸 | 9/10 | 465 | 🚀 publicado |
-| 2026-11-27 08:04 | DjMaRiiO | DjMaRiiO pierde los papeles con los NPCs 😡 | 8/10 | 590 | ⏳ pendiente |
 
 ## Configuración actual
 
