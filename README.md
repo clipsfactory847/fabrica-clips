@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 29/11/2026 08:08 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 29/11/2026 08:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 29 | 300 |
-| 📩 Enviados a tu Telegram | 13 | 102 |
+| 🔎 Clips revisados por la IA | 33 | 304 |
+| 📩 Enviados a tu Telegram | 15 | 104 |
 | ✅ Aprobados | 0 | 24 |
 | ❌ Descartados | 0 | 13 |
 | 🚀 Enviados a publicar | 0 | 22 |
@@ -18,7 +18,7 @@ _Actualizado: 29/11/2026 08:08 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-11-29 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46240592700) |
+| ✅ | 2026-11-29 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46240592700) |
 | ✅ | 2026-11-29 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46222892468) |
 | ✅ | 2026-11-29 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46204317950) |
 | ✅ | 2026-11-28 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46184123709) |
@@ -29,6 +29,8 @@ _Actualizado: 29/11/2026 08:08 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-11-29 08:09 | Rubius | ¡RUBIUS SALVA A UN ALIEN EN GTA VI! 👽 | 9/10 | 413 | ⏳ pendiente |
+| 2026-11-29 08:09 | Carola | ¡EL TIMING DE CAROLA ES INCREÍBLE! ⛽ | 8/10 | 441 | ⏳ pendiente |
 | 2026-11-29 04:06 | Rubius | ¡EL PERSONAJE MÁS RARO DE GTA VI! 💀 / Rubius | 10/10 | 922 | ⏳ pendiente |
 | 2026-11-29 04:06 | DjMaRiiO | ¡LA BROMA QUE DESESPERA A DJMARIIO! 😂 / GTA VI | 9/10 | 460 | ⏳ pendiente |
 | 2026-11-29 04:06 | Staryuuki | ¡EL FAIL MÁS TONTO DE STARYUUKI! 🤦‍♀️ / GTA VI | 7/10 | 463 | ⏳ pendiente |
@@ -42,8 +44,6 @@ _Actualizado: 29/11/2026 08:08 UTC · se actualiza solo cada pocos minutos_
 | 2026-11-28 16:03 | Peereira7 | Peereira7 y su consejo para emprendedores ⚡ | 8/10 | 325 | ⏳ pendiente |
 | 2026-11-28 12:06 | marinaifx | El momento más traumático de @marinaifx en Sevilla 😂 | 8/10 | 389 | ⏳ pendiente |
 | 2026-11-28 12:06 | VEGETTA777 | La cruda realidad de @VEGETTA777 en GTA VI 💸 | 9/10 | 500 | ⏳ pendiente |
-| 2026-11-28 08:06 | DjMaRiiO | ¡DjMaRiiO se vuelve LOCO por un coche en GTA VI! 🚗 | 9/10 | 522 | ⏳ pendiente |
-| 2026-11-28 04:03 | juansguarnizo | La confusión más loca de Juansguarnizo 😂 | 9/10 | 341 | ⏳ pendiente |
 
 ## Configuración actual
 
