@@ -1,6 +1,6 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 29/11/2026 11:20 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 29/11/2026 11:31 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
@@ -8,11 +8,11 @@ _Actualizado: 29/11/2026 11:20 UTC · se actualiza solo cada pocos minutos_
 |---|---|---|
 | 🔎 Clips revisados por la IA | 33 | 300 |
 | 📩 Enviados a tu Telegram | 15 | 104 |
-| ✅ Aprobados | 0 | 24 |
-| ❌ Descartados | 0 | 13 |
-| 🚀 Enviados a publicar | 0 | 22 |
+| ✅ Aprobados | 3 | 27 |
+| ❌ Descartados | 4 | 17 |
+| 🚀 Enviados a publicar | 3 | 25 |
 
-**Pendientes de revisar en Telegram:** 15
+**Pendientes de revisar en Telegram:** 8
 
 ## Últimas rondas automáticas
 
@@ -29,14 +29,14 @@ _Actualizado: 29/11/2026 11:20 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
-| 2026-11-29 08:09 | Rubius | ¡RUBIUS SALVA A UN ALIEN EN GTA VI! 👽 | 9/10 | 413 | ⏳ pendiente |
+| 2026-11-29 08:09 | Rubius | ¡RUBIUS SALVA A UN ALIEN EN GTA VI! 👽 | 9/10 | 413 | 🚀 publicado |
 | 2026-11-29 08:09 | Carola | ¡EL TIMING DE CAROLA ES INCREÍBLE! ⛽ | 8/10 | 441 | ⏳ pendiente |
-| 2026-11-29 04:06 | Rubius | ¡EL PERSONAJE MÁS RARO DE GTA VI! 💀 / Rubius | 10/10 | 922 | ⏳ pendiente |
-| 2026-11-29 04:06 | DjMaRiiO | ¡LA BROMA QUE DESESPERA A DJMARIIO! 😂 / GTA VI | 9/10 | 460 | ⏳ pendiente |
-| 2026-11-29 04:06 | Staryuuki | ¡EL FAIL MÁS TONTO DE STARYUUKI! 🤦‍♀️ / GTA VI | 7/10 | 463 | ⏳ pendiente |
-| 2026-11-29 00:08 | Peereira7 | La troleada de Peereira7 que nadie vio venir 😂 | 8/10 | 675 | ⏳ pendiente |
-| 2026-11-29 00:08 | paache_ | La confesión más incómoda de paache_ con su jefa 😳 | 8/10 | 630 | ⏳ pendiente |
-| 2026-11-29 00:08 | Staryuuki | Staryuuki paga un taxi para avanzar un metro en GTA 😂 | 8/10 | 463 | ⏳ pendiente |
+| 2026-11-29 04:06 | Rubius | ¡EL PERSONAJE MÁS RARO DE GTA VI! 💀 / Rubius | 10/10 | 922 | ❌ descartado |
+| 2026-11-29 04:06 | DjMaRiiO | ¡LA BROMA QUE DESESPERA A DJMARIIO! 😂 / GTA VI | 9/10 | 460 | 🚀 publicado |
+| 2026-11-29 04:06 | Staryuuki | ¡EL FAIL MÁS TONTO DE STARYUUKI! 🤦‍♀️ / GTA VI | 7/10 | 463 | ❌ descartado |
+| 2026-11-29 00:08 | Peereira7 | La troleada de Peereira7 que nadie vio venir 😂 | 8/10 | 675 | ❌ descartado |
+| 2026-11-29 00:08 | paache_ | La confesión más incómoda de paache_ con su jefa 😳 | 8/10 | 630 | 🚀 publicado |
+| 2026-11-29 00:08 | Staryuuki | Staryuuki paga un taxi para avanzar un metro en GTA 😂 | 8/10 | 463 | ❌ descartado |
 | 2026-11-28 20:15 | marinaifx | ¡Marinaifx confiesa su amor por Epona! 🐴 | 9/10 | 470 | ⏳ pendiente |
 | 2026-11-28 20:15 | Staryuuki | ¡Staryuuki alucina con esto en GTA! 🚗 | 9/10 | 429 | ⏳ pendiente |
 | 2026-11-28 20:15 | polispol1 | ¡Momentos de tensión para Polispol! 😨 | 8/10 | 336 | ⏳ pendiente |
