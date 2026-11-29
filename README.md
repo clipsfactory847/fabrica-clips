@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 29/11/2026 16:03 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 29/11/2026 16:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 29 | 297 |
-| 📩 Enviados a tu Telegram | 13 | 104 |
+| 🔎 Clips revisados por la IA | 35 | 303 |
+| 📩 Enviados a tu Telegram | 16 | 107 |
 | ✅ Aprobados | 3 | 26 |
 | ❌ Descartados | 4 | 17 |
 | 🚀 Enviados a publicar | 3 | 24 |
@@ -18,7 +18,7 @@ _Actualizado: 29/11/2026 16:03 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-11-29 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46281581234) |
+| ✅ | 2026-11-29 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46281581234) |
 | ✅ | 2026-11-29 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46260057056) |
 | ✅ | 2026-11-29 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46240592700) |
 | ✅ | 2026-11-29 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46222892468) |
@@ -29,6 +29,9 @@ _Actualizado: 29/11/2026 16:03 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-11-29 16:04 | marinaifx | ¡Casi lo pierde todo por un Creeper! 😱 @marinaifx | 7/10 | 315 | ⏳ pendiente |
+| 2026-11-29 16:04 | juansguarnizo | ¡No puede entrar a su propia casa! 😂 @juansguarnizo #GTA6 | 9/10 | 354 | ⏳ pendiente |
+| 2026-11-29 16:04 | Rubius | Rubius intenta lo imposible en GTA VI y sale mal 💀 @Rubius | 8/10 | 324 | ⏳ pendiente |
 | 2026-11-29 12:10 | Peereira7 | Peereira7 y su libro favorito en directo 😂 | 8/10 | 357 | ⏳ pendiente |
 | 2026-11-29 08:09 | Rubius | ¡RUBIUS SALVA A UN ALIEN EN GTA VI! 👽 | 9/10 | 413 | 🚀 publicado |
 | 2026-11-29 08:09 | Carola | ¡EL TIMING DE CAROLA ES INCREÍBLE! ⛽ | 8/10 | 441 | ⏳ pendiente |
@@ -41,9 +44,6 @@ _Actualizado: 29/11/2026 16:03 UTC · se actualiza solo cada pocos minutos_
 | 2026-11-28 20:15 | marinaifx | ¡Marinaifx confiesa su amor por Epona! 🐴 | 9/10 | 470 | ⏳ pendiente |
 | 2026-11-28 20:15 | Staryuuki | ¡Staryuuki alucina con esto en GTA! 🚗 | 9/10 | 429 | ⏳ pendiente |
 | 2026-11-28 20:15 | polispol1 | ¡Momentos de tensión para Polispol! 😨 | 8/10 | 336 | ⏳ pendiente |
-| 2026-11-28 20:15 | marinaifx | Marinaifx contra los búlgaros 🇪🇸 | 7/10 | 321 | ⏳ pendiente |
-| 2026-11-28 16:03 | Peereira7 | Peereira7 y su consejo para emprendedores ⚡ | 8/10 | 325 | ⏳ pendiente |
-| 2026-11-28 12:06 | marinaifx | El momento más traumático de @marinaifx en Sevilla 😂 | 8/10 | 389 | ⏳ pendiente |
 
 ## Configuración actual
 
