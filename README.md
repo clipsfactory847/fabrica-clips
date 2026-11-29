@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 29/11/2026 20:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 29/11/2026 20:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 35 | 298 |
-| 📩 Enviados a tu Telegram | 16 | 106 |
+| 🔎 Clips revisados por la IA | 42 | 294 |
+| 📩 Enviados a tu Telegram | 18 | 104 |
 | ✅ Aprobados | 3 | 25 |
 | ❌ Descartados | 4 | 17 |
 | 🚀 Enviados a publicar | 3 | 23 |
@@ -18,7 +18,7 @@ _Actualizado: 29/11/2026 20:01 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-11-29 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46304064883) |
+| ✅ | 2026-11-29 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46304064883) |
 | ✅ | 2026-11-29 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46281581234) |
 | ✅ | 2026-11-29 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46260057056) |
 | ✅ | 2026-11-29 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46240592700) |
@@ -29,6 +29,8 @@ _Actualizado: 29/11/2026 20:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-11-29 20:03 | DjMaRiiO | ¡DjMaRiiO encuentra el final secreto de GTA VI! 😱 | 9/10 | 433 | ⏳ pendiente |
+| 2026-11-29 20:03 | skain | ¡Skain quema su casa de Minecraft por error! 🏠🔥 | 8/10 | 311 | ⏳ pendiente |
 | 2026-11-29 16:04 | marinaifx | ¡Casi lo pierde todo por un Creeper! 😱 @marinaifx | 7/10 | 315 | ⏳ pendiente |
 | 2026-11-29 16:04 | juansguarnizo | ¡No puede entrar a su propia casa! 😂 @juansguarnizo #GTA6 | 9/10 | 354 | ⏳ pendiente |
 | 2026-11-29 16:04 | Rubius | Rubius intenta lo imposible en GTA VI y sale mal 💀 @Rubius | 8/10 | 324 | ⏳ pendiente |
@@ -42,8 +44,6 @@ _Actualizado: 29/11/2026 20:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-11-29 00:08 | paache_ | La confesión más incómoda de paache_ con su jefa 😳 | 8/10 | 630 | 🚀 publicado |
 | 2026-11-29 00:08 | Staryuuki | Staryuuki paga un taxi para avanzar un metro en GTA 😂 | 8/10 | 463 | ❌ descartado |
 | 2026-11-28 20:15 | marinaifx | ¡Marinaifx confiesa su amor por Epona! 🐴 | 9/10 | 470 | ⏳ pendiente |
-| 2026-11-28 20:15 | Staryuuki | ¡Staryuuki alucina con esto en GTA! 🚗 | 9/10 | 429 | ⏳ pendiente |
-| 2026-11-28 20:15 | polispol1 | ¡Momentos de tensión para Polispol! 😨 | 8/10 | 336 | ⏳ pendiente |
 
 ## Configuración actual
 
