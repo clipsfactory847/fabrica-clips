@@ -1,24 +1,24 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 30/11/2026 04:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 30/11/2026 04:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 37 | 293 |
-| 📩 Enviados a tu Telegram | 15 | 103 |
+| 🔎 Clips revisados por la IA | 40 | 293 |
+| 📩 Enviados a tu Telegram | 15 | 104 |
 | ✅ Aprobados | 3 | 22 |
 | ❌ Descartados | 4 | 16 |
 | 🚀 Enviados a publicar | 3 | 20 |
 
-**Pendientes de revisar en Telegram:** 11
+**Pendientes de revisar en Telegram:** 14
 
 ## Últimas rondas automáticas
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-11-30 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46350561529) |
+| ✅ | 2026-11-30 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46350561529) |
 | ✅ | 2026-11-30 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46326371376) |
 | ✅ | 2026-11-29 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46304064883) |
 | ✅ | 2026-11-29 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46281581234) |
@@ -29,6 +29,9 @@ _Actualizado: 30/11/2026 04:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-11-30 04:07 | Rubius | Rubius pierde la paciencia en GTA VI 💀 | 9/10 | 343 | ⏳ pendiente |
+| 2026-11-30 04:07 | VEGETTA777 | Vegetta777 la lía parda en la playa de GTA VI 😂 | 9/10 | 488 | ⏳ pendiente |
+| 2026-11-30 04:07 | Staryuuki | El susto de Staryuuki jugando a GTA VI 😱 | 7/10 | 391 | ⏳ pendiente |
 | 2026-11-30 00:10 | elxokas | ¡ELXOKAS HUMILLA A PODEMOS! 😂 | 10/10 | 2151 | ⏳ pendiente |
 | 2026-11-30 00:10 | elxokas | ELXOKAS REACCIONA A VOX 🔥 | 9/10 | 324 | ⏳ pendiente |
 | 2026-11-30 00:10 | TheGrefg | THEGREFG SE LA JUEGA EN GTA 🚗 | 7/10 | 351 | ⏳ pendiente |
@@ -41,9 +44,6 @@ _Actualizado: 30/11/2026 04:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-11-29 12:10 | Peereira7 | Peereira7 y su libro favorito en directo 😂 | 8/10 | 357 | ⏳ pendiente |
 | 2026-11-29 08:09 | Rubius | ¡RUBIUS SALVA A UN ALIEN EN GTA VI! 👽 | 9/10 | 413 | 🚀 publicado |
 | 2026-11-29 08:09 | Carola | ¡EL TIMING DE CAROLA ES INCREÍBLE! ⛽ | 8/10 | 441 | ⏳ pendiente |
-| 2026-11-29 04:06 | Rubius | ¡EL PERSONAJE MÁS RARO DE GTA VI! 💀 / Rubius | 10/10 | 922 | ❌ descartado |
-| 2026-11-29 04:06 | DjMaRiiO | ¡LA BROMA QUE DESESPERA A DJMARIIO! 😂 / GTA VI | 9/10 | 460 | 🚀 publicado |
-| 2026-11-29 04:06 | Staryuuki | ¡EL FAIL MÁS TONTO DE STARYUUKI! 🤦‍♀️ / GTA VI | 7/10 | 463 | ❌ descartado |
 
 ## Configuración actual
 
