@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 30/11/2026 16:10 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 30/11/2026 16:20 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 34 | 293 |
-| 📩 Enviados a tu Telegram | 11 | 102 |
+| 🔎 Clips revisados por la IA | 37 | 296 |
+| 📩 Enviados a tu Telegram | 13 | 104 |
 | ✅ Aprobados | 0 | 17 |
 | ❌ Descartados | 0 | 13 |
 | 🚀 Enviados a publicar | 0 | 15 |
@@ -18,7 +18,7 @@ _Actualizado: 30/11/2026 16:10 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-11-30 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46456918079) |
+| ✅ | 2026-11-30 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46456918079) |
 | ✅ | 2026-11-30 12:01 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46414554216) |
 | ✅ | 2026-11-30 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46378138367) |
 | ✅ | 2026-11-30 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46350561529) |
@@ -29,6 +29,8 @@ _Actualizado: 30/11/2026 16:10 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-11-30 16:11 | Peereira7 | ¡No se lo puede creer! Peereira7 y la ruleta rusa 😱 | 8/10 | 396 | ⏳ pendiente |
+| 2026-11-30 16:11 | Peereira7 | ¡Final épico! El fail de Peereira7 con sus amigos 😂 | 9/10 | 329 | ⏳ pendiente |
 | 2026-11-30 12:05 | Rubius | El fail de la IA en GTA VI con Rubius 😂 | 10/10 | 301 | ⏳ pendiente |
 | 2026-11-30 08:06 | elxokas | ¡ELXOKAS EXPLOTA CON LAS ELECCIONES! 🇪🇸 | 7/10 | 307 | ⏳ pendiente |
 | 2026-11-30 04:07 | Rubius | Rubius pierde la paciencia en GTA VI 💀 | 9/10 | 343 | ⏳ pendiente |
@@ -42,8 +44,6 @@ _Actualizado: 30/11/2026 16:10 UTC · se actualiza solo cada pocos minutos_
 | 2026-11-29 20:03 | skain | ¡Skain quema su casa de Minecraft por error! 🏠🔥 | 8/10 | 311 | ⏳ pendiente |
 | 2026-11-29 16:04 | marinaifx | ¡Casi lo pierde todo por un Creeper! 😱 @marinaifx | 7/10 | 315 | ⏳ pendiente |
 | 2026-11-29 16:04 | juansguarnizo | ¡No puede entrar a su propia casa! 😂 @juansguarnizo #GTA6 | 9/10 | 354 | ⏳ pendiente |
-| 2026-11-29 16:04 | Rubius | Rubius intenta lo imposible en GTA VI y sale mal 💀 @Rubius | 8/10 | 324 | ⏳ pendiente |
-| 2026-11-29 12:10 | Peereira7 | Peereira7 y su libro favorito en directo 😂 | 8/10 | 357 | ⏳ pendiente |
 
 ## Configuración actual
 
