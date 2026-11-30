@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 30/11/2026 08:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 30/11/2026 08:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 40 | 293 |
-| 📩 Enviados a tu Telegram | 15 | 104 |
+| 🔎 Clips revisados por la IA | 38 | 289 |
+| 📩 Enviados a tu Telegram | 14 | 101 |
 | ✅ Aprobados | 3 | 21 |
 | ❌ Descartados | 4 | 13 |
 | 🚀 Enviados a publicar | 3 | 19 |
@@ -18,7 +18,7 @@ _Actualizado: 30/11/2026 08:01 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-11-30 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46378138367) |
+| ✅ | 2026-11-30 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46378138367) |
 | ✅ | 2026-11-30 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46350561529) |
 | ✅ | 2026-11-30 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46326371376) |
 | ✅ | 2026-11-29 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46304064883) |
@@ -29,6 +29,7 @@ _Actualizado: 30/11/2026 08:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-11-30 08:06 | elxokas | ¡ELXOKAS EXPLOTA CON LAS ELECCIONES! 🇪🇸 | 7/10 | 307 | ⏳ pendiente |
 | 2026-11-30 04:07 | Rubius | Rubius pierde la paciencia en GTA VI 💀 | 9/10 | 343 | ⏳ pendiente |
 | 2026-11-30 04:07 | VEGETTA777 | Vegetta777 la lía parda en la playa de GTA VI 😂 | 9/10 | 488 | ⏳ pendiente |
 | 2026-11-30 04:07 | Staryuuki | El susto de Staryuuki jugando a GTA VI 😱 | 7/10 | 391 | ⏳ pendiente |
@@ -43,7 +44,6 @@ _Actualizado: 30/11/2026 08:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-11-29 16:04 | Rubius | Rubius intenta lo imposible en GTA VI y sale mal 💀 @Rubius | 8/10 | 324 | ⏳ pendiente |
 | 2026-11-29 12:10 | Peereira7 | Peereira7 y su libro favorito en directo 😂 | 8/10 | 357 | ⏳ pendiente |
 | 2026-11-29 08:09 | Rubius | ¡RUBIUS SALVA A UN ALIEN EN GTA VI! 👽 | 9/10 | 413 | 🚀 publicado |
-| 2026-11-29 08:09 | Carola | ¡EL TIMING DE CAROLA ES INCREÍBLE! ⛽ | 8/10 | 441 | ⏳ pendiente |
 
 ## Configuración actual
 
