@@ -1,24 +1,24 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 30/11/2026 00:10 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 30/11/2026 00:20 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 25 | 281 |
-| 📩 Enviados a tu Telegram | 11 | 99 |
+| 🔎 Clips revisados por la IA | 37 | 293 |
+| 📩 Enviados a tu Telegram | 15 | 103 |
 | ✅ Aprobados | 3 | 22 |
 | ❌ Descartados | 4 | 16 |
 | 🚀 Enviados a publicar | 3 | 20 |
 
-**Pendientes de revisar en Telegram:** 8
+**Pendientes de revisar en Telegram:** 11
 
 ## Últimas rondas automáticas
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-11-30 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46326371376) |
+| ✅ | 2026-11-30 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46326371376) |
 | ✅ | 2026-11-29 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46304064883) |
 | ✅ | 2026-11-29 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46281581234) |
 | ✅ | 2026-11-29 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46260057056) |
@@ -29,6 +29,10 @@ _Actualizado: 30/11/2026 00:10 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-11-30 00:10 | elxokas | ¡ELXOKAS HUMILLA A PODEMOS! 😂 | 10/10 | 2151 | ⏳ pendiente |
+| 2026-11-30 00:10 | elxokas | ELXOKAS REACCIONA A VOX 🔥 | 9/10 | 324 | ⏳ pendiente |
+| 2026-11-30 00:10 | TheGrefg | THEGREFG SE LA JUEGA EN GTA 🚗 | 7/10 | 351 | ⏳ pendiente |
+| 2026-11-30 00:10 | Rubius | RUBIUS EXPLICA EL PERREO EN GTA VI 🍑 | 8/10 | 332 | ⏳ pendiente |
 | 2026-11-29 20:03 | DjMaRiiO | ¡DjMaRiiO encuentra el final secreto de GTA VI! 😱 | 9/10 | 433 | ⏳ pendiente |
 | 2026-11-29 20:03 | skain | ¡Skain quema su casa de Minecraft por error! 🏠🔥 | 8/10 | 311 | ⏳ pendiente |
 | 2026-11-29 16:04 | marinaifx | ¡Casi lo pierde todo por un Creeper! 😱 @marinaifx | 7/10 | 315 | ⏳ pendiente |
@@ -40,10 +44,6 @@ _Actualizado: 30/11/2026 00:10 UTC · se actualiza solo cada pocos minutos_
 | 2026-11-29 04:06 | Rubius | ¡EL PERSONAJE MÁS RARO DE GTA VI! 💀 / Rubius | 10/10 | 922 | ❌ descartado |
 | 2026-11-29 04:06 | DjMaRiiO | ¡LA BROMA QUE DESESPERA A DJMARIIO! 😂 / GTA VI | 9/10 | 460 | 🚀 publicado |
 | 2026-11-29 04:06 | Staryuuki | ¡EL FAIL MÁS TONTO DE STARYUUKI! 🤦‍♀️ / GTA VI | 7/10 | 463 | ❌ descartado |
-| 2026-11-29 00:08 | Peereira7 | La troleada de Peereira7 que nadie vio venir 😂 | 8/10 | 675 | ❌ descartado |
-| 2026-11-29 00:08 | paache_ | La confesión más incómoda de paache_ con su jefa 😳 | 8/10 | 630 | 🚀 publicado |
-| 2026-11-29 00:08 | Staryuuki | Staryuuki paga un taxi para avanzar un metro en GTA 😂 | 8/10 | 463 | ❌ descartado |
-| 2026-11-28 20:15 | marinaifx | ¡Marinaifx confiesa su amor por Epona! 🐴 | 9/10 | 470 | ⏳ pendiente |
 
 ## Configuración actual
 
