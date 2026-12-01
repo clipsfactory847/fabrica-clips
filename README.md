@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 01/12/2026 20:00 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 01/12/2026 20:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 18 | 266 |
-| 📩 Enviados a tu Telegram | 9 | 98 |
+| 🔎 Clips revisados por la IA | 15 | 256 |
+| 📩 Enviados a tu Telegram | 8 | 94 |
 | ✅ Aprobados | 4 | 12 |
 | ❌ Descartados | 3 | 9 |
 | 🚀 Enviados a publicar | 4 | 12 |
