@@ -1,6 +1,6 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 01/12/2026 06:20 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 01/12/2026 06:31 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
@@ -8,11 +8,11 @@ _Actualizado: 01/12/2026 06:20 UTC · se actualiza solo cada pocos minutos_
 |---|---|---|
 | 🔎 Clips revisados por la IA | 17 | 269 |
 | 📩 Enviados a tu Telegram | 9 | 97 |
-| ✅ Aprobados | 0 | 13 |
-| ❌ Descartados | 0 | 12 |
-| 🚀 Enviados a publicar | 0 | 13 |
+| ✅ Aprobados | 4 | 17 |
+| ❌ Descartados | 3 | 15 |
+| 🚀 Enviados a publicar | 4 | 17 |
 
-**Pendientes de revisar en Telegram:** 15
+**Pendientes de revisar en Telegram:** 8
 
 ## Últimas rondas automáticas
 
@@ -29,14 +29,14 @@ _Actualizado: 01/12/2026 06:20 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
-| 2026-12-01 04:07 | Peereira7 | ¡La lía en directo con la ceniza! Peereira7 😱 | 8/10 | 373 | ⏳ pendiente |
-| 2026-12-01 04:07 | MrKeroro10 | ¡MrKeroro10 explota de alegría con el TOKEN! 😱 | 9/10 | 418 | ⏳ pendiente |
-| 2026-12-01 00:05 | Peereira7 | Peereira7 confiesa su mayor secreto en una cita 😂 | 8/10 | 313 | ⏳ pendiente |
-| 2026-12-01 00:05 | marinaifx | El ROAST más salvaje de marinaifx a sus seguidores 💀 | 9/10 | 402 | ⏳ pendiente |
-| 2026-11-30 20:03 | Rubius | Rubius alucina con esta piscina en GTA 😂 @Rubius | 9/10 | 350 | ⏳ pendiente |
+| 2026-12-01 04:07 | Peereira7 | ¡La lía en directo con la ceniza! Peereira7 😱 | 8/10 | 373 | 🚀 publicado |
+| 2026-12-01 04:07 | MrKeroro10 | ¡MrKeroro10 explota de alegría con el TOKEN! 😱 | 9/10 | 418 | ❌ descartado |
+| 2026-12-01 00:05 | Peereira7 | Peereira7 confiesa su mayor secreto en una cita 😂 | 8/10 | 313 | 🚀 publicado |
+| 2026-12-01 00:05 | marinaifx | El ROAST más salvaje de marinaifx a sus seguidores 💀 | 9/10 | 402 | ❌ descartado |
+| 2026-11-30 20:03 | Rubius | Rubius alucina con esta piscina en GTA 😂 @Rubius | 9/10 | 350 | ❌ descartado |
 | 2026-11-30 16:11 | Peereira7 | ¡No se lo puede creer! Peereira7 y la ruleta rusa 😱 | 8/10 | 396 | ⏳ pendiente |
-| 2026-11-30 16:11 | Peereira7 | ¡Final épico! El fail de Peereira7 con sus amigos 😂 | 9/10 | 329 | ⏳ pendiente |
-| 2026-11-30 12:05 | Rubius | El fail de la IA en GTA VI con Rubius 😂 | 10/10 | 301 | ⏳ pendiente |
+| 2026-11-30 16:11 | Peereira7 | ¡Final épico! El fail de Peereira7 con sus amigos 😂 | 9/10 | 329 | 🚀 publicado |
+| 2026-11-30 12:05 | Rubius | El fail de la IA en GTA VI con Rubius 😂 | 10/10 | 301 | 🚀 publicado |
 | 2026-11-30 08:06 | elxokas | ¡ELXOKAS EXPLOTA CON LAS ELECCIONES! 🇪🇸 | 7/10 | 307 | ⏳ pendiente |
 | 2026-11-30 04:07 | Rubius | Rubius pierde la paciencia en GTA VI 💀 | 9/10 | 343 | ⏳ pendiente |
 | 2026-11-30 04:07 | VEGETTA777 | Vegetta777 la lía parda en la playa de GTA VI 😂 | 9/10 | 488 | ⏳ pendiente |
