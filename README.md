@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 01/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 01/12/2026 12:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 17 | 268 |
-| 📩 Enviados a tu Telegram | 9 | 96 |
+| 🔎 Clips revisados por la IA | 14 | 264 |
+| 📩 Enviados a tu Telegram | 9 | 97 |
 | ✅ Aprobados | 4 | 17 |
 | ❌ Descartados | 3 | 15 |
 | 🚀 Enviados a publicar | 4 | 17 |
@@ -18,7 +18,7 @@ _Actualizado: 01/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-01 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46641967641) |
+| ✅ | 2026-12-01 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46641967641) |
 | ✅ | 2026-12-01 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46603161183) |
 | ✅ | 2026-12-01 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46572662422) |
 | ✅ | 2026-12-01 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46541600297) |
@@ -29,6 +29,7 @@ _Actualizado: 01/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-01 12:05 | MrKeroro10 | ¡POR FIN LE TOCA! La reacción épica de @MrKeroro10 en Fortnite 😱 | 9/10 | 329 | ⏳ pendiente |
 | 2026-12-01 08:05 | VEGETTA777 | Vegetta777 se cree Toretto en GTA 😂 | 9/10 | 361 | ⏳ pendiente |
 | 2026-12-01 04:07 | Peereira7 | ¡La lía en directo con la ceniza! Peereira7 😱 | 8/10 | 373 | 🚀 publicado |
 | 2026-12-01 04:07 | MrKeroro10 | ¡MrKeroro10 explota de alegría con el TOKEN! 😱 | 9/10 | 418 | ❌ descartado |
@@ -43,7 +44,6 @@ _Actualizado: 01/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-11-30 04:07 | VEGETTA777 | Vegetta777 la lía parda en la playa de GTA VI 😂 | 9/10 | 488 | ⏳ pendiente |
 | 2026-11-30 04:07 | Staryuuki | El susto de Staryuuki jugando a GTA VI 😱 | 7/10 | 391 | ⏳ pendiente |
 | 2026-11-30 00:10 | elxokas | ¡ELXOKAS HUMILLA A PODEMOS! 😂 | 10/10 | 2151 | ⏳ pendiente |
-| 2026-11-30 00:10 | elxokas | ELXOKAS REACCIONA A VOX 🔥 | 9/10 | 324 | ⏳ pendiente |
 
 ## Configuración actual
 
