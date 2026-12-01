@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 01/12/2026 20:10 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 01/12/2026 20:20 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 15 | 256 |
-| 📩 Enviados a tu Telegram | 8 | 94 |
+| 🔎 Clips revisados por la IA | 24 | 265 |
+| 📩 Enviados a tu Telegram | 10 | 96 |
 | ✅ Aprobados | 4 | 12 |
 | ❌ Descartados | 3 | 9 |
 | 🚀 Enviados a publicar | 4 | 12 |
@@ -18,7 +18,7 @@ _Actualizado: 01/12/2026 20:10 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-01 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46732848245) |
+| ✅ | 2026-12-01 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46732848245) |
 | ✅ | 2026-12-01 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46686024179) |
 | ✅ | 2026-12-01 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46641967641) |
 | ✅ | 2026-12-01 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46603161183) |
@@ -29,6 +29,8 @@ _Actualizado: 01/12/2026 20:10 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-01 20:19 | tvandeR | ¡tvandeR no se cree la salvada imposible de Marina! 😱 | 7/10 | 319 | ⏳ pendiente |
+| 2026-12-01 20:19 | BaityBait | El tremendo cabreo de BaityBait contra los consultores 😡 | 8/10 | 348 | ⏳ pendiente |
 | 2026-12-01 16:09 | Peereira7 | ¡Tato se come un cono! 🚗 Peereira7 | 8/10 | 985 | ⏳ pendiente |
 | 2026-12-01 16:09 | Peereira7 | ¡Tiran a Pepe a la piscina! 🌊 Peereira7 | 10/10 | 449 | ⏳ pendiente |
 | 2026-12-01 12:05 | MrKeroro10 | ¡POR FIN LE TOCA! La reacción épica de @MrKeroro10 en Fortnite 😱 | 9/10 | 329 | ⏳ pendiente |
@@ -42,8 +44,6 @@ _Actualizado: 01/12/2026 20:10 UTC · se actualiza solo cada pocos minutos_
 | 2026-11-30 16:11 | Peereira7 | ¡Final épico! El fail de Peereira7 con sus amigos 😂 | 9/10 | 329 | 🚀 publicado |
 | 2026-11-30 12:05 | Rubius | El fail de la IA en GTA VI con Rubius 😂 | 10/10 | 301 | 🚀 publicado |
 | 2026-11-30 08:06 | elxokas | ¡ELXOKAS EXPLOTA CON LAS ELECCIONES! 🇪🇸 | 7/10 | 307 | ⏳ pendiente |
-| 2026-11-30 04:07 | Rubius | Rubius pierde la paciencia en GTA VI 💀 | 9/10 | 343 | ⏳ pendiente |
-| 2026-11-30 04:07 | VEGETTA777 | Vegetta777 la lía parda en la playa de GTA VI 😂 | 9/10 | 488 | ⏳ pendiente |
 
 ## Configuración actual
 
