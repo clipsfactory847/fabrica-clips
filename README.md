@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 01/12/2026 16:10 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 01/12/2026 16:20 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 14 | 259 |
-| 📩 Enviados a tu Telegram | 9 | 96 |
+| 🔎 Clips revisados por la IA | 18 | 266 |
+| 📩 Enviados a tu Telegram | 9 | 98 |
 | ✅ Aprobados | 4 | 12 |
 | ❌ Descartados | 3 | 9 |
 | 🚀 Enviados a publicar | 4 | 12 |
@@ -29,6 +29,8 @@ _Actualizado: 01/12/2026 16:10 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-01 16:09 | Peereira7 | ¡Tato se come un cono! 🚗 Peereira7 | 8/10 | 985 | ⏳ pendiente |
+| 2026-12-01 16:09 | Peereira7 | ¡Tiran a Pepe a la piscina! 🌊 Peereira7 | 10/10 | 449 | ⏳ pendiente |
 | 2026-12-01 12:05 | MrKeroro10 | ¡POR FIN LE TOCA! La reacción épica de @MrKeroro10 en Fortnite 😱 | 9/10 | 329 | ⏳ pendiente |
 | 2026-12-01 08:05 | VEGETTA777 | Vegetta777 se cree Toretto en GTA 😂 | 9/10 | 361 | ⏳ pendiente |
 | 2026-12-01 04:07 | Peereira7 | ¡La lía en directo con la ceniza! Peereira7 😱 | 8/10 | 373 | 🚀 publicado |
@@ -42,8 +44,6 @@ _Actualizado: 01/12/2026 16:10 UTC · se actualiza solo cada pocos minutos_
 | 2026-11-30 08:06 | elxokas | ¡ELXOKAS EXPLOTA CON LAS ELECCIONES! 🇪🇸 | 7/10 | 307 | ⏳ pendiente |
 | 2026-11-30 04:07 | Rubius | Rubius pierde la paciencia en GTA VI 💀 | 9/10 | 343 | ⏳ pendiente |
 | 2026-11-30 04:07 | VEGETTA777 | Vegetta777 la lía parda en la playa de GTA VI 😂 | 9/10 | 488 | ⏳ pendiente |
-| 2026-11-30 04:07 | Staryuuki | El susto de Staryuuki jugando a GTA VI 😱 | 7/10 | 391 | ⏳ pendiente |
-| 2026-11-30 00:10 | elxokas | ¡ELXOKAS HUMILLA A PODEMOS! 😂 | 10/10 | 2151 | ⏳ pendiente |
 
 ## Configuración actual
 
