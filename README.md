@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 01/12/2026 04:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 01/12/2026 04:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 24 | 276 |
-| 📩 Enviados a tu Telegram | 10 | 99 |
+| 🔎 Clips revisados por la IA | 17 | 278 |
+| 📩 Enviados a tu Telegram | 9 | 101 |
 | ✅ Aprobados | 0 | 13 |
 | ❌ Descartados | 0 | 12 |
 | 🚀 Enviados a publicar | 0 | 13 |
@@ -18,7 +18,7 @@ _Actualizado: 01/12/2026 04:01 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-01 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46572662422) |
+| ✅ | 2026-12-01 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46572662422) |
 | ✅ | 2026-12-01 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46541600297) |
 | ✅ | 2026-11-30 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46501464503) |
 | ✅ | 2026-11-30 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46456918079) |
@@ -29,6 +29,8 @@ _Actualizado: 01/12/2026 04:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-01 04:07 | Peereira7 | ¡La lía en directo con la ceniza! Peereira7 😱 | 8/10 | 373 | ⏳ pendiente |
+| 2026-12-01 04:07 | MrKeroro10 | ¡MrKeroro10 explota de alegría con el TOKEN! 😱 | 9/10 | 418 | ⏳ pendiente |
 | 2026-12-01 00:05 | Peereira7 | Peereira7 confiesa su mayor secreto en una cita 😂 | 8/10 | 313 | ⏳ pendiente |
 | 2026-12-01 00:05 | marinaifx | El ROAST más salvaje de marinaifx a sus seguidores 💀 | 9/10 | 402 | ⏳ pendiente |
 | 2026-11-30 20:03 | Rubius | Rubius alucina con esta piscina en GTA 😂 @Rubius | 9/10 | 350 | ⏳ pendiente |
@@ -42,8 +44,6 @@ _Actualizado: 01/12/2026 04:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-11-30 00:10 | elxokas | ¡ELXOKAS HUMILLA A PODEMOS! 😂 | 10/10 | 2151 | ⏳ pendiente |
 | 2026-11-30 00:10 | elxokas | ELXOKAS REACCIONA A VOX 🔥 | 9/10 | 324 | ⏳ pendiente |
 | 2026-11-30 00:10 | TheGrefg | THEGREFG SE LA JUEGA EN GTA 🚗 | 7/10 | 351 | ⏳ pendiente |
-| 2026-11-30 00:10 | Rubius | RUBIUS EXPLICA EL PERREO EN GTA VI 🍑 | 8/10 | 332 | ⏳ pendiente |
-| 2026-11-29 20:03 | DjMaRiiO | ¡DjMaRiiO encuentra el final secreto de GTA VI! 😱 | 9/10 | 433 | ⏳ pendiente |
 
 ## Configuración actual
 
