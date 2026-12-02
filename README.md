@@ -1,24 +1,24 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 02/12/2026 08:00 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 02/12/2026 08:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 36 | 263 |
-| 📩 Enviados a tu Telegram | 14 | 95 |
+| 🔎 Clips revisados por la IA | 39 | 258 |
+| 📩 Enviados a tu Telegram | 17 | 97 |
 | ✅ Aprobados | 0 | 11 |
 | ❌ Descartados | 0 | 7 |
 | 🚀 Enviados a publicar | 0 | 11 |
 
-**Pendientes de revisar en Telegram:** 14
+**Pendientes de revisar en Telegram:** 15
 
 ## Últimas rondas automáticas
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-02 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46837453171) |
+| ✅ | 2026-12-02 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46837453171) |
 | ✅ | 2026-12-02 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46806750896) |
 | ✅ | 2026-12-02 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46775089173) |
 | ✅ | 2026-12-01 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46732848245) |
@@ -29,6 +29,10 @@ _Actualizado: 02/12/2026 08:00 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-02 08:06 | rivers_gg | Rivers_gg y su teoría sobre las papas 😂 | 7/10 | 415 | ⏳ pendiente |
+| 2026-12-02 08:06 | Rubius | La reacción de Rubius en GTA VI 🤣 | 9/10 | 330 | ⏳ pendiente |
+| 2026-12-02 08:06 | VEGETTA777 | VEGETTA777 revela el secreto de Rubius 🤫 | 7/10 | 396 | ⏳ pendiente |
+| 2026-12-02 08:06 | rivers_gg | Rivers_gg se enfada por el chisme en GTA VI 😡 | 9/10 | 309 | ⏳ pendiente |
 | 2026-12-02 04:03 | auronplay | Auronplay pierde la cabeza en GTA VI 💊 | 10/10 | 306 | ⏳ pendiente |
 | 2026-12-02 04:03 | marinaifx | El caos total de Marina en Minecraft 🐉 | 7/10 | 310 | ⏳ pendiente |
 | 2026-12-02 04:03 | Peereira7 | Peereira7 no quiere una segunda cita 💔 | 8/10 | 305 | ⏳ pendiente |
@@ -40,10 +44,6 @@ _Actualizado: 02/12/2026 08:00 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-01 20:19 | tvandeR | ¡tvandeR no se cree la salvada imposible de Marina! 😱 | 7/10 | 319 | ⏳ pendiente |
 | 2026-12-01 20:19 | BaityBait | El tremendo cabreo de BaityBait contra los consultores 😡 | 8/10 | 348 | ⏳ pendiente |
 | 2026-12-01 16:09 | Peereira7 | ¡Tato se come un cono! 🚗 Peereira7 | 8/10 | 985 | ⏳ pendiente |
-| 2026-12-01 16:09 | Peereira7 | ¡Tiran a Pepe a la piscina! 🌊 Peereira7 | 10/10 | 449 | ⏳ pendiente |
-| 2026-12-01 12:05 | MrKeroro10 | ¡POR FIN LE TOCA! La reacción épica de @MrKeroro10 en Fortnite 😱 | 9/10 | 329 | ⏳ pendiente |
-| 2026-12-01 08:05 | VEGETTA777 | Vegetta777 se cree Toretto en GTA 😂 | 9/10 | 361 | ⏳ pendiente |
-| 2026-12-01 04:07 | Peereira7 | ¡La lía en directo con la ceniza! Peereira7 😱 | 8/10 | 373 | 🚀 publicado |
 
 ## Configuración actual
 
