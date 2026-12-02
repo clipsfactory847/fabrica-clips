@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 02/12/2026 16:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 02/12/2026 16:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 40 | 255 |
-| 📩 Enviados a tu Telegram | 16 | 95 |
+| 🔎 Clips revisados por la IA | 37 | 259 |
+| 📩 Enviados a tu Telegram | 16 | 97 |
 | ✅ Aprobados | 0 | 11 |
 | ❌ Descartados | 0 | 7 |
 | 🚀 Enviados a publicar | 0 | 11 |
@@ -18,7 +18,7 @@ _Actualizado: 02/12/2026 16:01 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-02 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46921600534) |
+| ✅ | 2026-12-02 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46921600534) |
 | ✅ | 2026-12-02 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46876850426) |
 | ✅ | 2026-12-02 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46837453171) |
 | ✅ | 2026-12-02 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46806750896) |
@@ -29,6 +29,8 @@ _Actualizado: 02/12/2026 16:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-02 16:06 | DjMaRiiO | DjMaRiiO se lía por completo con GTA VI en directo | 9/10 | 439 | ⏳ pendiente |
+| 2026-12-02 16:06 | Peereira7 | Peereira7 entra en bucle absoluto con Martin en Rocket League | 8/10 | 349 | ⏳ pendiente |
 | 2026-12-02 08:06 | rivers_gg | Rivers_gg y su teoría sobre las papas 😂 | 7/10 | 415 | ⏳ pendiente |
 | 2026-12-02 08:06 | Rubius | La reacción de Rubius en GTA VI 🤣 | 9/10 | 330 | ⏳ pendiente |
 | 2026-12-02 08:06 | VEGETTA777 | VEGETTA777 revela el secreto de Rubius 🤫 | 7/10 | 396 | ⏳ pendiente |
@@ -42,8 +44,6 @@ _Actualizado: 02/12/2026 16:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-02 00:04 | deusamir | Momentos absurdos en GTA VI con Deusamir 😂 | 7/10 | 368 | ⏳ pendiente |
 | 2026-12-02 00:04 | paache_ | Paache pierde los papeles en el peor momento 🤬 | 8/10 | 313 | ⏳ pendiente |
 | 2026-12-01 20:19 | tvandeR | ¡tvandeR no se cree la salvada imposible de Marina! 😱 | 7/10 | 319 | ⏳ pendiente |
-| 2026-12-01 20:19 | BaityBait | El tremendo cabreo de BaityBait contra los consultores 😡 | 8/10 | 348 | ⏳ pendiente |
-| 2026-12-01 16:09 | Peereira7 | ¡Tato se come un cono! 🚗 Peereira7 | 8/10 | 985 | ⏳ pendiente |
 
 ## Configuración actual
 
