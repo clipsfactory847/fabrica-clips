@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 03/12/2026 16:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 03/12/2026 16:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 38 | 229 |
-| 📩 Enviados a tu Telegram | 14 | 94 |
+| 🔎 Clips revisados por la IA | 38 | 222 |
+| 📩 Enviados a tu Telegram | 14 | 91 |
 | ✅ Aprobados | 0 | 11 |
 | ❌ Descartados | 0 | 7 |
 | 🚀 Enviados a publicar | 0 | 11 |
@@ -18,7 +18,7 @@ _Actualizado: 03/12/2026 16:01 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-03 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47145491412) |
+| ✅ | 2026-12-03 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47145491412) |
 | ✅ | 2026-12-03 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47101428633) |
 | ✅ | 2026-12-03 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47062748131) |
 | ✅ | 2026-12-03 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47032016000) |
@@ -29,6 +29,8 @@ _Actualizado: 03/12/2026 16:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-03 16:03 | Peereira7 | ¡La reacción de @Peereira7 es épica! 😱 | 9/10 | 318 | ⏳ pendiente |
+| 2026-12-03 16:03 | Peereira7 | Peereira7 y el momento Shockitas 😂 | 7/10 | 330 | ⏳ pendiente |
 | 2026-12-03 12:04 | Ache | ¡Le sale el TOKEN a @Ache mientras se hace un bocata! 😱 | 9/10 | 355 | ⏳ pendiente |
 | 2026-12-03 08:04 | Peereira7 | ¡Peereira7 casi pierde el directo por 1 segundo! 😱 | 8/10 | 332 | ⏳ pendiente |
 | 2026-12-03 08:04 | IlloJuan | ¡IlloJuan alucina con el gore de GTA VI! 🍗 | 10/10 | 310 | ⏳ pendiente |
@@ -42,8 +44,6 @@ _Actualizado: 03/12/2026 16:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-02 20:08 | DanielaAzuaje_ | DanielaAzuaje_ reacciona a su regalo en GTA VI | 7/10 | 392 | ⏳ pendiente |
 | 2026-12-02 20:08 | juansguarnizo | juansguarnizo alucina con lo que pasa en GTA VI | 8/10 | 372 | ⏳ pendiente |
 | 2026-12-02 16:06 | DjMaRiiO | DjMaRiiO se lía por completo con GTA VI en directo | 9/10 | 439 | ⏳ pendiente |
-| 2026-12-02 16:06 | Peereira7 | Peereira7 entra en bucle absoluto con Martin en Rocket League | 8/10 | 349 | ⏳ pendiente |
-| 2026-12-02 08:06 | rivers_gg | Rivers_gg y su teoría sobre las papas 😂 | 7/10 | 415 | ⏳ pendiente |
 
 ## Configuración actual
 
