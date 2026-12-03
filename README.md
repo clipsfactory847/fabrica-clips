@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 03/12/2026 08:00 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 03/12/2026 08:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 33 | 229 |
-| 📩 Enviados a tu Telegram | 14 | 98 |
+| 🔎 Clips revisados por la IA | 36 | 237 |
+| 📩 Enviados a tu Telegram | 13 | 101 |
 | ✅ Aprobados | 0 | 11 |
 | ❌ Descartados | 0 | 7 |
 | 🚀 Enviados a publicar | 0 | 11 |
@@ -18,7 +18,7 @@ _Actualizado: 03/12/2026 08:00 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-03 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47062748131) |
+| ✅ | 2026-12-03 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47062748131) |
 | ✅ | 2026-12-03 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47032016000) |
 | ✅ | 2026-12-03 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46999690197) |
 | ✅ | 2026-12-02 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46958511623) |
@@ -29,6 +29,9 @@ _Actualizado: 03/12/2026 08:00 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-03 08:04 | Peereira7 | ¡Peereira7 casi pierde el directo por 1 segundo! 😱 | 8/10 | 332 | ⏳ pendiente |
+| 2026-12-03 08:04 | IlloJuan | ¡IlloJuan alucina con el gore de GTA VI! 🍗 | 10/10 | 310 | ⏳ pendiente |
+| 2026-12-03 08:04 | juansguarnizo | ¡A JuanSGuarnizo casi se lo comen! 🐯 | 9/10 | 433 | ⏳ pendiente |
 | 2026-12-03 04:05 | Rubius | Rubius la lía en GTA VI por ir de sobrado 😂 | 8/10 | 1772 | ⏳ pendiente |
 | 2026-12-03 04:05 | IlloJuan | IlloJuan alucina con este easter egg de GTA VI 😱 | 7/10 | 469 | ⏳ pendiente |
 | 2026-12-03 04:05 | DjMaRiiO | DjMaRiiO se pega el susto del año en GTA VI 😱 | 8/10 | 353 | ⏳ pendiente |
@@ -41,9 +44,6 @@ _Actualizado: 03/12/2026 08:00 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-02 16:06 | Peereira7 | Peereira7 entra en bucle absoluto con Martin en Rocket League | 8/10 | 349 | ⏳ pendiente |
 | 2026-12-02 08:06 | rivers_gg | Rivers_gg y su teoría sobre las papas 😂 | 7/10 | 415 | ⏳ pendiente |
 | 2026-12-02 08:06 | Rubius | La reacción de Rubius en GTA VI 🤣 | 9/10 | 330 | ⏳ pendiente |
-| 2026-12-02 08:06 | VEGETTA777 | VEGETTA777 revela el secreto de Rubius 🤫 | 7/10 | 396 | ⏳ pendiente |
-| 2026-12-02 08:06 | rivers_gg | Rivers_gg se enfada por el chisme en GTA VI 😡 | 9/10 | 309 | ⏳ pendiente |
-| 2026-12-02 04:03 | auronplay | Auronplay pierde la cabeza en GTA VI 💊 | 10/10 | 306 | ⏳ pendiente |
 
 ## Configuración actual
 
