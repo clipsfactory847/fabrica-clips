@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 03/12/2026 04:00 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 03/12/2026 04:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 32 | 239 |
-| 📩 Enviados a tu Telegram | 14 | 99 |
+| 🔎 Clips revisados por la IA | 33 | 229 |
+| 📩 Enviados a tu Telegram | 14 | 98 |
 | ✅ Aprobados | 0 | 11 |
 | ❌ Descartados | 0 | 7 |
 | 🚀 Enviados a publicar | 0 | 11 |
@@ -18,7 +18,7 @@ _Actualizado: 03/12/2026 04:00 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-03 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47032016000) |
+| ✅ | 2026-12-03 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47032016000) |
 | ✅ | 2026-12-03 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46999690197) |
 | ✅ | 2026-12-02 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46958511623) |
 | ✅ | 2026-12-02 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46921600534) |
@@ -29,6 +29,9 @@ _Actualizado: 03/12/2026 04:00 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-03 04:05 | Rubius | Rubius la lía en GTA VI por ir de sobrado 😂 | 8/10 | 1772 | ⏳ pendiente |
+| 2026-12-03 04:05 | IlloJuan | IlloJuan alucina con este easter egg de GTA VI 😱 | 7/10 | 469 | ⏳ pendiente |
+| 2026-12-03 04:05 | DjMaRiiO | DjMaRiiO se pega el susto del año en GTA VI 😱 | 8/10 | 353 | ⏳ pendiente |
 | 2026-12-03 00:06 | Peereira7 | Peereira7 sufre un susto tremendo con el agua 💦 | 9/10 | 454 | ⏳ pendiente |
 | 2026-12-03 00:06 | TheGrefg | TheGrefg descubre algo surrealista en GTA VI 🚗 | 8/10 | 486 | ⏳ pendiente |
 | 2026-12-03 00:06 | RyumiVT | RyumiVT explica cómo se coló en un hotel sin pagar 🏨 | 7/10 | 347 | ⏳ pendiente |
@@ -41,9 +44,6 @@ _Actualizado: 03/12/2026 04:00 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-02 08:06 | VEGETTA777 | VEGETTA777 revela el secreto de Rubius 🤫 | 7/10 | 396 | ⏳ pendiente |
 | 2026-12-02 08:06 | rivers_gg | Rivers_gg se enfada por el chisme en GTA VI 😡 | 9/10 | 309 | ⏳ pendiente |
 | 2026-12-02 04:03 | auronplay | Auronplay pierde la cabeza en GTA VI 💊 | 10/10 | 306 | ⏳ pendiente |
-| 2026-12-02 04:03 | marinaifx | El caos total de Marina en Minecraft 🐉 | 7/10 | 310 | ⏳ pendiente |
-| 2026-12-02 04:03 | Peereira7 | Peereira7 no quiere una segunda cita 💔 | 8/10 | 305 | ⏳ pendiente |
-| 2026-12-02 00:04 | Rubius | Rubius alucina con Niko Bellic en GTA VI 😱 | 9/10 | 939 | ⏳ pendiente |
 
 ## Configuración actual
 
