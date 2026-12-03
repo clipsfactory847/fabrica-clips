@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 03/12/2026 00:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 03/12/2026 00:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 35 | 244 |
-| 📩 Enviados a tu Telegram | 16 | 98 |
+| 🔎 Clips revisados por la IA | 32 | 239 |
+| 📩 Enviados a tu Telegram | 14 | 99 |
 | ✅ Aprobados | 0 | 11 |
 | ❌ Descartados | 0 | 7 |
 | 🚀 Enviados a publicar | 0 | 11 |
@@ -18,7 +18,7 @@ _Actualizado: 03/12/2026 00:01 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-03 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46999690197) |
+| ✅ | 2026-12-03 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46999690197) |
 | ✅ | 2026-12-02 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46958511623) |
 | ✅ | 2026-12-02 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46921600534) |
 | ✅ | 2026-12-02 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/46876850426) |
@@ -29,6 +29,9 @@ _Actualizado: 03/12/2026 00:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-03 00:06 | Peereira7 | Peereira7 sufre un susto tremendo con el agua 💦 | 9/10 | 454 | ⏳ pendiente |
+| 2026-12-03 00:06 | TheGrefg | TheGrefg descubre algo surrealista en GTA VI 🚗 | 8/10 | 486 | ⏳ pendiente |
+| 2026-12-03 00:06 | RyumiVT | RyumiVT explica cómo se coló en un hotel sin pagar 🏨 | 7/10 | 347 | ⏳ pendiente |
 | 2026-12-02 20:08 | DanielaAzuaje_ | DanielaAzuaje_ reacciona a su regalo en GTA VI | 7/10 | 392 | ⏳ pendiente |
 | 2026-12-02 20:08 | juansguarnizo | juansguarnizo alucina con lo que pasa en GTA VI | 8/10 | 372 | ⏳ pendiente |
 | 2026-12-02 16:06 | DjMaRiiO | DjMaRiiO se lía por completo con GTA VI en directo | 9/10 | 439 | ⏳ pendiente |
@@ -41,9 +44,6 @@ _Actualizado: 03/12/2026 00:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-02 04:03 | marinaifx | El caos total de Marina en Minecraft 🐉 | 7/10 | 310 | ⏳ pendiente |
 | 2026-12-02 04:03 | Peereira7 | Peereira7 no quiere una segunda cita 💔 | 8/10 | 305 | ⏳ pendiente |
 | 2026-12-02 00:04 | Rubius | Rubius alucina con Niko Bellic en GTA VI 😱 | 9/10 | 939 | ⏳ pendiente |
-| 2026-12-02 00:04 | auronplay | Auronplay y su secreto con las suegras 😂 | 10/10 | 1261 | ⏳ pendiente |
-| 2026-12-02 00:04 | elxokas | El Xokas siendo el mejor otra vez 😎 | 8/10 | 362 | ⏳ pendiente |
-| 2026-12-02 00:04 | deusamir | Momentos absurdos en GTA VI con Deusamir 😂 | 7/10 | 368 | ⏳ pendiente |
 
 ## Configuración actual
 
