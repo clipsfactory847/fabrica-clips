@@ -6460,6 +6460,60 @@
       "nota": null,
       "resultado": "revisado",
       "fecha": "2026-12-04 00:05"
+    },
+    "ObliqueSolidPuffinRedCoat-YQxOqK4poHbUwwY0": {
+      "streamer": "Roier",
+      "titulo": "chava2",
+      "vistas": 512,
+      "nota": null,
+      "resultado": "revisado",
+      "fecha": "2026-12-04 04:35"
+    },
+    "PuzzledZealousPorcupineThunBeast-mFwKEovR_eKv5qgO": {
+      "streamer": "IlloJuan",
+      "titulo": "andrés chatgpt",
+      "vistas": 447,
+      "nota": 7.0,
+      "resultado": "enviado",
+      "fecha": "2026-12-04 04:35",
+      "publicar": {
+        "titulo": "Andrés prueba la voz de ChatGPT y se queda en shock 😂",
+        "descripcion": "Andrés se pone a hablar con ChatGPT en el directo de IlloJuan y la respuesta de la IA deja a todos flipando.\n\n🎥 Clip del directo de IlloJuan: twitch.tv/illojuan",
+        "hashtags": [
+          "#illojuan",
+          "#chatgpt",
+          "#ia",
+          "#humor",
+          "#clipsdetwitch",
+          "#shorts",
+          "#twitch",
+          "#streamer"
+        ],
+        "video_url": "https://github.com/clipsfactory847/fabrica-clips/releases/download/clips/PuzzledZealousPorcupineThunBeast-mFwKEovR_eKv5qgO.mp4"
+      }
+    },
+    "FrigidWittyArtichokeEagleEye-953VynM7X3-mo70z": {
+      "streamer": "IlloJuan",
+      "titulo": "inpajeable",
+      "vistas": 328,
+      "nota": 8.0,
+      "resultado": "enviado",
+      "fecha": "2026-12-04 04:35",
+      "publicar": {
+        "titulo": "IlloJuan se encuentra el peor bug de la historia 🐢",
+        "descripcion": "IlloJuan analiza al detalle las animaciones de un juego y acaba estallando contra los desarrolladores en su directo de Twitch.\n\n🎥 Clip del directo de IlloJuan: twitch.tv/illojuan",
+        "hashtags": [
+          "#illojuan",
+          "#humor",
+          "#gaming",
+          "#fails",
+          "#clipsdetwitch",
+          "#shorts",
+          "#twitch",
+          "#streamer"
+        ],
+        "video_url": "https://github.com/clipsfactory847/fabrica-clips/releases/download/clips/FrigidWittyArtichokeEagleEye-953VynM7X3-mo70z.mp4"
+      }
     }
   },
   "telegram_offset": 495937786,
