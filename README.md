@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 04/12/2026 16:10 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 04/12/2026 16:20 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 29 | 216 |
-| 📩 Enviados a tu Telegram | 11 | 86 |
+| 🔎 Clips revisados por la IA | 40 | 227 |
+| 📩 Enviados a tu Telegram | 16 | 91 |
 | ✅ Aprobados | 0 | 11 |
 | ❌ Descartados | 0 | 7 |
 | 🚀 Enviados a publicar | 0 | 11 |
@@ -18,7 +18,7 @@ _Actualizado: 04/12/2026 16:10 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-04 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47371173221) |
+| ✅ | 2026-12-04 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47371173221) |
 | ✅ | 2026-12-04 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47330313601) |
 | ✅ | 2026-12-04 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47293878445) |
 | ✅ | 2026-12-04 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47263358933) |
@@ -29,6 +29,11 @@ _Actualizado: 04/12/2026 16:10 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-04 16:11 | Peereira7 | Peereira7 reacciona a una proposición absurdamente directa en directo | 8/10 | 931 | ⏳ pendiente |
+| 2026-12-04 16:11 | Peereira7 | Peereira7 cuenta una milonga épica de cómo consiguió una skin en Twitc | 7/10 | 351 | ⏳ pendiente |
+| 2026-12-04 16:11 | DjMaRiiO | DjMaRiiO descubre un bug absurdísimo en GTA VI | 9/10 | 401 | ⏳ pendiente |
+| 2026-12-04 16:11 | DjMaRiiO | DjMaRiiO vive un instante totalmente cinematográfico en GTA VI | 8/10 | 327 | ⏳ pendiente |
+| 2026-12-04 16:11 | DanielaAzuaje_ | DanielaAzuaje_ se confunde de manera absurda en GTA VI | 7/10 | 303 | ⏳ pendiente |
 | 2026-12-04 12:07 | DjMaRiiO | DjMaRiiO es PILLADO por Noe en directo 🤣 | 9/10 | 340 | ⏳ pendiente |
 | 2026-12-04 08:07 | Peereira7 | Peereira7 flipa con lo que acaba de pasar en su directo | 8/10 | 305 | ⏳ pendiente |
 | 2026-12-04 08:07 | Aurorafractubela_uwu | El peor ASMR de la historia en Twitch | 7/10 | 343 | ⏳ pendiente |
@@ -39,11 +44,6 @@ _Actualizado: 04/12/2026 16:10 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-04 00:05 | aldo_geo | F en el chat por sus 5000 dólares 💸 | 8/10 | 342 | ⏳ pendiente |
 | 2026-12-04 00:05 | Peereira7 | Peereira7 no puede con este juego 🎮 | 7/10 | 334 | ⏳ pendiente |
 | 2026-12-03 20:03 | IlloJuan | La pregunta más inesperada de IlloJuan en GTA 💀 | 9/10 | 316 | ⏳ pendiente |
-| 2026-12-03 20:03 | Peereira7 | ¡No se lo puede creer! La reacción de Peereira7 😱 | 8/10 | 313 | ⏳ pendiente |
-| 2026-12-03 16:03 | Peereira7 | ¡La reacción de @Peereira7 es épica! 😱 | 9/10 | 318 | ⏳ pendiente |
-| 2026-12-03 16:03 | Peereira7 | Peereira7 y el momento Shockitas 😂 | 7/10 | 330 | ⏳ pendiente |
-| 2026-12-03 12:04 | Ache | ¡Le sale el TOKEN a @Ache mientras se hace un bocata! 😱 | 9/10 | 355 | ⏳ pendiente |
-| 2026-12-03 08:04 | Peereira7 | ¡Peereira7 casi pierde el directo por 1 segundo! 😱 | 8/10 | 332 | ⏳ pendiente |
 
 ## Configuración actual
 
