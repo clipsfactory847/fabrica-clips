@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 04/12/2026 00:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 04/12/2026 00:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 35 | 223 |
-| 📩 Enviados a tu Telegram | 14 | 91 |
+| 🔎 Clips revisados por la IA | 37 | 225 |
+| 📩 Enviados a tu Telegram | 15 | 92 |
 | ✅ Aprobados | 0 | 11 |
 | ❌ Descartados | 0 | 7 |
 | 🚀 Enviados a publicar | 0 | 11 |
@@ -18,7 +18,7 @@ _Actualizado: 04/12/2026 00:01 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-04 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47232529249) |
+| ✅ | 2026-12-04 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47232529249) |
 | ✅ | 2026-12-03 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47191290926) |
 | ✅ | 2026-12-03 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47145491412) |
 | ✅ | 2026-12-03 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47101428633) |
@@ -29,6 +29,10 @@ _Actualizado: 04/12/2026 00:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-04 00:05 | Peereira7 | El momento más surrealista de Peereira7 😂 | 9/10 | 1647 | ⏳ pendiente |
+| 2026-12-04 00:05 | IlloJuan | El susto más tonto de IlloJuan 😂 | 8/10 | 417 | ⏳ pendiente |
+| 2026-12-04 00:05 | aldo_geo | F en el chat por sus 5000 dólares 💸 | 8/10 | 342 | ⏳ pendiente |
+| 2026-12-04 00:05 | Peereira7 | Peereira7 no puede con este juego 🎮 | 7/10 | 334 | ⏳ pendiente |
 | 2026-12-03 20:03 | IlloJuan | La pregunta más inesperada de IlloJuan en GTA 💀 | 9/10 | 316 | ⏳ pendiente |
 | 2026-12-03 20:03 | Peereira7 | ¡No se lo puede creer! La reacción de Peereira7 😱 | 8/10 | 313 | ⏳ pendiente |
 | 2026-12-03 16:03 | Peereira7 | ¡La reacción de @Peereira7 es épica! 😱 | 9/10 | 318 | ⏳ pendiente |
@@ -40,10 +44,6 @@ _Actualizado: 04/12/2026 00:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-03 04:05 | Rubius | Rubius la lía en GTA VI por ir de sobrado 😂 | 8/10 | 1772 | ⏳ pendiente |
 | 2026-12-03 04:05 | IlloJuan | IlloJuan alucina con este easter egg de GTA VI 😱 | 7/10 | 469 | ⏳ pendiente |
 | 2026-12-03 04:05 | DjMaRiiO | DjMaRiiO se pega el susto del año en GTA VI 😱 | 8/10 | 353 | ⏳ pendiente |
-| 2026-12-03 00:06 | Peereira7 | Peereira7 sufre un susto tremendo con el agua 💦 | 9/10 | 454 | ⏳ pendiente |
-| 2026-12-03 00:06 | TheGrefg | TheGrefg descubre algo surrealista en GTA VI 🚗 | 8/10 | 486 | ⏳ pendiente |
-| 2026-12-03 00:06 | RyumiVT | RyumiVT explica cómo se coló en un hotel sin pagar 🏨 | 7/10 | 347 | ⏳ pendiente |
-| 2026-12-02 20:08 | DanielaAzuaje_ | DanielaAzuaje_ reacciona a su regalo en GTA VI | 7/10 | 392 | ⏳ pendiente |
 
 ## Configuración actual
 
