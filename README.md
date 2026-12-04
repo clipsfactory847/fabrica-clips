@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 04/12/2026 04:30 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 04/12/2026 04:37 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 30 | 219 |
-| 📩 Enviados a tu Telegram | 12 | 90 |
+| 🔎 Clips revisados por la IA | 33 | 222 |
+| 📩 Enviados a tu Telegram | 14 | 92 |
 | ✅ Aprobados | 0 | 11 |
 | ❌ Descartados | 0 | 7 |
 | 🚀 Enviados a publicar | 0 | 11 |
@@ -18,7 +18,7 @@ _Actualizado: 04/12/2026 04:30 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-04 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47263358933) |
+| ✅ | 2026-12-04 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47263358933) |
 | ✅ | 2026-12-04 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47232529249) |
 | ✅ | 2026-12-03 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47191290926) |
 | ✅ | 2026-12-03 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47145491412) |
@@ -29,6 +29,8 @@ _Actualizado: 04/12/2026 04:30 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-04 04:35 | IlloJuan | Andrés prueba la voz de ChatGPT y se queda en shock 😂 | 7/10 | 447 | ⏳ pendiente |
+| 2026-12-04 04:35 | IlloJuan | IlloJuan se encuentra el peor bug de la historia 🐢 | 8/10 | 328 | ⏳ pendiente |
 | 2026-12-04 00:05 | Peereira7 | El momento más surrealista de Peereira7 😂 | 9/10 | 1647 | ⏳ pendiente |
 | 2026-12-04 00:05 | IlloJuan | El susto más tonto de IlloJuan 😂 | 8/10 | 417 | ⏳ pendiente |
 | 2026-12-04 00:05 | aldo_geo | F en el chat por sus 5000 dólares 💸 | 8/10 | 342 | ⏳ pendiente |
@@ -42,8 +44,6 @@ _Actualizado: 04/12/2026 04:30 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-03 08:04 | IlloJuan | ¡IlloJuan alucina con el gore de GTA VI! 🍗 | 10/10 | 310 | ⏳ pendiente |
 | 2026-12-03 08:04 | juansguarnizo | ¡A JuanSGuarnizo casi se lo comen! 🐯 | 9/10 | 433 | ⏳ pendiente |
 | 2026-12-03 04:05 | Rubius | Rubius la lía en GTA VI por ir de sobrado 😂 | 8/10 | 1772 | ⏳ pendiente |
-| 2026-12-03 04:05 | IlloJuan | IlloJuan alucina con este easter egg de GTA VI 😱 | 7/10 | 469 | ⏳ pendiente |
-| 2026-12-03 04:05 | DjMaRiiO | DjMaRiiO se pega el susto del año en GTA VI 😱 | 8/10 | 353 | ⏳ pendiente |
 
 ## Configuración actual
 
