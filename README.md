@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 04/12/2026 08:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 04/12/2026 08:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 33 | 222 |
-| 📩 Enviados a tu Telegram | 14 | 92 |
+| 🔎 Clips revisados por la IA | 30 | 220 |
+| 📩 Enviados a tu Telegram | 13 | 90 |
 | ✅ Aprobados | 0 | 11 |
 | ❌ Descartados | 0 | 7 |
 | 🚀 Enviados a publicar | 0 | 11 |
@@ -18,7 +18,7 @@ _Actualizado: 04/12/2026 08:01 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-04 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47293878445) |
+| ✅ | 2026-12-04 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47293878445) |
 | ✅ | 2026-12-04 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47263358933) |
 | ✅ | 2026-12-04 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47232529249) |
 | ✅ | 2026-12-03 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47191290926) |
@@ -29,6 +29,8 @@ _Actualizado: 04/12/2026 08:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-04 08:07 | Peereira7 | Peereira7 flipa con lo que acaba de pasar en su directo | 8/10 | 305 | ⏳ pendiente |
+| 2026-12-04 08:07 | Aurorafractubela_uwu | El peor ASMR de la historia en Twitch | 7/10 | 343 | ⏳ pendiente |
 | 2026-12-04 04:35 | IlloJuan | Andrés prueba la voz de ChatGPT y se queda en shock 😂 | 7/10 | 447 | ⏳ pendiente |
 | 2026-12-04 04:35 | IlloJuan | IlloJuan se encuentra el peor bug de la historia 🐢 | 8/10 | 328 | ⏳ pendiente |
 | 2026-12-04 00:05 | Peereira7 | El momento más surrealista de Peereira7 😂 | 9/10 | 1647 | ⏳ pendiente |
@@ -42,8 +44,6 @@ _Actualizado: 04/12/2026 08:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-03 12:04 | Ache | ¡Le sale el TOKEN a @Ache mientras se hace un bocata! 😱 | 9/10 | 355 | ⏳ pendiente |
 | 2026-12-03 08:04 | Peereira7 | ¡Peereira7 casi pierde el directo por 1 segundo! 😱 | 8/10 | 332 | ⏳ pendiente |
 | 2026-12-03 08:04 | IlloJuan | ¡IlloJuan alucina con el gore de GTA VI! 🍗 | 10/10 | 310 | ⏳ pendiente |
-| 2026-12-03 08:04 | juansguarnizo | ¡A JuanSGuarnizo casi se lo comen! 🐯 | 9/10 | 433 | ⏳ pendiente |
-| 2026-12-03 04:05 | Rubius | Rubius la lía en GTA VI por ir de sobrado 😂 | 8/10 | 1772 | ⏳ pendiente |
 
 ## Configuración actual
 
