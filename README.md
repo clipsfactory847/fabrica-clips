@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 05/12/2026 08:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 05/12/2026 08:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 37 | 230 |
-| 📩 Enviados a tu Telegram | 11 | 91 |
+| 🔎 Clips revisados por la IA | 35 | 228 |
+| 📩 Enviados a tu Telegram | 10 | 91 |
 | ✅ Aprobados | 0 | 7 |
 | ❌ Descartados | 0 | 7 |
 | 🚀 Enviados a publicar | 0 | 7 |
@@ -18,7 +18,7 @@ _Actualizado: 05/12/2026 08:01 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-05 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47496900054) |
+| ✅ | 2026-12-05 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47496900054) |
 | ✅ | 2026-12-05 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47476325129) |
 | ✅ | 2026-12-05 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47451190432) |
 | ✅ | 2026-12-04 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47414194727) |
@@ -29,6 +29,7 @@ _Actualizado: 05/12/2026 08:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-05 08:03 | rivers_gg | Pensó que le estaban ligando en directo 😂 @rivers_gg | 8/10 | 608 | ⏳ pendiente |
 | 2026-12-05 04:02 | VEGETTA777 | El momento más tenso y caótico con VEGETTA777 en GTA 💸 | - | 316 | ⏳ pendiente |
 | 2026-12-05 00:02 | CrystalMolly | El momento más incómodo de CrystalMolly 💀 | 8/10 | 391 | ⏳ pendiente |
 | 2026-12-04 20:03 | Peereira7 | ¡SE BESAN EN DIRECTO Y PASA ESTO! 😂 con Peereira7 | 7/10 | 303 | ⏳ pendiente |
@@ -43,7 +44,6 @@ _Actualizado: 05/12/2026 08:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-04 04:35 | IlloJuan | Andrés prueba la voz de ChatGPT y se queda en shock 😂 | 7/10 | 447 | ⏳ pendiente |
 | 2026-12-04 04:35 | IlloJuan | IlloJuan se encuentra el peor bug de la historia 🐢 | 8/10 | 328 | ⏳ pendiente |
 | 2026-12-04 00:05 | Peereira7 | El momento más surrealista de Peereira7 😂 | 9/10 | 1647 | ⏳ pendiente |
-| 2026-12-04 00:05 | IlloJuan | El susto más tonto de IlloJuan 😂 | 8/10 | 417 | ⏳ pendiente |
 
 ## Configuración actual
 
