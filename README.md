@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 05/12/2026 00:00 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 05/12/2026 00:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 42 | 230 |
-| 📩 Enviados a tu Telegram | 15 | 91 |
+| 🔎 Clips revisados por la IA | 37 | 233 |
+| 📩 Enviados a tu Telegram | 12 | 92 |
 | ✅ Aprobados | 0 | 7 |
 | ❌ Descartados | 0 | 7 |
 | 🚀 Enviados a publicar | 0 | 7 |
@@ -18,7 +18,7 @@ _Actualizado: 05/12/2026 00:00 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-05 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47451190432) |
+| ✅ | 2026-12-05 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47451190432) |
 | ✅ | 2026-12-04 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47414194727) |
 | ✅ | 2026-12-04 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47371173221) |
 | ✅ | 2026-12-04 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47330313601) |
@@ -29,6 +29,7 @@ _Actualizado: 05/12/2026 00:00 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-05 00:02 | CrystalMolly | El momento más incómodo de CrystalMolly 💀 | 8/10 | 391 | ⏳ pendiente |
 | 2026-12-04 20:03 | Peereira7 | ¡SE BESAN EN DIRECTO Y PASA ESTO! 😂 con Peereira7 | 7/10 | 303 | ⏳ pendiente |
 | 2026-12-04 16:11 | Peereira7 | Peereira7 reacciona a una proposición absurdamente directa en directo | 8/10 | 931 | ⏳ pendiente |
 | 2026-12-04 16:11 | Peereira7 | Peereira7 cuenta una milonga épica de cómo consiguió una skin en Twitc | 7/10 | 351 | ⏳ pendiente |
@@ -43,7 +44,6 @@ _Actualizado: 05/12/2026 00:00 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-04 00:05 | Peereira7 | El momento más surrealista de Peereira7 😂 | 9/10 | 1647 | ⏳ pendiente |
 | 2026-12-04 00:05 | IlloJuan | El susto más tonto de IlloJuan 😂 | 8/10 | 417 | ⏳ pendiente |
 | 2026-12-04 00:05 | aldo_geo | F en el chat por sus 5000 dólares 💸 | 8/10 | 342 | ⏳ pendiente |
-| 2026-12-04 00:05 | Peereira7 | Peereira7 no puede con este juego 🎮 | 7/10 | 334 | ⏳ pendiente |
 
 ## Configuración actual
 
