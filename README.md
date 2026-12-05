@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 05/12/2026 16:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 05/12/2026 16:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 28 | 226 |
-| 📩 Enviados a tu Telegram | 9 | 89 |
+| 🔎 Clips revisados por la IA | 33 | 227 |
+| 📩 Enviados a tu Telegram | 11 | 90 |
 | ✅ Aprobados | 0 | 7 |
 | ❌ Descartados | 0 | 7 |
 | 🚀 Enviados a publicar | 0 | 7 |
@@ -18,7 +18,7 @@ _Actualizado: 05/12/2026 16:01 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-05 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47539491145) |
+| ✅ | 2026-12-05 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47539491145) |
 | ✅ | 2026-12-05 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47517380121) |
 | ✅ | 2026-12-05 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47496900054) |
 | ✅ | 2026-12-05 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47476325129) |
@@ -29,6 +29,8 @@ _Actualizado: 05/12/2026 16:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-05 16:03 | Staryuuki | El peor pasajero en el coche de Staryuuki 😱 | 8/10 | 402 | ⏳ pendiente |
+| 2026-12-05 16:03 | Doble | Doble no perdona a nadie en Fortnite 💥 | 7/10 | 579 | ⏳ pendiente |
 | 2026-12-05 08:03 | rivers_gg | Pensó que le estaban ligando en directo 😂 @rivers_gg | 8/10 | 608 | ⏳ pendiente |
 | 2026-12-05 04:02 | VEGETTA777 | El momento más tenso y caótico con VEGETTA777 en GTA 💸 | - | 316 | ⏳ pendiente |
 | 2026-12-05 00:02 | CrystalMolly | El momento más incómodo de CrystalMolly 💀 | 8/10 | 391 | ⏳ pendiente |
@@ -42,8 +44,6 @@ _Actualizado: 05/12/2026 16:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-04 08:07 | Peereira7 | Peereira7 flipa con lo que acaba de pasar en su directo | 8/10 | 305 | ⏳ pendiente |
 | 2026-12-04 08:07 | Aurorafractubela_uwu | El peor ASMR de la historia en Twitch | 7/10 | 343 | ⏳ pendiente |
 | 2026-12-04 04:35 | IlloJuan | Andrés prueba la voz de ChatGPT y se queda en shock 😂 | 7/10 | 447 | ⏳ pendiente |
-| 2026-12-04 04:35 | IlloJuan | IlloJuan se encuentra el peor bug de la historia 🐢 | 8/10 | 328 | ⏳ pendiente |
-| 2026-12-04 00:05 | Peereira7 | El momento más surrealista de Peereira7 😂 | 9/10 | 1647 | ⏳ pendiente |
 
 ## Configuración actual
 
