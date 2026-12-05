@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 05/12/2026 20:00 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 05/12/2026 20:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 22 | 227 |
-| 📩 Enviados a tu Telegram | 6 | 90 |
+| 🔎 Clips revisados por la IA | 19 | 230 |
+| 📩 Enviados a tu Telegram | 6 | 91 |
 | ✅ Aprobados | 0 | 7 |
 | ❌ Descartados | 0 | 7 |
 | 🚀 Enviados a publicar | 0 | 7 |
@@ -18,7 +18,7 @@ _Actualizado: 05/12/2026 20:00 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-05 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47562867955) |
+| ✅ | 2026-12-05 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47562867955) |
 | ✅ | 2026-12-05 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47539491145) |
 | ✅ | 2026-12-05 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47517380121) |
 | ✅ | 2026-12-05 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47496900054) |
@@ -29,6 +29,7 @@ _Actualizado: 05/12/2026 20:00 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-05 20:02 | Doble | La peor decisión en Fortnite con @Doble 😂 | - | 406 | ⏳ pendiente |
 | 2026-12-05 16:03 | Staryuuki | El peor pasajero en el coche de Staryuuki 😱 | 8/10 | 402 | ⏳ pendiente |
 | 2026-12-05 16:03 | Doble | Doble no perdona a nadie en Fortnite 💥 | 7/10 | 579 | ⏳ pendiente |
 | 2026-12-05 08:03 | rivers_gg | Pensó que le estaban ligando en directo 😂 @rivers_gg | 8/10 | 608 | ⏳ pendiente |
@@ -43,7 +44,6 @@ _Actualizado: 05/12/2026 20:00 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-04 12:07 | DjMaRiiO | DjMaRiiO es PILLADO por Noe en directo 🤣 | 9/10 | 340 | ⏳ pendiente |
 | 2026-12-04 08:07 | Peereira7 | Peereira7 flipa con lo que acaba de pasar en su directo | 8/10 | 305 | ⏳ pendiente |
 | 2026-12-04 08:07 | Aurorafractubela_uwu | El peor ASMR de la historia en Twitch | 7/10 | 343 | ⏳ pendiente |
-| 2026-12-04 04:35 | IlloJuan | Andrés prueba la voz de ChatGPT y se queda en shock 😂 | 7/10 | 447 | ⏳ pendiente |
 
 ## Configuración actual
 
