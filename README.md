@@ -1,6 +1,6 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 04/12/2026 23:50 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 05/12/2026 00:00 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
@@ -18,12 +18,12 @@ _Actualizado: 04/12/2026 23:50 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
+| ⏳ | 2026-12-05 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47451190432) |
 | ✅ | 2026-12-04 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47414194727) |
 | ✅ | 2026-12-04 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47371173221) |
 | ✅ | 2026-12-04 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47330313601) |
 | ✅ | 2026-12-04 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47293878445) |
 | ✅ | 2026-12-04 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47263358933) |
-| ✅ | 2026-12-04 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47232529249) |
 
 ## Últimos clips enviados
 
