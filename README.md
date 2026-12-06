@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 06/12/2026 00:00 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 06/12/2026 00:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 19 | 220 |
-| 📩 Enviados a tu Telegram | 6 | 87 |
+| 🔎 Clips revisados por la IA | 20 | 219 |
+| 📩 Enviados a tu Telegram | 8 | 87 |
 | ✅ Aprobados | 0 | 7 |
 | ❌ Descartados | 0 | 7 |
 | 🚀 Enviados a publicar | 0 | 7 |
@@ -18,7 +18,7 @@ _Actualizado: 06/12/2026 00:00 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-06 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47585443567) |
+| ✅ | 2026-12-06 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47585443567) |
 | ✅ | 2026-12-05 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47562867955) |
 | ✅ | 2026-12-05 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47539491145) |
 | ✅ | 2026-12-05 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47517380121) |
@@ -29,6 +29,9 @@ _Actualizado: 06/12/2026 00:00 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-06 00:03 | Peereira7 | Peereira7 pierde los papeles en directo 💀 | 7/10 | 1294 | ⏳ pendiente |
+| 2026-12-06 00:03 | ramWTF | ¡Consigue el TOKEN en el ÚLTIMO minuto! 😂 @ramWTF | 8/10 | 325 | ⏳ pendiente |
+| 2026-12-06 00:03 | TheGrefg | La mayor F de TheGrefg con el token de Fortnite 😭 | 7/10 | 390 | ⏳ pendiente |
 | 2026-12-05 20:02 | Doble | La peor decisión en Fortnite con @Doble 😂 | - | 406 | ⏳ pendiente |
 | 2026-12-05 16:03 | Staryuuki | El peor pasajero en el coche de Staryuuki 😱 | 8/10 | 402 | ⏳ pendiente |
 | 2026-12-05 16:03 | Doble | Doble no perdona a nadie en Fortnite 💥 | 7/10 | 579 | ⏳ pendiente |
@@ -41,9 +44,6 @@ _Actualizado: 06/12/2026 00:00 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-04 16:11 | DjMaRiiO | DjMaRiiO descubre un bug absurdísimo en GTA VI | 9/10 | 401 | ⏳ pendiente |
 | 2026-12-04 16:11 | DjMaRiiO | DjMaRiiO vive un instante totalmente cinematográfico en GTA VI | 8/10 | 327 | ⏳ pendiente |
 | 2026-12-04 16:11 | DanielaAzuaje_ | DanielaAzuaje_ se confunde de manera absurda en GTA VI | 7/10 | 303 | ⏳ pendiente |
-| 2026-12-04 12:07 | DjMaRiiO | DjMaRiiO es PILLADO por Noe en directo 🤣 | 9/10 | 340 | ⏳ pendiente |
-| 2026-12-04 08:07 | Peereira7 | Peereira7 flipa con lo que acaba de pasar en su directo | 8/10 | 305 | ⏳ pendiente |
-| 2026-12-04 08:07 | Aurorafractubela_uwu | El peor ASMR de la historia en Twitch | 7/10 | 343 | ⏳ pendiente |
 
 ## Configuración actual
 
