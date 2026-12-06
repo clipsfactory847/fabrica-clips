@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 06/12/2026 08:00 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 06/12/2026 08:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 22 | 218 |
-| 📩 Enviados a tu Telegram | 8 | 85 |
+| 🔎 Clips revisados por la IA | 24 | 219 |
+| 📩 Enviados a tu Telegram | 8 | 84 |
 | ✅ Aprobados | 0 | 7 |
 | ❌ Descartados | 0 | 7 |
 | 🚀 Enviados a publicar | 0 | 7 |
@@ -18,7 +18,7 @@ _Actualizado: 06/12/2026 08:00 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-06 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47625655338) |
+| ✅ | 2026-12-06 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47625655338) |
 | ✅ | 2026-12-06 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47606071334) |
 | ✅ | 2026-12-06 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47585443567) |
 | ✅ | 2026-12-05 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47562867955) |
@@ -29,6 +29,7 @@ _Actualizado: 06/12/2026 08:00 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-06 08:02 | ibai | Ibai no puede con este tropiezo en directo 😂 | 7/10 | 319 | ⏳ pendiente |
 | 2026-12-06 04:02 | IlloJuan | La carrera de IlloJuan no acaba como esperaba 💥 | 8/10 | 355 | ⏳ pendiente |
 | 2026-12-06 00:03 | Peereira7 | Peereira7 pierde los papeles en directo 💀 | 7/10 | 1294 | ⏳ pendiente |
 | 2026-12-06 00:03 | ramWTF | ¡Consigue el TOKEN en el ÚLTIMO minuto! 😂 @ramWTF | 8/10 | 325 | ⏳ pendiente |
@@ -43,7 +44,6 @@ _Actualizado: 06/12/2026 08:00 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-04 16:11 | Peereira7 | Peereira7 reacciona a una proposición absurdamente directa en directo | 8/10 | 931 | ⏳ pendiente |
 | 2026-12-04 16:11 | Peereira7 | Peereira7 cuenta una milonga épica de cómo consiguió una skin en Twitc | 7/10 | 351 | ⏳ pendiente |
 | 2026-12-04 16:11 | DjMaRiiO | DjMaRiiO descubre un bug absurdísimo en GTA VI | 9/10 | 401 | ⏳ pendiente |
-| 2026-12-04 16:11 | DjMaRiiO | DjMaRiiO vive un instante totalmente cinematográfico en GTA VI | 8/10 | 327 | ⏳ pendiente |
 
 ## Configuración actual
 
