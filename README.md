@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 07/12/2026 00:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 07/12/2026 00:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 31 | 219 |
-| 📩 Enviados a tu Telegram | 8 | 81 |
+| 🔎 Clips revisados por la IA | 34 | 216 |
+| 📩 Enviados a tu Telegram | 6 | 78 |
 | ✅ Aprobados | 0 | 4 |
 | ❌ Descartados | 0 | 3 |
 | 🚀 Enviados a publicar | 0 | 4 |
@@ -18,7 +18,7 @@ _Actualizado: 07/12/2026 00:01 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-07 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47719589326) |
+| ✅ | 2026-12-07 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47719589326) |
 | ✅ | 2026-12-06 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47694924813) |
 | ✅ | 2026-12-06 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47670392156) |
 | ✅ | 2026-12-06 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47646857242) |
@@ -29,6 +29,7 @@ _Actualizado: 07/12/2026 00:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-07 00:03 | IlloJuan | El misterio del avión con IlloJuan en GTA ✈️ | 9/10 | 336 | ⏳ pendiente |
 | 2026-12-06 20:05 | IlloJuan | El tremendo susto de IlloJuan en pleno directo ⚡😂 | 9/10 | 602 | ⏳ pendiente |
 | 2026-12-06 20:05 | Roier | Roier no se cree lo que acaba de pasar en directo 📸🤣 | 8/10 | 342 | ⏳ pendiente |
 | 2026-12-06 12:03 | IlloJuan | IlloJuan se confía en GTA y pasa esto 😂 | 8/10 | 347 | ⏳ pendiente |
@@ -43,7 +44,6 @@ _Actualizado: 07/12/2026 00:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-05 08:03 | rivers_gg | Pensó que le estaban ligando en directo 😂 @rivers_gg | 8/10 | 608 | ⏳ pendiente |
 | 2026-12-05 04:02 | VEGETTA777 | El momento más tenso y caótico con VEGETTA777 en GTA 💸 | - | 316 | ⏳ pendiente |
 | 2026-12-05 00:02 | CrystalMolly | El momento más incómodo de CrystalMolly 💀 | 8/10 | 391 | ⏳ pendiente |
-| 2026-12-04 20:03 | Peereira7 | ¡SE BESAN EN DIRECTO Y PASA ESTO! 😂 con Peereira7 | 7/10 | 303 | ⏳ pendiente |
 
 ## Configuración actual
 
