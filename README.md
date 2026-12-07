@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 07/12/2026 04:10 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 07/12/2026 04:20 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 29 | 207 |
-| 📩 Enviados a tu Telegram | 5 | 75 |
+| 🔎 Clips revisados por la IA | 38 | 216 |
+| 📩 Enviados a tu Telegram | 8 | 78 |
 | ✅ Aprobados | 0 | 4 |
 | ❌ Descartados | 0 | 3 |
 | 🚀 Enviados a publicar | 0 | 4 |
@@ -18,7 +18,7 @@ _Actualizado: 07/12/2026 04:10 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-07 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47746235339) |
+| ✅ | 2026-12-07 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47746235339) |
 | ✅ | 2026-12-07 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47719589326) |
 | ✅ | 2026-12-06 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47694924813) |
 | ✅ | 2026-12-06 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47670392156) |
@@ -29,6 +29,9 @@ _Actualizado: 07/12/2026 04:10 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-07 04:10 | IlloJuan | El aterrizaje más corto de IlloJuan en GTA VI 🤣 | 10/10 | 1193 | ⏳ pendiente |
+| 2026-12-07 04:10 | marinaifx | Marinaifx y su momento menos chill en Minecraft 💀 | 7/10 | 457 | ⏳ pendiente |
+| 2026-12-07 04:10 | IlloJuan | El momento más inesperado de IlloJuan en GTA VI 😳 | 9/10 | 325 | ⏳ pendiente |
 | 2026-12-07 00:03 | IlloJuan | El misterio del avión con IlloJuan en GTA ✈️ | 9/10 | 336 | ⏳ pendiente |
 | 2026-12-06 20:05 | IlloJuan | El tremendo susto de IlloJuan en pleno directo ⚡😂 | 9/10 | 602 | ⏳ pendiente |
 | 2026-12-06 20:05 | Roier | Roier no se cree lo que acaba de pasar en directo 📸🤣 | 8/10 | 342 | ⏳ pendiente |
@@ -41,9 +44,6 @@ _Actualizado: 07/12/2026 04:10 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-05 20:02 | Doble | La peor decisión en Fortnite con @Doble 😂 | - | 406 | ⏳ pendiente |
 | 2026-12-05 16:03 | Staryuuki | El peor pasajero en el coche de Staryuuki 😱 | 8/10 | 402 | ⏳ pendiente |
 | 2026-12-05 16:03 | Doble | Doble no perdona a nadie en Fortnite 💥 | 7/10 | 579 | ⏳ pendiente |
-| 2026-12-05 08:03 | rivers_gg | Pensó que le estaban ligando en directo 😂 @rivers_gg | 8/10 | 608 | ⏳ pendiente |
-| 2026-12-05 04:02 | VEGETTA777 | El momento más tenso y caótico con VEGETTA777 en GTA 💸 | - | 316 | ⏳ pendiente |
-| 2026-12-05 00:02 | CrystalMolly | El momento más incómodo de CrystalMolly 💀 | 8/10 | 391 | ⏳ pendiente |
 
 ## Configuración actual
 
