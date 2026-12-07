@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 07/12/2026 12:03 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 07/12/2026 12:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 35 | 219 |
-| 📩 Enviados a tu Telegram | 8 | 79 |
+| 🔎 Clips revisados por la IA | 37 | 217 |
+| 📩 Enviados a tu Telegram | 9 | 79 |
 | ✅ Aprobados | 0 | 4 |
 | ❌ Descartados | 0 | 3 |
 | 🚀 Enviados a publicar | 0 | 4 |
@@ -18,7 +18,7 @@ _Actualizado: 07/12/2026 12:03 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-07 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47815718712) |
+| ✅ | 2026-12-07 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47815718712) |
 | ✅ | 2026-12-07 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47776538305) |
 | ✅ | 2026-12-07 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47746235339) |
 | ✅ | 2026-12-07 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47719589326) |
@@ -29,6 +29,7 @@ _Actualizado: 07/12/2026 12:03 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-07 12:06 | IlloJuan | ¡Sobrevive de milagro en GTA VI! 😱 IlloJuan | 9/10 | 300 | ⏳ pendiente |
 | 2026-12-07 08:04 | IlloJuan | La reacción de IlloJuan al ver este detalle en GTA VI 🐍 | 9/10 | 302 | ⏳ pendiente |
 | 2026-12-07 08:04 | DanielaAzuaje_ | El divertido dilema de Daniela Azuaje con GTA VI 😂 | 8/10 | 426 | ⏳ pendiente |
 | 2026-12-07 04:10 | IlloJuan | El aterrizaje más corto de IlloJuan en GTA VI 🤣 | 10/10 | 1193 | ⏳ pendiente |
@@ -43,7 +44,6 @@ _Actualizado: 07/12/2026 12:03 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-06 00:03 | Peereira7 | Peereira7 pierde los papeles en directo 💀 | 7/10 | 1294 | ⏳ pendiente |
 | 2026-12-06 00:03 | ramWTF | ¡Consigue el TOKEN en el ÚLTIMO minuto! 😂 @ramWTF | 8/10 | 325 | ⏳ pendiente |
 | 2026-12-06 00:03 | TheGrefg | La mayor F de TheGrefg con el token de Fortnite 😭 | 7/10 | 390 | ⏳ pendiente |
-| 2026-12-05 20:02 | Doble | La peor decisión en Fortnite con @Doble 😂 | - | 406 | ⏳ pendiente |
 
 ## Configuración actual
 
