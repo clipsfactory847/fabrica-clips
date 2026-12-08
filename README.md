@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 08/12/2026 04:00 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 08/12/2026 04:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 31 | 223 |
-| 📩 Enviados a tu Telegram | 9 | 77 |
+| 🔎 Clips revisados por la IA | 29 | 228 |
+| 📩 Enviados a tu Telegram | 10 | 79 |
 | ✅ Aprobados | 0 | 4 |
 | ❌ Descartados | 0 | 3 |
 | 🚀 Enviados a publicar | 0 | 4 |
@@ -18,7 +18,7 @@ _Actualizado: 08/12/2026 04:00 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-08 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47983218469) |
+| ✅ | 2026-12-08 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47983218469) |
 | ✅ | 2026-12-08 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47949796436) |
 | ✅ | 2026-12-07 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47906351456) |
 | ✅ | 2026-12-07 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47861094477) |
@@ -29,6 +29,10 @@ _Actualizado: 08/12/2026 04:00 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-08 04:04 | Rubius | Rubius y el momento más épico en GTA VI 🏀 | 10/10 | 672 | ⏳ pendiente |
+| 2026-12-08 04:04 | Rubius | Rubius pide el VAR en GTA VI ⚽ | 9/10 | 370 | ⏳ pendiente |
+| 2026-12-08 04:04 | skain | Skain muere de la forma más tonta 💀 | 8/10 | 300 | ⏳ pendiente |
+| 2026-12-08 04:04 | juansguarnizo | JuanSGuarnizo pierde los nervios en GTA 🌊 | 7/10 | 356 | ⏳ pendiente |
 | 2026-12-08 00:07 | Zeling | El comentario más inesperado de Zeling cocinando 🍣 | 8/10 | 302 | ⏳ pendiente |
 | 2026-12-08 00:07 | IlloJuan | IlloJuan no entiende qué acaba de pasar en GTA 🤣 | 8/10 | 385 | ⏳ pendiente |
 | 2026-12-07 20:05 | auronplay | Auronplay probando el nuevo GTA VI 😱 | 9/10 | 321 | ⏳ pendiente |
@@ -40,10 +44,6 @@ _Actualizado: 08/12/2026 04:00 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-07 04:10 | IlloJuan | El momento más inesperado de IlloJuan en GTA VI 😳 | 9/10 | 325 | ⏳ pendiente |
 | 2026-12-07 00:03 | IlloJuan | El misterio del avión con IlloJuan en GTA ✈️ | 9/10 | 336 | ⏳ pendiente |
 | 2026-12-06 20:05 | IlloJuan | El tremendo susto de IlloJuan en pleno directo ⚡😂 | 9/10 | 602 | ⏳ pendiente |
-| 2026-12-06 20:05 | Roier | Roier no se cree lo que acaba de pasar en directo 📸🤣 | 8/10 | 342 | ⏳ pendiente |
-| 2026-12-06 12:03 | IlloJuan | IlloJuan se confía en GTA y pasa esto 😂 | 8/10 | 347 | ⏳ pendiente |
-| 2026-12-06 08:02 | ibai | Ibai no puede con este tropiezo en directo 😂 | 7/10 | 319 | ⏳ pendiente |
-| 2026-12-06 04:02 | IlloJuan | La carrera de IlloJuan no acaba como esperaba 💥 | 8/10 | 355 | ⏳ pendiente |
 
 ## Configuración actual
 
