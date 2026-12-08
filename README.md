@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 08/12/2026 08:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 08/12/2026 08:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 29 | 228 |
-| 📩 Enviados a tu Telegram | 10 | 79 |
+| 🔎 Clips revisados por la IA | 28 | 230 |
+| 📩 Enviados a tu Telegram | 11 | 81 |
 | ✅ Aprobados | 0 | 0 |
 | ❌ Descartados | 0 | 0 |
 | 🚀 Enviados a publicar | 0 | 0 |
@@ -18,7 +18,7 @@ _Actualizado: 08/12/2026 08:01 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-08 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48015606165) |
+| ✅ | 2026-12-08 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48015606165) |
 | ✅ | 2026-12-08 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47983218469) |
 | ✅ | 2026-12-08 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47949796436) |
 | ✅ | 2026-12-07 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47906351456) |
@@ -29,6 +29,9 @@ _Actualizado: 08/12/2026 08:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-08 08:03 | Rubius | ¡Rubius alucina con el VAR en GTA VI! ⚽ | 10/10 | 476 | ⏳ pendiente |
+| 2026-12-08 08:03 | marinaifx | Marinaifx descubre algo increíble en Minecraft 😱 | 7/10 | 346 | ⏳ pendiente |
+| 2026-12-08 08:03 | Rubius | Rubius no encuentra la pelota en GTA VI 😂 | 8/10 | 351 | ⏳ pendiente |
 | 2026-12-08 04:04 | Rubius | Rubius y el momento más épico en GTA VI 🏀 | 10/10 | 672 | ⏳ pendiente |
 | 2026-12-08 04:04 | Rubius | Rubius pide el VAR en GTA VI ⚽ | 9/10 | 370 | ⏳ pendiente |
 | 2026-12-08 04:04 | skain | Skain muere de la forma más tonta 💀 | 8/10 | 300 | ⏳ pendiente |
@@ -41,9 +44,6 @@ _Actualizado: 08/12/2026 08:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-07 08:04 | DanielaAzuaje_ | El divertido dilema de Daniela Azuaje con GTA VI 😂 | 8/10 | 426 | ⏳ pendiente |
 | 2026-12-07 04:10 | IlloJuan | El aterrizaje más corto de IlloJuan en GTA VI 🤣 | 10/10 | 1193 | ⏳ pendiente |
 | 2026-12-07 04:10 | marinaifx | Marinaifx y su momento menos chill en Minecraft 💀 | 7/10 | 457 | ⏳ pendiente |
-| 2026-12-07 04:10 | IlloJuan | El momento más inesperado de IlloJuan en GTA VI 😳 | 9/10 | 325 | ⏳ pendiente |
-| 2026-12-07 00:03 | IlloJuan | El misterio del avión con IlloJuan en GTA ✈️ | 9/10 | 336 | ⏳ pendiente |
-| 2026-12-06 20:05 | IlloJuan | El tremendo susto de IlloJuan en pleno directo ⚡😂 | 9/10 | 602 | ⏳ pendiente |
 
 ## Configuración actual
 
