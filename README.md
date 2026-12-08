@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 08/12/2026 00:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 08/12/2026 00:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 35 | 221 |
-| 📩 Enviados a tu Telegram | 8 | 77 |
+| 🔎 Clips revisados por la IA | 31 | 223 |
+| 📩 Enviados a tu Telegram | 9 | 77 |
 | ✅ Aprobados | 0 | 4 |
 | ❌ Descartados | 0 | 3 |
 | 🚀 Enviados a publicar | 0 | 4 |
@@ -18,7 +18,7 @@ _Actualizado: 08/12/2026 00:01 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-08 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47949796436) |
+| ✅ | 2026-12-08 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47949796436) |
 | ✅ | 2026-12-07 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47906351456) |
 | ✅ | 2026-12-07 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47861094477) |
 | ✅ | 2026-12-07 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/47815718712) |
@@ -29,6 +29,8 @@ _Actualizado: 08/12/2026 00:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-08 00:07 | Zeling | El comentario más inesperado de Zeling cocinando 🍣 | 8/10 | 302 | ⏳ pendiente |
+| 2026-12-08 00:07 | IlloJuan | IlloJuan no entiende qué acaba de pasar en GTA 🤣 | 8/10 | 385 | ⏳ pendiente |
 | 2026-12-07 20:05 | auronplay | Auronplay probando el nuevo GTA VI 😱 | 9/10 | 321 | ⏳ pendiente |
 | 2026-12-07 12:06 | IlloJuan | ¡Sobrevive de milagro en GTA VI! 😱 IlloJuan | 9/10 | 300 | ⏳ pendiente |
 | 2026-12-07 08:04 | IlloJuan | La reacción de IlloJuan al ver este detalle en GTA VI 🐍 | 9/10 | 302 | ⏳ pendiente |
@@ -42,8 +44,6 @@ _Actualizado: 08/12/2026 00:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-06 12:03 | IlloJuan | IlloJuan se confía en GTA y pasa esto 😂 | 8/10 | 347 | ⏳ pendiente |
 | 2026-12-06 08:02 | ibai | Ibai no puede con este tropiezo en directo 😂 | 7/10 | 319 | ⏳ pendiente |
 | 2026-12-06 04:02 | IlloJuan | La carrera de IlloJuan no acaba como esperaba 💥 | 8/10 | 355 | ⏳ pendiente |
-| 2026-12-06 00:03 | Peereira7 | Peereira7 pierde los papeles en directo 💀 | 7/10 | 1294 | ⏳ pendiente |
-| 2026-12-06 00:03 | ramWTF | ¡Consigue el TOKEN en el ÚLTIMO minuto! 😂 @ramWTF | 8/10 | 325 | ⏳ pendiente |
 
 ## Configuración actual
 
