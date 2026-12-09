@@ -41,7 +41,8 @@ cuentas:
     horas_tendencia: 12      # ventana para calcular lo más viral
 
     # ----- CALIDAD -----
-    clips_por_ejecucion: 5   # máximo de clips que te llegan cada vez
+    clips_por_ejecucion: 3   # máximo de clips que te llegan cada ronda (hay 2 rondas al día: 13 y 21 h)
+    max_clips_dia: 6         # tope de seguridad: nunca más de 6 en 24 horas
     candidatos_a_revisar: 30 # cuántos clips populares analiza la IA cada vez
     # Juegos que más se ven: al menos este porcentaje de los clips revisados será de ellos
     juegos_prioritarios: ["Fortnite", "Grand Theft Auto"]
