@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 09/12/2026 20:00 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 09/12/2026 20:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 41 | 230 |
-| 📩 Enviados a tu Telegram | 10 | 73 |
+| 🔎 Clips revisados por la IA | 44 | 231 |
+| 📩 Enviados a tu Telegram | 9 | 72 |
 | ✅ Aprobados | 0 | 0 |
 | ❌ Descartados | 0 | 0 |
 | 🚀 Enviados a publicar | 0 | 0 |
@@ -18,7 +18,7 @@ _Actualizado: 09/12/2026 20:00 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-09 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48392640622) |
+| ✅ | 2026-12-09 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48392640622) |
 | ✅ | 2026-12-09 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48343588996) |
 | ✅ | 2026-12-09 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48297204731) |
 | ✅ | 2026-12-09 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48256937429) |
@@ -29,6 +29,7 @@ _Actualizado: 09/12/2026 20:00 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-09 20:03 | BaityBait | BaityBait tiene que recordar que está casado 😂 | 7/10 | 417 | ⏳ pendiente |
 | 2026-12-09 16:05 | Peereira7 | La surrealista historia de Peereira7 que nadie esperaba 😳 | 7/10 | 1918 | ⏳ pendiente |
 | 2026-12-09 16:05 | Peereira7 | El método científico de Peereira7 para cazar impostores 🧠 | 7/10 | 1083 | ⏳ pendiente |
 | 2026-12-09 12:03 | Zeling | El troleo inesperado de Zeling a un fan 😂 | 8/10 | 338 | ⏳ pendiente |
@@ -43,7 +44,6 @@ _Actualizado: 09/12/2026 20:00 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-08 08:03 | Rubius | ¡Rubius alucina con el VAR en GTA VI! ⚽ | 10/10 | 476 | ⏳ pendiente |
 | 2026-12-08 08:03 | marinaifx | Marinaifx descubre algo increíble en Minecraft 😱 | 7/10 | 346 | ⏳ pendiente |
 | 2026-12-08 08:03 | Rubius | Rubius no encuentra la pelota en GTA VI 😂 | 8/10 | 351 | ⏳ pendiente |
-| 2026-12-08 04:04 | Rubius | Rubius y el momento más épico en GTA VI 🏀 | 10/10 | 672 | ⏳ pendiente |
 
 ## Configuración actual
 
