@@ -129,8 +129,8 @@ def escribir_readme() -> None:
         f"- **Categorías:** {', '.join(cuenta.get('categorias', []))}",
         f"- **Streamers vigilados:** {', '.join(cuenta.get('streamers', []))}",
         f"- **Nota mínima:** {cuenta.get('puntuacion_minima')} · **Clips por ronda:** {cuenta.get('clips_por_ejecucion')}"
-        f" · **Rondas:** cada 4 horas",
-        "- **Publicación:** Buffer → YouTube (automático) y TikTok (aviso al móvil)",
+        f" · **Rondas:** 2 al día (13 y 21 h, Madrid)",
+        "- **Publicación:** Buffer → YouTube e Instagram (automático) y TikTok (aviso al móvil)",
         "", "_Para cambiar la configuración, edita `config/cuentas.yaml`._", "",
     ]
     (RAIZ / "README.md").write_text("\n".join(lineas), encoding="utf-8")

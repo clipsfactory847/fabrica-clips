@@ -51,14 +51,36 @@ def alojar_video(ruta: Path, nombre: str) -> str:
             f"https://uploads.github.com/repos/{repo}/releases/{rel['id']}/assets",
             params={"name": nombre}, data=f,
             headers={**h, "Content-Type": "video/mp4"}, timeout=600)
+    if r.status_code == 422:  # ya estaba guardado de antes: usamos ese
+        for a in _todos_los_videos(rel, h, repo):
+            if a["name"] == nombre:
+                return a["browser_download_url"]
     if r.status_code not in (200, 201):
         raise RuntimeError(f"No pude guardar el vídeo en GitHub: {r.text[:300]}")
     _limpiar_antiguos(rel, h, repo)
     return r.json()["browser_download_url"]
 
 
+def _todos_los_videos(rel: dict, h: dict, repo: str) -> list:
+    """Lista TODOS los vídeos guardados (GitHub solo da 30 de golpe, hay que pedirlos por páginas)."""
+    todos, pagina = [], 1
+    while True:
+        r = requests.get(f"https://api.github.com/repos/{repo}/releases/{rel['id']}/assets",
+                         params={"per_page": 100, "page": pagina}, headers=h, timeout=30)
+        lote = r.json() if r.status_code == 200 else []
+        todos += lote
+        if len(lote) < 100:
+            return todos
+        pagina += 1
+
+
 def _limpiar_antiguos(rel: dict, h: dict, repo: str, maximo: int = 300) -> None:
-    activos = sorted(rel.get("assets", []), key=lambda a: a["created_at"])
+    """Borra los vídeos más viejos para no llegar al límite de 1000 de GitHub."""
+    try:
+        activos = sorted(_todos_los_videos(rel, h, repo), key=lambda a: a["created_at"])
+    except Exception as e:
+        log(f"No pude revisar los vídeos guardados: {e}")
+        return
     for a in activos[: max(0, len(activos) - maximo)]:
         requests.delete(f"https://api.github.com/repos/{repo}/releases/assets/{a['id']}", headers=h, timeout=30)
 

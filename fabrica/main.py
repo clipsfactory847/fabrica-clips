@@ -3,6 +3,7 @@ Busca los clips de Twitch que más se están viendo → la IA elige los que más
 los edita en vertical con subtítulos → te los manda a Telegram para aprobarlos."""
 import os
 import shutil
+import time
 from datetime import datetime, timezone
 import sys
 import tempfile
@@ -184,7 +185,21 @@ def elegir_variados(notas: list, por_id: dict, cuenta: dict, maximo: int) -> lis
     return elegidos
 
 
+def enviados_ultimas_24h(estado: Estado) -> int:
+    """Cuántos clips te ha mandado el bot a Telegram en las últimas 24 horas."""
+    limite = time.strftime("%Y-%m-%d %H:%M", time.gmtime(time.time() - 24 * 3600))
+    return sum(1 for c in estado.datos["clips"].values()
+               if c.get("resultado") == "enviado" and c.get("fecha", "") >= limite)
+
+
 def procesar_clips_populares(cuenta: dict, estado: Estado) -> int:
+    tope_dia = cuenta.get("max_clips_dia")
+    hueco_dia = None
+    if tope_dia:
+        hueco_dia = int(tope_dia) - enviados_ultimas_24h(estado)
+        if hueco_dia <= 0:
+            log(f"Ya te he mandado {tope_dia} clips en las últimas 24 h. No mando más hasta que pase.")
+            return 0
     candidatos, tendencias = buscar_clips_populares(cuenta, estado)
     if not candidatos:
         log("No hay clips nuevos que superen el mínimo de visualizaciones.")
@@ -230,6 +245,8 @@ def procesar_clips_populares(cuenta: dict, estado: Estado) -> int:
                                vistas=p["vistas"], nota=nota, resultado="revisado")
 
         maximo = int(cuenta.get("clips_por_ejecucion", 3))
+        if hueco_dia is not None:
+            maximo = max(0, min(maximo, hueco_dia))
         if not notas and ia.ULTIMO_MEJOR and ia.ULTIMO_MEJOR["puntuacion"] >= cuenta.get("nota_rescate", 6):
             log(f"Ninguno llega a la nota mínima; te mando el mejor de la ronda ({ia.ULTIMO_MEJOR['puntuacion']}/10).")
             notas = [ia.ULTIMO_MEJOR]
