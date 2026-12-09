@@ -8479,6 +8479,36 @@
       "nota": null,
       "resultado": "revisado",
       "fecha": "2026-12-09 04:04"
+    },
+    "GrossTacitBarracudaPMSTwin-m3HNFBlJRZcPO1QJ": {
+      "streamer": "rivers_gg",
+      "titulo": "Jajajaja",
+      "vistas": 319,
+      "nota": null,
+      "resultado": "revisado",
+      "fecha": "2026-12-09 08:02"
+    },
+    "TallDullGrouseEagleEye-dmnw0RZVsizQHR9g": {
+      "streamer": "juansguarnizo",
+      "titulo": ".",
+      "vistas": 362,
+      "nota": null,
+      "resultado": "enviado",
+      "fecha": "2026-12-09 08:02",
+      "publicar": {
+        "titulo": "El susto que se lleva JuanSGuarnizo abriendo la puerta 😱",
+        "descripcion": "JuanSGuarnizo se lleva una sorpresa inesperada mientras explora en directo en Twitch.\n\n🎥 Clip del directo de juansguarnizo: twitch.tv/juansguarnizo",
+        "hashtags": [
+          "#juansguarnizo",
+          "#gta",
+          "#humor",
+          "#sustos",
+          "#streamer",
+          "#shorts",
+          "#twitch"
+        ],
+        "video_url": "https://github.com/clipsfactory847/fabrica-clips/releases/download/clips/TallDullGrouseEagleEye-dmnw0RZVsizQHR9g.mp4"
+      }
     }
   },
   "telegram_offset": 495937786,
