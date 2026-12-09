@@ -1,6 +1,6 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 09/12/2026 21:26 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 09/12/2026 21:28 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
@@ -49,7 +49,7 @@ _Actualizado: 09/12/2026 21:26 UTC · se actualiza solo cada pocos minutos_
 
 - **Categorías:** Grand Theft Auto VI, Just Chatting, Grand Theft Auto V, Fortnite, Minecraft, IRL
 - **Streamers vigilados:** ibai, auronplay, elxokas, illojuan, thegrefg, rubius, elspreen, rivers_gg, juansguarnizo, sezar_blue, mayichi, danirep
-- **Nota mínima:** 7 · **Clips por ronda:** 5 · **Rondas:** cada 4 horas
-- **Publicación:** Buffer → YouTube (automático) y TikTok (aviso al móvil)
+- **Nota mínima:** 7 · **Clips por ronda:** 3 · **Rondas:** 2 al día (13 y 21 h, Madrid)
+- **Publicación:** Buffer → YouTube e Instagram (automático) y TikTok (aviso al móvil)
 
 _Para cambiar la configuración, edita `config/cuentas.yaml`._
