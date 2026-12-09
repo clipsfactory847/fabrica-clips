@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 09/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 09/12/2026 12:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 32 | 223 |
-| 📩 Enviados a tu Telegram | 8 | 72 |
+| 🔎 Clips revisados por la IA | 33 | 223 |
+| 📩 Enviados a tu Telegram | 9 | 73 |
 | ✅ Aprobados | 0 | 0 |
 | ❌ Descartados | 0 | 0 |
 | 🚀 Enviados a publicar | 0 | 0 |
@@ -18,7 +18,7 @@ _Actualizado: 09/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-09 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48297204731) |
+| ✅ | 2026-12-09 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48297204731) |
 | ✅ | 2026-12-09 08:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48256937429) |
 | ✅ | 2026-12-09 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48225197782) |
 | ✅ | 2026-12-09 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48192074345) |
@@ -29,6 +29,7 @@ _Actualizado: 09/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-09 12:03 | Zeling | El troleo inesperado de Zeling a un fan 😂 | 8/10 | 338 | ⏳ pendiente |
 | 2026-12-09 08:02 | juansguarnizo | El susto que se lleva JuanSGuarnizo abriendo la puerta 😱 | - | 362 | ⏳ pendiente |
 | 2026-12-09 04:04 | IlloJuan | IlloJuan casi la lía en directo jugando a GTA 😱 | 8/10 | 316 | ⏳ pendiente |
 | 2026-12-09 00:03 | Rubius | A Rubius se le escapa esto en directo 😳 | 8/10 | 1229 | ⏳ pendiente |
@@ -43,7 +44,6 @@ _Actualizado: 09/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-08 04:04 | Rubius | Rubius y el momento más épico en GTA VI 🏀 | 10/10 | 672 | ⏳ pendiente |
 | 2026-12-08 04:04 | Rubius | Rubius pide el VAR en GTA VI ⚽ | 9/10 | 370 | ⏳ pendiente |
 | 2026-12-08 04:04 | skain | Skain muere de la forma más tonta 💀 | 8/10 | 300 | ⏳ pendiente |
-| 2026-12-08 04:04 | juansguarnizo | JuanSGuarnizo pierde los nervios en GTA 🌊 | 7/10 | 356 | ⏳ pendiente |
 
 ## Configuración actual
 
