@@ -1,6 +1,6 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 09/12/2026 21:47 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 09/12/2026 21:51 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
@@ -8,11 +8,11 @@ _Actualizado: 09/12/2026 21:47 UTC · se actualiza solo cada pocos minutos_
 |---|---|---|
 | 🔎 Clips revisados por la IA | 44 | 231 |
 | 📩 Enviados a tu Telegram | 9 | 72 |
-| ✅ Aprobados | 2 | 2 |
+| ✅ Aprobados | 7 | 7 |
 | ❌ Descartados | 0 | 0 |
-| 🚀 Enviados a publicar | 2 | 2 |
+| 🚀 Enviados a publicar | 7 | 7 |
 
-**Pendientes de revisar en Telegram:** 13
+**Pendientes de revisar en Telegram:** 11
 
 ## Últimas rondas automáticas
 
@@ -39,9 +39,9 @@ _Actualizado: 09/12/2026 21:47 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-09 00:03 | IlloJuan | IlloJuan pierde la paciencia con el chat 🤬 | 7/10 | 568 | ⏳ pendiente |
 | 2026-12-09 00:03 | IlloJuan | El peor atropello en la historia de IlloJuan 🚗 | 9/10 | 334 | ⏳ pendiente |
 | 2026-12-08 20:06 | IlloJuan | La brutal gafada de IlloJuan en directo 😂 | 9/10 | 936 | 🚀 publicado |
-| 2026-12-08 20:06 | IlloJuan | El caótico momento de IlloJuan al volante 🚗 | 9/10 | 583 | ⏳ pendiente |
+| 2026-12-08 20:06 | IlloJuan | El caótico momento de IlloJuan al volante 🚗 | 9/10 | 583 | 🚀 publicado |
 | 2026-12-08 16:03 | marinaifx | ¡El Warden casi los mata! Caos con marinaifx y Ander 😱 | 8/10 | 318 | ⏳ pendiente |
-| 2026-12-08 08:03 | Rubius | ¡Rubius alucina con el VAR en GTA VI! ⚽ | 10/10 | 476 | ⏳ pendiente |
+| 2026-12-08 08:03 | Rubius | ¡Rubius alucina con el VAR en GTA VI! ⚽ | 10/10 | 476 | 🚀 publicado |
 | 2026-12-08 08:03 | marinaifx | Marinaifx descubre algo increíble en Minecraft 😱 | 7/10 | 346 | ⏳ pendiente |
 | 2026-12-08 08:03 | Rubius | Rubius no encuentra la pelota en GTA VI 😂 | 8/10 | 351 | ⏳ pendiente |
 

@@ -243,9 +243,34 @@
       "decision": "aprobado",
       "fecha": "2026-12-09 21:30",
       "publicado": true
+    },
+    "SucculentEnchantingLarkMcaT-YSlYmho0o-IRdK5x": {
+      "decision": "aprobado",
+      "fecha": "2026-12-09 21:50",
+      "publicado": true
+    },
+    "SpeedyProudSpindleYouWHY-jREfb-ZwES7yCkVq": {
+      "decision": "aprobado",
+      "fecha": "2026-12-09 21:50",
+      "publicado": true
+    },
+    "CrepuscularCogentGoatKappaRoss-b9MS8IojLV4O_6do": {
+      "decision": "aprobado",
+      "fecha": "2026-12-09 21:50",
+      "publicado": true
+    },
+    "PerfectEntertainingAlbatrossANELE-IAJh6VK4KdpmSd_B": {
+      "decision": "aprobado",
+      "fecha": "2026-12-09 21:50",
+      "publicado": true
+    },
+    "RoughCrazyLampTakeNRG-DRps2S-nA6reEwdT": {
+      "decision": "aprobado",
+      "fecha": "2026-12-09 21:50",
+      "publicado": true
     }
   },
-  "telegram_offset": 495938068,
+  "telegram_offset": 495938078,
   "reintentados": [
     "DeafComfortablePizzaPraiseIt-dLNZKryPccdzHwer",
     "PreciousVenomousKoupreyPipeHype-fYIqv-_bI91THlDG",
@@ -263,13 +288,23 @@
     "instagram:CalmCrypticOkapiFreakinStinkin-e5h1VtOfGHNdHYY8"
   ],
   "youtube_programados": [
-    "2026-12-09T21:50:00.000Z",
     "2026-12-09T21:25:00.000Z",
-    "2026-12-10T21:30:00.000Z"
+    "2026-12-09T21:50:00.000Z",
+    "2026-12-10T21:30:00.000Z",
+    "2026-12-11T12:30:00.000Z",
+    "2026-12-11T21:40:00.000Z",
+    "2026-12-12T12:40:00.000Z",
+    "2026-12-12T21:50:00.000Z",
+    "2026-12-13T12:50:00.000Z"
   ],
   "pendientes": {},
   "otras_programadas": [
     "2026-12-09T21:50:00.000Z",
-    "2026-12-10T13:00:00.000Z"
+    "2026-12-10T13:00:00.000Z",
+    "2026-12-10T17:30:00.000Z",
+    "2026-12-10T21:00:00.000Z",
+    "2026-12-11T13:00:00.000Z",
+    "2026-12-11T17:30:00.000Z",
+    "2026-12-11T21:00:00.000Z"
   ]
 }
