@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 09/12/2026 04:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 09/12/2026 04:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 34 | 225 |
-| 📩 Enviados a tu Telegram | 13 | 77 |
+| 🔎 Clips revisados por la IA | 34 | 226 |
+| 📩 Enviados a tu Telegram | 10 | 75 |
 | ✅ Aprobados | 0 | 0 |
 | ❌ Descartados | 0 | 0 |
 | 🚀 Enviados a publicar | 0 | 0 |
@@ -18,7 +18,7 @@ _Actualizado: 09/12/2026 04:01 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-09 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48225197782) |
+| ✅ | 2026-12-09 04:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48225197782) |
 | ✅ | 2026-12-09 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48192074345) |
 | ✅ | 2026-12-08 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48148786448) |
 | ✅ | 2026-12-08 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48100590931) |
@@ -29,6 +29,7 @@ _Actualizado: 09/12/2026 04:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-09 04:04 | IlloJuan | IlloJuan casi la lía en directo jugando a GTA 😱 | 8/10 | 316 | ⏳ pendiente |
 | 2026-12-09 00:03 | Rubius | A Rubius se le escapa esto en directo 😳 | 8/10 | 1229 | ⏳ pendiente |
 | 2026-12-09 00:03 | IlloJuan | IlloJuan pierde la paciencia con el chat 🤬 | 7/10 | 568 | ⏳ pendiente |
 | 2026-12-09 00:03 | IlloJuan | El peor atropello en la historia de IlloJuan 🚗 | 9/10 | 334 | ⏳ pendiente |
@@ -43,7 +44,6 @@ _Actualizado: 09/12/2026 04:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-08 04:04 | skain | Skain muere de la forma más tonta 💀 | 8/10 | 300 | ⏳ pendiente |
 | 2026-12-08 04:04 | juansguarnizo | JuanSGuarnizo pierde los nervios en GTA 🌊 | 7/10 | 356 | ⏳ pendiente |
 | 2026-12-08 00:07 | Zeling | El comentario más inesperado de Zeling cocinando 🍣 | 8/10 | 302 | ⏳ pendiente |
-| 2026-12-08 00:07 | IlloJuan | IlloJuan no entiende qué acaba de pasar en GTA 🤣 | 8/10 | 385 | ⏳ pendiente |
 
 ## Configuración actual
 
