@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 09/12/2026 00:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 09/12/2026 00:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 25 | 222 |
-| 📩 Enviados a tu Telegram | 12 | 79 |
+| 🔎 Clips revisados por la IA | 34 | 225 |
+| 📩 Enviados a tu Telegram | 13 | 77 |
 | ✅ Aprobados | 0 | 0 |
 | ❌ Descartados | 0 | 0 |
 | 🚀 Enviados a publicar | 0 | 0 |
@@ -18,7 +18,7 @@ _Actualizado: 09/12/2026 00:01 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-09 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48192074345) |
+| ✅ | 2026-12-09 00:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48192074345) |
 | ✅ | 2026-12-08 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48148786448) |
 | ✅ | 2026-12-08 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48100590931) |
 | ✅ | 2026-12-08 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48055321582) |
@@ -29,6 +29,9 @@ _Actualizado: 09/12/2026 00:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-09 00:03 | Rubius | A Rubius se le escapa esto en directo 😳 | 8/10 | 1229 | ⏳ pendiente |
+| 2026-12-09 00:03 | IlloJuan | IlloJuan pierde la paciencia con el chat 🤬 | 7/10 | 568 | ⏳ pendiente |
+| 2026-12-09 00:03 | IlloJuan | El peor atropello en la historia de IlloJuan 🚗 | 9/10 | 334 | ⏳ pendiente |
 | 2026-12-08 20:06 | IlloJuan | La brutal gafada de IlloJuan en directo 😂 | 9/10 | 936 | ⏳ pendiente |
 | 2026-12-08 20:06 | IlloJuan | El caótico momento de IlloJuan al volante 🚗 | 9/10 | 583 | ⏳ pendiente |
 | 2026-12-08 16:03 | marinaifx | ¡El Warden casi los mata! Caos con marinaifx y Ander 😱 | 8/10 | 318 | ⏳ pendiente |
@@ -41,9 +44,6 @@ _Actualizado: 09/12/2026 00:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-08 04:04 | juansguarnizo | JuanSGuarnizo pierde los nervios en GTA 🌊 | 7/10 | 356 | ⏳ pendiente |
 | 2026-12-08 00:07 | Zeling | El comentario más inesperado de Zeling cocinando 🍣 | 8/10 | 302 | ⏳ pendiente |
 | 2026-12-08 00:07 | IlloJuan | IlloJuan no entiende qué acaba de pasar en GTA 🤣 | 8/10 | 385 | ⏳ pendiente |
-| 2026-12-07 20:05 | auronplay | Auronplay probando el nuevo GTA VI 😱 | 9/10 | 321 | ⏳ pendiente |
-| 2026-12-07 12:06 | IlloJuan | ¡Sobrevive de milagro en GTA VI! 😱 IlloJuan | 9/10 | 300 | ⏳ pendiente |
-| 2026-12-07 08:04 | IlloJuan | La reacción de IlloJuan al ver este detalle en GTA VI 🐍 | 9/10 | 302 | ⏳ pendiente |
 
 ## Configuración actual
 
