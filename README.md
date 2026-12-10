@@ -1,24 +1,24 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 10/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 10/12/2026 20:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 26 | 218 |
-| 📩 Enviados a tu Telegram | 3 | 62 |
+| 🔎 Clips revisados por la IA | 29 | 225 |
+| 📩 Enviados a tu Telegram | 5 | 63 |
 | ✅ Aprobados | 7 | 7 |
 | ❌ Descartados | 0 | 0 |
 | 🚀 Enviados a publicar | 7 | 7 |
 
-**Pendientes de revisar en Telegram:** 11
+**Pendientes de revisar en Telegram:** 13
 
 ## Últimas rondas automáticas
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-10 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48634903833) |
+| ✅ | 2026-12-10 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48634903833) |
 | ✅ | 2026-12-10 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48541188889) |
 | ✅ | 2026-12-09 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48392640622) |
 | ✅ | 2026-12-09 16:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48343588996) |
@@ -29,6 +29,9 @@ _Actualizado: 10/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-10 20:03 | BaityBait | BaityBait reacciona a los personajes más buscados 😳 | 7/10 | 617 | ⏳ pendiente |
+| 2026-12-10 20:03 | alain | Accidente en el directo de @alain y nadie lo puede creer 💀 | 8/10 | 526 | ⏳ pendiente |
+| 2026-12-10 20:03 | guiyobr | Mufa a su compañero y mete la jugada del año 🤯 | 8/10 | 436 | ⏳ pendiente |
 | 2026-12-10 12:05 | Peereira7 | Peereira7 pierde la cabeza en Fortnite 💀 | 9/10 | 1340 | ⏳ pendiente |
 | 2026-12-10 12:05 | VEGETTA777 | VEGETTA777 hace magia en GTA VI | 9/10 | 424 | ⏳ pendiente |
 | 2026-12-09 20:03 | BaityBait | BaityBait tiene que recordar que está casado 😂 | 7/10 | 417 | ⏳ pendiente |
@@ -41,9 +44,6 @@ _Actualizado: 10/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-09 00:03 | IlloJuan | IlloJuan pierde la paciencia con el chat 🤬 | 7/10 | 568 | ⏳ pendiente |
 | 2026-12-09 00:03 | IlloJuan | El peor atropello en la historia de IlloJuan 🚗 | 9/10 | 334 | ⏳ pendiente |
 | 2026-12-08 20:06 | IlloJuan | La brutal gafada de IlloJuan en directo 😂 | 9/10 | 936 | 🚀 publicado |
-| 2026-12-08 20:06 | IlloJuan | El caótico momento de IlloJuan al volante 🚗 | 9/10 | 583 | 🚀 publicado |
-| 2026-12-08 16:03 | marinaifx | ¡El Warden casi los mata! Caos con marinaifx y Ander 😱 | 8/10 | 318 | ⏳ pendiente |
-| 2026-12-08 08:03 | Rubius | ¡Rubius alucina con el VAR en GTA VI! ⚽ | 10/10 | 476 | 🚀 publicado |
 
 ## Configuración actual
 
