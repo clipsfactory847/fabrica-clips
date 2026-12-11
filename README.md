@@ -1,24 +1,24 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 11/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 11/12/2026 12:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 29 | 207 |
-| 📩 Enviados a tu Telegram | 5 | 55 |
+| 🔎 Clips revisados por la IA | 30 | 219 |
+| 📩 Enviados a tu Telegram | 4 | 55 |
 | ✅ Aprobados | 0 | 7 |
 | ❌ Descartados | 0 | 0 |
 | 🚀 Enviados a publicar | 0 | 7 |
 
-**Pendientes de revisar en Telegram:** 13
+**Pendientes de revisar en Telegram:** 14
 
 ## Últimas rondas automáticas
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-11 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48778377426) |
+| ✅ | 2026-12-11 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48778377426) |
 | ✅ | 2026-12-10 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48634903833) |
 | ✅ | 2026-12-10 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48541188889) |
 | ✅ | 2026-12-09 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48392640622) |
@@ -29,6 +29,7 @@ _Actualizado: 11/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-11 12:05 | IlloJuan | IlloJuan y su encuentro en el metro 😱 | 10/10 | 3151 | ⏳ pendiente |
 | 2026-12-10 20:03 | BaityBait | BaityBait reacciona a los personajes más buscados 😳 | 7/10 | 617 | ⏳ pendiente |
 | 2026-12-10 20:03 | alain | Accidente en el directo de @alain y nadie lo puede creer 💀 | 8/10 | 526 | ⏳ pendiente |
 | 2026-12-10 20:03 | guiyobr | Mufa a su compañero y mete la jugada del año 🤯 | 8/10 | 436 | ⏳ pendiente |
@@ -43,7 +44,6 @@ _Actualizado: 11/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-09 00:03 | Rubius | A Rubius se le escapa esto en directo 😳 | 8/10 | 1229 | ⏳ pendiente |
 | 2026-12-09 00:03 | IlloJuan | IlloJuan pierde la paciencia con el chat 🤬 | 7/10 | 568 | ⏳ pendiente |
 | 2026-12-09 00:03 | IlloJuan | El peor atropello en la historia de IlloJuan 🚗 | 9/10 | 334 | ⏳ pendiente |
-| 2026-12-08 20:06 | IlloJuan | La brutal gafada de IlloJuan en directo 😂 | 9/10 | 936 | 🚀 publicado |
 
 ## Configuración actual
 
