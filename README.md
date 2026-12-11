@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 11/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 11/12/2026 20:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 30 | 208 |
-| 📩 Enviados a tu Telegram | 4 | 50 |
+| 🔎 Clips revisados por la IA | 32 | 215 |
+| 📩 Enviados a tu Telegram | 3 | 51 |
 | ✅ Aprobados | 0 | 7 |
 | ❌ Descartados | 0 | 0 |
 | 🚀 Enviados a publicar | 0 | 7 |
@@ -18,7 +18,7 @@ _Actualizado: 11/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-11 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48864270733) |
+| ✅ | 2026-12-11 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48864270733) |
 | ✅ | 2026-12-11 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48778377426) |
 | ✅ | 2026-12-10 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48634903833) |
 | ✅ | 2026-12-10 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48541188889) |
@@ -29,6 +29,8 @@ _Actualizado: 11/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-11 20:03 | IlloJuan | La surrealista forma de entrar al hospital de IlloJuan 😂 | 8/10 | 316 | ⏳ pendiente |
+| 2026-12-11 20:03 | elxokas | Xokas le exige ir a la raid antes que al cumple de su madre 💀 | 9/10 | 314 | ⏳ pendiente |
 | 2026-12-11 12:05 | IlloJuan | IlloJuan y su encuentro en el metro 😱 | 10/10 | 3151 | ⏳ pendiente |
 | 2026-12-10 20:03 | BaityBait | BaityBait reacciona a los personajes más buscados 😳 | 7/10 | 617 | ⏳ pendiente |
 | 2026-12-10 20:03 | alain | Accidente en el directo de @alain y nadie lo puede creer 💀 | 8/10 | 526 | ⏳ pendiente |
@@ -42,8 +44,6 @@ _Actualizado: 11/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-09 08:02 | juansguarnizo | El susto que se lleva JuanSGuarnizo abriendo la puerta 😱 | - | 362 | ⏳ pendiente |
 | 2026-12-09 04:04 | IlloJuan | IlloJuan casi la lía en directo jugando a GTA 😱 | 8/10 | 316 | ⏳ pendiente |
 | 2026-12-09 00:03 | Rubius | A Rubius se le escapa esto en directo 😳 | 8/10 | 1229 | ⏳ pendiente |
-| 2026-12-09 00:03 | IlloJuan | IlloJuan pierde la paciencia con el chat 🤬 | 7/10 | 568 | ⏳ pendiente |
-| 2026-12-09 00:03 | IlloJuan | El peor atropello en la historia de IlloJuan 🚗 | 9/10 | 334 | ⏳ pendiente |
 
 ## Configuración actual
 
