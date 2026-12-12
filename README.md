@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 12/12/2026 20:00 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 12/12/2026 20:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 26 | 212 |
-| 📩 Enviados a tu Telegram | 5 | 49 |
+| 🔎 Clips revisados por la IA | 21 | 217 |
+| 📩 Enviados a tu Telegram | 4 | 49 |
 | ✅ Aprobados | 0 | 7 |
 | ❌ Descartados | 0 | 0 |
 | 🚀 Enviados a publicar | 0 | 7 |
@@ -18,7 +18,7 @@ _Actualizado: 12/12/2026 20:00 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-12 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49019602602) |
+| ✅ | 2026-12-12 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49019602602) |
 | ✅ | 2026-12-12 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48971698460) |
 | ✅ | 2026-12-11 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48864270733) |
 | ✅ | 2026-12-11 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48778377426) |
@@ -29,6 +29,7 @@ _Actualizado: 12/12/2026 20:00 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-12 20:03 | Silithur | @Silithur no aguanta más los gritos de ElXokas 🔇😂 | 8/10 | 630 | ⏳ pendiente |
 | 2026-12-12 12:03 | IlloJuan | El momento más absurdo de @IlloJuan jugando Left 4 Dead 😂 | 8/10 | 1894 | ⏳ pendiente |
 | 2026-12-12 12:03 | IlloJuan | El grito inesperado que asustó a @IlloJuan 😱 | 7/10 | 442 | ⏳ pendiente |
 | 2026-12-12 12:03 | Vicens | La respuesta más humilde de @Vicens en Fortnite 🗿 | 9/10 | 303 | ⏳ pendiente |
@@ -43,7 +44,6 @@ _Actualizado: 12/12/2026 20:00 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-09 20:03 | BaityBait | BaityBait tiene que recordar que está casado 😂 | 7/10 | 417 | ⏳ pendiente |
 | 2026-12-09 16:05 | Peereira7 | La surrealista historia de Peereira7 que nadie esperaba 😳 | 7/10 | 1918 | ⏳ pendiente |
 | 2026-12-09 16:05 | Peereira7 | El método científico de Peereira7 para cazar impostores 🧠 | 7/10 | 1083 | 🚀 publicado |
-| 2026-12-09 12:03 | Zeling | El troleo inesperado de Zeling a un fan 😂 | 8/10 | 338 | ⏳ pendiente |
 
 ## Configuración actual
 
