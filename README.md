@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 12/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 12/12/2026 12:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 32 | 204 |
-| 📩 Enviados a tu Telegram | 3 | 48 |
+| 🔎 Clips revisados por la IA | 26 | 217 |
+| 📩 Enviados a tu Telegram | 5 | 51 |
 | ✅ Aprobados | 0 | 7 |
 | ❌ Descartados | 0 | 0 |
 | 🚀 Enviados a publicar | 0 | 7 |
@@ -18,7 +18,7 @@ _Actualizado: 12/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-12 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48971698460) |
+| ✅ | 2026-12-12 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48971698460) |
 | ✅ | 2026-12-11 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48864270733) |
 | ✅ | 2026-12-11 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48778377426) |
 | ✅ | 2026-12-10 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48634903833) |
@@ -29,6 +29,9 @@ _Actualizado: 12/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-12 12:03 | IlloJuan | El momento más absurdo de @IlloJuan jugando Left 4 Dead 😂 | 8/10 | 1894 | ⏳ pendiente |
+| 2026-12-12 12:03 | IlloJuan | El grito inesperado que asustó a @IlloJuan 😱 | 7/10 | 442 | ⏳ pendiente |
+| 2026-12-12 12:03 | Vicens | La respuesta más humilde de @Vicens en Fortnite 🗿 | 9/10 | 303 | ⏳ pendiente |
 | 2026-12-11 20:03 | IlloJuan | La surrealista forma de entrar al hospital de IlloJuan 😂 | 8/10 | 316 | ⏳ pendiente |
 | 2026-12-11 20:03 | elxokas | Xokas le exige ir a la raid antes que al cumple de su madre 💀 | 9/10 | 314 | ⏳ pendiente |
 | 2026-12-11 12:05 | IlloJuan | IlloJuan y su encuentro en el metro 😱 | 10/10 | 3151 | ⏳ pendiente |
@@ -41,9 +44,6 @@ _Actualizado: 12/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-09 16:05 | Peereira7 | La surrealista historia de Peereira7 que nadie esperaba 😳 | 7/10 | 1918 | ⏳ pendiente |
 | 2026-12-09 16:05 | Peereira7 | El método científico de Peereira7 para cazar impostores 🧠 | 7/10 | 1083 | 🚀 publicado |
 | 2026-12-09 12:03 | Zeling | El troleo inesperado de Zeling a un fan 😂 | 8/10 | 338 | ⏳ pendiente |
-| 2026-12-09 08:02 | juansguarnizo | El susto que se lleva JuanSGuarnizo abriendo la puerta 😱 | - | 362 | ⏳ pendiente |
-| 2026-12-09 04:04 | IlloJuan | IlloJuan casi la lía en directo jugando a GTA 😱 | 8/10 | 316 | ⏳ pendiente |
-| 2026-12-09 00:03 | Rubius | A Rubius se le escapa esto en directo 😳 | 8/10 | 1229 | ⏳ pendiente |
 
 ## Configuración actual
 
