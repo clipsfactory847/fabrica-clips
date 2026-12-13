@@ -1,24 +1,24 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 13/12/2026 12:00 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 13/12/2026 12:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 21 | 201 |
-| 📩 Enviados a tu Telegram | 4 | 44 |
+| 🔎 Clips revisados por la IA | 19 | 209 |
+| 📩 Enviados a tu Telegram | 3 | 45 |
 | ✅ Aprobados | 0 | 7 |
 | ❌ Descartados | 0 | 0 |
 | 🚀 Enviados a publicar | 0 | 7 |
 
-**Pendientes de revisar en Telegram:** 14
+**Pendientes de revisar en Telegram:** 15
 
 ## Últimas rondas automáticas
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-13 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49106925160) |
+| ✅ | 2026-12-13 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49106925160) |
 | ✅ | 2026-12-12 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49019602602) |
 | ✅ | 2026-12-12 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48971698460) |
 | ✅ | 2026-12-11 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/48864270733) |
@@ -29,6 +29,8 @@ _Actualizado: 13/12/2026 12:00 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-13 12:03 | Roier | ¡Roier logra el bug más loco de GTA! 😱 | 9/10 | 376 | ⏳ pendiente |
+| 2026-12-13 12:03 | Staryuuki | Staryuuki se come un accidente brutal en GTA 😂 | 7/10 | 491 | ⏳ pendiente |
 | 2026-12-12 20:03 | Silithur | @Silithur no aguanta más los gritos de ElXokas 🔇😂 | 8/10 | 630 | ⏳ pendiente |
 | 2026-12-12 12:03 | IlloJuan | El momento más absurdo de @IlloJuan jugando Left 4 Dead 😂 | 8/10 | 1894 | ⏳ pendiente |
 | 2026-12-12 12:03 | IlloJuan | El grito inesperado que asustó a @IlloJuan 😱 | 7/10 | 442 | ⏳ pendiente |
@@ -42,8 +44,6 @@ _Actualizado: 13/12/2026 12:00 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-10 12:05 | Peereira7 | Peereira7 pierde la cabeza en Fortnite 💀 | 9/10 | 1340 | ⏳ pendiente |
 | 2026-12-10 12:05 | VEGETTA777 | VEGETTA777 hace magia en GTA VI | 9/10 | 424 | ⏳ pendiente |
 | 2026-12-09 20:03 | BaityBait | BaityBait tiene que recordar que está casado 😂 | 7/10 | 417 | ⏳ pendiente |
-| 2026-12-09 16:05 | Peereira7 | La surrealista historia de Peereira7 que nadie esperaba 😳 | 7/10 | 1918 | ⏳ pendiente |
-| 2026-12-09 16:05 | Peereira7 | El método científico de Peereira7 para cazar impostores 🧠 | 7/10 | 1083 | 🚀 publicado |
 
 ## Configuración actual
 
