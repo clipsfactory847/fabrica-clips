@@ -278,9 +278,14 @@
       "decision": "aprobado",
       "fecha": "2026-12-13 15:30",
       "publicado": true
+    },
+    "ShinyExpensiveCarabeefWutFace-zquVr_A91Wtx155S": {
+      "decision": "aprobado",
+      "fecha": "2026-12-13 15:40",
+      "publicado": true
     }
   },
-  "telegram_offset": 495938091,
+  "telegram_offset": 495938108,
   "reintentados": [
     "DeafComfortablePizzaPraiseIt-dLNZKryPccdzHwer",
     "PreciousVenomousKoupreyPipeHype-fYIqv-_bI91THlDG",
@@ -305,7 +310,8 @@
     "2026-12-12T21:50:00.000Z",
     "2026-12-13T12:50:00.000Z",
     "2026-12-13T22:00:00.000Z",
-    "2026-12-14T13:00:00.000Z"
+    "2026-12-14T13:00:00.000Z",
+    "2026-12-15T12:30:00.000Z"
   ],
   "pendientes": {},
   "otras_programadas": [
@@ -315,6 +321,7 @@
     "2026-12-11T17:30:00.000Z",
     "2026-12-11T21:00:00.000Z",
     "2026-12-13T17:30:00.000Z",
-    "2026-12-13T21:00:00.000Z"
+    "2026-12-13T21:00:00.000Z",
+    "2026-12-14T13:00:00.000Z"
   ]
 }
