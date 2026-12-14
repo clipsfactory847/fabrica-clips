@@ -1,6 +1,6 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 14/12/2026 13:02 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 14/12/2026 13:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
@@ -10,7 +10,7 @@ _Actualizado: 14/12/2026 13:02 UTC · se actualiza solo cada pocos minutos_
 | 📩 Enviados a tu Telegram | 2 | 38 |
 | ✅ Aprobados | 14 | 21 |
 | ❌ Descartados | 0 | 0 |
-| 🚀 Enviados a publicar | 12 | 19 |
+| 🚀 Enviados a publicar | 13 | 20 |
 
 **Pendientes de revisar en Telegram:** 2
 
@@ -42,7 +42,7 @@ _Actualizado: 14/12/2026 13:02 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-11 12:05 | IlloJuan | IlloJuan y su encuentro en el metro 😱 | 10/10 | 3151 | 🚀 publicado |
 | 2026-12-10 20:03 | BaityBait | BaityBait reacciona a los personajes más buscados 😳 | 7/10 | 617 | 🚀 publicado |
 | 2026-12-10 20:03 | alain | Accidente en el directo de @alain y nadie lo puede creer 💀 | 8/10 | 526 | ✅ aprobado |
-| 2026-12-10 20:03 | guiyobr | Mufa a su compañero y mete la jugada del año 🤯 | 8/10 | 436 | ✅ aprobado |
+| 2026-12-10 20:03 | guiyobr | Mufa a su compañero y mete la jugada del año 🤯 | 8/10 | 436 | 🚀 publicado |
 | 2026-12-10 12:05 | Peereira7 | Peereira7 pierde la cabeza en Fortnite 💀 | 9/10 | 1340 | 🚀 publicado |
 
 ## Configuración actual
