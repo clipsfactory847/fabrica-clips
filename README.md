@@ -1,6 +1,6 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 14/12/2026 11:10 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 14/12/2026 11:21 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
@@ -8,11 +8,11 @@ _Actualizado: 14/12/2026 11:10 UTC · se actualiza solo cada pocos minutos_
 |---|---|---|
 | 🔎 Clips revisados por la IA | 11 | 174 |
 | 📩 Enviados a tu Telegram | 2 | 37 |
-| ✅ Aprobados | 5 | 12 |
+| ✅ Aprobados | 14 | 21 |
 | ❌ Descartados | 0 | 0 |
-| 🚀 Enviados a publicar | 5 | 12 |
+| 🚀 Enviados a publicar | 12 | 19 |
 
-**Pendientes de revisar en Telegram:** 10
+**Pendientes de revisar en Telegram:** 1
 
 ## Últimas rondas automáticas
 
@@ -31,18 +31,18 @@ _Actualizado: 14/12/2026 11:10 UTC · se actualiza solo cada pocos minutos_
 |---|---|---|---|---|---|
 | 2026-12-13 12:03 | Roier | ¡Roier logra el bug más loco de GTA! 😱 | 9/10 | 376 | 🚀 publicado |
 | 2026-12-13 12:03 | Staryuuki | Staryuuki se come un accidente brutal en GTA 😂 | 7/10 | 491 | 🚀 publicado |
-| 2026-12-12 20:03 | Silithur | @Silithur no aguanta más los gritos de ElXokas 🔇😂 | 8/10 | 630 | ⏳ pendiente |
-| 2026-12-12 12:03 | IlloJuan | El momento más absurdo de @IlloJuan jugando Left 4 Dead 😂 | 8/10 | 1894 | ⏳ pendiente |
+| 2026-12-12 20:03 | Silithur | @Silithur no aguanta más los gritos de ElXokas 🔇😂 | 8/10 | 630 | 🚀 publicado |
+| 2026-12-12 12:03 | IlloJuan | El momento más absurdo de @IlloJuan jugando Left 4 Dead 😂 | 8/10 | 1894 | 🚀 publicado |
 | 2026-12-12 12:03 | IlloJuan | El grito inesperado que asustó a @IlloJuan 😱 | 7/10 | 442 | 🚀 publicado |
-| 2026-12-12 12:03 | Vicens | La respuesta más humilde de @Vicens en Fortnite 🗿 | 9/10 | 303 | ⏳ pendiente |
+| 2026-12-12 12:03 | Vicens | La respuesta más humilde de @Vicens en Fortnite 🗿 | 9/10 | 303 | 🚀 publicado |
 | 2026-12-11 20:03 | IlloJuan | La surrealista forma de entrar al hospital de IlloJuan 😂 | 8/10 | 316 | 🚀 publicado |
-| 2026-12-11 20:03 | elxokas | Xokas le exige ir a la raid antes que al cumple de su madre 💀 | 9/10 | 314 | ⏳ pendiente |
-| 2026-12-11 12:05 | IlloJuan | IlloJuan y su encuentro en el metro 😱 | 10/10 | 3151 | ⏳ pendiente |
-| 2026-12-10 20:03 | BaityBait | BaityBait reacciona a los personajes más buscados 😳 | 7/10 | 617 | ⏳ pendiente |
-| 2026-12-10 20:03 | alain | Accidente en el directo de @alain y nadie lo puede creer 💀 | 8/10 | 526 | ⏳ pendiente |
-| 2026-12-10 20:03 | guiyobr | Mufa a su compañero y mete la jugada del año 🤯 | 8/10 | 436 | ⏳ pendiente |
+| 2026-12-11 20:03 | elxokas | Xokas le exige ir a la raid antes que al cumple de su madre 💀 | 9/10 | 314 | 🚀 publicado |
+| 2026-12-11 12:05 | IlloJuan | IlloJuan y su encuentro en el metro 😱 | 10/10 | 3151 | 🚀 publicado |
+| 2026-12-10 20:03 | BaityBait | BaityBait reacciona a los personajes más buscados 😳 | 7/10 | 617 | 🚀 publicado |
+| 2026-12-10 20:03 | alain | Accidente en el directo de @alain y nadie lo puede creer 💀 | 8/10 | 526 | ✅ aprobado |
+| 2026-12-10 20:03 | guiyobr | Mufa a su compañero y mete la jugada del año 🤯 | 8/10 | 436 | ✅ aprobado |
 | 2026-12-10 12:05 | Peereira7 | Peereira7 pierde la cabeza en Fortnite 💀 | 9/10 | 1340 | 🚀 publicado |
-| 2026-12-10 12:05 | VEGETTA777 | VEGETTA777 hace magia en GTA VI | 9/10 | 424 | ⏳ pendiente |
+| 2026-12-10 12:05 | VEGETTA777 | VEGETTA777 hace magia en GTA VI | 9/10 | 424 | 🚀 publicado |
 | 2026-12-09 20:03 | BaityBait | BaityBait tiene que recordar que está casado 😂 | 7/10 | 417 | ⏳ pendiente |
 
 ## Configuración actual
