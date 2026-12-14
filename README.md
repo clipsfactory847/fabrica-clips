@@ -1,24 +1,24 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 14/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 14/12/2026 12:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 11 | 174 |
-| 📩 Enviados a tu Telegram | 2 | 37 |
+| 🔎 Clips revisados por la IA | 6 | 178 |
+| 📩 Enviados a tu Telegram | 2 | 38 |
 | ✅ Aprobados | 14 | 21 |
 | ❌ Descartados | 0 | 0 |
 | 🚀 Enviados a publicar | 12 | 19 |
 
-**Pendientes de revisar en Telegram:** 1
+**Pendientes de revisar en Telegram:** 2
 
 ## Últimas rondas automáticas
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-14 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49281345452) |
+| ✅ | 2026-12-14 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49281345452) |
 | ❌ | 2026-12-13 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49156816890) |
 | ✅ | 2026-12-13 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49106925160) |
 | ✅ | 2026-12-12 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49019602602) |
@@ -29,6 +29,8 @@ _Actualizado: 14/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-14 12:04 | elxokas | ¿Mbappé le dedicó un gol a ElXokas? 😂 | 8/10 | 746 | ⏳ pendiente |
+| 2026-12-14 12:04 | Staryuuki | Staryuuki la lía conduciendo en GTA 🚗 | 7/10 | 1345 | ⏳ pendiente |
 | 2026-12-13 12:03 | Roier | ¡Roier logra el bug más loco de GTA! 😱 | 9/10 | 376 | 🚀 publicado |
 | 2026-12-13 12:03 | Staryuuki | Staryuuki se come un accidente brutal en GTA 😂 | 7/10 | 491 | 🚀 publicado |
 | 2026-12-12 20:03 | Silithur | @Silithur no aguanta más los gritos de ElXokas 🔇😂 | 8/10 | 630 | 🚀 publicado |
@@ -42,8 +44,6 @@ _Actualizado: 14/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-10 20:03 | alain | Accidente en el directo de @alain y nadie lo puede creer 💀 | 8/10 | 526 | ✅ aprobado |
 | 2026-12-10 20:03 | guiyobr | Mufa a su compañero y mete la jugada del año 🤯 | 8/10 | 436 | ✅ aprobado |
 | 2026-12-10 12:05 | Peereira7 | Peereira7 pierde la cabeza en Fortnite 💀 | 9/10 | 1340 | 🚀 publicado |
-| 2026-12-10 12:05 | VEGETTA777 | VEGETTA777 hace magia en GTA VI | 9/10 | 424 | 🚀 publicado |
-| 2026-12-09 20:03 | BaityBait | BaityBait tiene que recordar que está casado 😂 | 7/10 | 417 | ⏳ pendiente |
 
 ## Configuración actual
 
