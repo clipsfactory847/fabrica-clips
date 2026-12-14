@@ -1,6 +1,6 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 14/12/2026 11:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 14/12/2026 11:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
@@ -8,11 +8,11 @@ _Actualizado: 14/12/2026 11:01 UTC · se actualiza solo cada pocos minutos_
 |---|---|---|
 | 🔎 Clips revisados por la IA | 11 | 174 |
 | 📩 Enviados a tu Telegram | 2 | 37 |
-| ✅ Aprobados | 3 | 10 |
+| ✅ Aprobados | 5 | 12 |
 | ❌ Descartados | 0 | 0 |
-| 🚀 Enviados a publicar | 3 | 10 |
+| 🚀 Enviados a publicar | 5 | 12 |
 
-**Pendientes de revisar en Telegram:** 12
+**Pendientes de revisar en Telegram:** 10
 
 ## Últimas rondas automáticas
 
@@ -29,8 +29,8 @@ _Actualizado: 14/12/2026 11:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
-| 2026-12-13 12:03 | Roier | ¡Roier logra el bug más loco de GTA! 😱 | 9/10 | 376 | ⏳ pendiente |
-| 2026-12-13 12:03 | Staryuuki | Staryuuki se come un accidente brutal en GTA 😂 | 7/10 | 491 | ⏳ pendiente |
+| 2026-12-13 12:03 | Roier | ¡Roier logra el bug más loco de GTA! 😱 | 9/10 | 376 | 🚀 publicado |
+| 2026-12-13 12:03 | Staryuuki | Staryuuki se come un accidente brutal en GTA 😂 | 7/10 | 491 | 🚀 publicado |
 | 2026-12-12 20:03 | Silithur | @Silithur no aguanta más los gritos de ElXokas 🔇😂 | 8/10 | 630 | ⏳ pendiente |
 | 2026-12-12 12:03 | IlloJuan | El momento más absurdo de @IlloJuan jugando Left 4 Dead 😂 | 8/10 | 1894 | ⏳ pendiente |
 | 2026-12-12 12:03 | IlloJuan | El grito inesperado que asustó a @IlloJuan 😱 | 7/10 | 442 | 🚀 publicado |
