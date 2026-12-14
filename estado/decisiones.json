@@ -336,7 +336,8 @@
     },
     "ObedientTenderWoodcockCharlieBitMe-uuj--9fcFSnfjgZB": {
       "decision": "aprobado",
-      "fecha": "2026-12-14 11:21"
+      "fecha": "2026-12-14 11:21",
+      "publicado": true
     }
   },
   "telegram_offset": 495938133,
@@ -379,9 +380,7 @@
       "youtube"
     ],
     "ObedientTenderWoodcockCharlieBitMe-uuj--9fcFSnfjgZB": [
-      "youtube",
-      "instagram",
-      "tiktok"
+      "youtube"
     ]
   },
   "otras_programadas": [
@@ -398,6 +397,7 @@
     "2026-12-16T17:30:00.000Z",
     "2026-12-16T21:00:00.000Z",
     "2026-12-17T13:00:00.000Z",
-    "2026-12-17T17:30:00.000Z"
+    "2026-12-17T17:30:00.000Z",
+    "2026-12-17T21:00:00.000Z"
   ]
 }
