@@ -1,24 +1,24 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 15/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 15/12/2026 12:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 12 | 158 |
-| 📩 Enviados a tu Telegram | 3 | 29 |
+| 🔎 Clips revisados por la IA | 15 | 166 |
+| 📩 Enviados a tu Telegram | 4 | 32 |
 | ✅ Aprobados | 0 | 21 |
 | ❌ Descartados | 0 | 0 |
 | 🚀 Enviados a publicar | 0 | 21 |
 
-**Pendientes de revisar en Telegram:** 3
+**Pendientes de revisar en Telegram:** 6
 
 ## Últimas rondas automáticas
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-15 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49535122222) |
+| ✅ | 2026-12-15 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49535122222) |
 | ✅ | 2026-12-14 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49379527968) |
 | ✅ | 2026-12-14 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49281345452) |
 | ❌ | 2026-12-13 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49156816890) |
@@ -29,6 +29,9 @@ _Actualizado: 15/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-15 12:05 | auronplay | Auronplay cuenta su peor traición amorosa 💔 | 8/10 | 1676 | ⏳ pendiente |
+| 2026-12-15 12:05 | Roier | Roier encuentra a Quackity en GTA VI 😱 | 9/10 | 313 | ⏳ pendiente |
+| 2026-12-15 12:05 | nezumivy | Nezumivy hace que su madre diga esto... 🤣 | 7/10 | 686 | ⏳ pendiente |
 | 2026-12-14 20:04 | JuniorHealy | Cuando llaman al timbre y vas con estas pintas 😂 @JuniorHealy | 7/10 | 402 | ⏳ pendiente |
 | 2026-12-14 12:04 | elxokas | ¿Mbappé le dedicó un gol a ElXokas? 😂 | 8/10 | 746 | ⏳ pendiente |
 | 2026-12-14 12:04 | Staryuuki | Staryuuki la lía conduciendo en GTA 🚗 | 7/10 | 1345 | ⏳ pendiente |
@@ -41,9 +44,6 @@ _Actualizado: 15/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-11 20:03 | IlloJuan | La surrealista forma de entrar al hospital de IlloJuan 😂 | 8/10 | 316 | 🚀 publicado |
 | 2026-12-11 20:03 | elxokas | Xokas le exige ir a la raid antes que al cumple de su madre 💀 | 9/10 | 314 | 🚀 publicado |
 | 2026-12-11 12:05 | IlloJuan | IlloJuan y su encuentro en el metro 😱 | 10/10 | 3151 | 🚀 publicado |
-| 2026-12-10 20:03 | BaityBait | BaityBait reacciona a los personajes más buscados 😳 | 7/10 | 617 | 🚀 publicado |
-| 2026-12-10 20:03 | alain | Accidente en el directo de @alain y nadie lo puede creer 💀 | 8/10 | 526 | 🚀 publicado |
-| 2026-12-10 20:03 | guiyobr | Mufa a su compañero y mete la jugada del año 🤯 | 8/10 | 436 | 🚀 publicado |
 
 ## Configuración actual
 
