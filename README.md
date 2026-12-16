@@ -1,24 +1,24 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 16/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 16/12/2026 12:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 14 | 140 |
-| 📩 Enviados a tu Telegram | 4 | 25 |
+| 🔎 Clips revisados por la IA | 15 | 148 |
+| 📩 Enviados a tu Telegram | 2 | 25 |
 | ✅ Aprobados | 0 | 21 |
 | ❌ Descartados | 0 | 0 |
 | 🚀 Enviados a publicar | 0 | 21 |
 
-**Pendientes de revisar en Telegram:** 7
+**Pendientes de revisar en Telegram:** 8
 
 ## Últimas rondas automáticas
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-16 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49791634766) |
+| ✅ | 2026-12-16 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49791634766) |
 | ✅ | 2026-12-15 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49634232963) |
 | ✅ | 2026-12-15 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49535122222) |
 | ✅ | 2026-12-14 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49379527968) |
@@ -29,6 +29,7 @@ _Actualizado: 16/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-16 12:02 | auronplay | Auronplay pierde los papeles con Carola en Minecraft 🤣 | 8/10 | 1812 | ⏳ pendiente |
 | 2026-12-15 20:07 | BaityBait | BaityBait explota en directo y le llaman El Xokas | - | 332 | ⏳ pendiente |
 | 2026-12-15 12:05 | auronplay | Auronplay cuenta su peor traición amorosa 💔 | 8/10 | 1676 | ⏳ pendiente |
 | 2026-12-15 12:05 | Roier | Roier encuentra a Quackity en GTA VI 😱 | 9/10 | 313 | ⏳ pendiente |
@@ -43,7 +44,6 @@ _Actualizado: 16/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-12 12:03 | IlloJuan | El grito inesperado que asustó a @IlloJuan 😱 | 7/10 | 442 | 🚀 publicado |
 | 2026-12-12 12:03 | Vicens | La respuesta más humilde de @Vicens en Fortnite 🗿 | 9/10 | 303 | 🚀 publicado |
 | 2026-12-11 20:03 | IlloJuan | La surrealista forma de entrar al hospital de IlloJuan 😂 | 8/10 | 316 | 🚀 publicado |
-| 2026-12-11 20:03 | elxokas | Xokas le exige ir a la raid antes que al cumple de su madre 💀 | 9/10 | 314 | 🚀 publicado |
 
 ## Configuración actual
 
