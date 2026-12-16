@@ -1,6 +1,6 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 16/12/2026 12:30 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 16/12/2026 12:39 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
