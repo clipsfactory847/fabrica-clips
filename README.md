@@ -1,24 +1,24 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 16/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 16/12/2026 20:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 15 | 137 |
-| 📩 Enviados a tu Telegram | 2 | 23 |
+| 🔎 Clips revisados por la IA | 20 | 139 |
+| 📩 Enviados a tu Telegram | 4 | 25 |
 | ✅ Aprobados | 0 | 21 |
 | ❌ Descartados | 0 | 0 |
 | 🚀 Enviados a publicar | 0 | 21 |
 
-**Pendientes de revisar en Telegram:** 8
+**Pendientes de revisar en Telegram:** 11
 
 ## Últimas rondas automáticas
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-16 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49891514892) |
+| ✅ | 2026-12-16 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49891514892) |
 | ✅ | 2026-12-16 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49791634766) |
 | ✅ | 2026-12-15 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49634232963) |
 | ✅ | 2026-12-15 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49535122222) |
@@ -29,6 +29,9 @@ _Actualizado: 16/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-16 20:04 | paache_ | Pidiéndole permiso a la novia para jugar con Paache 😂 | 7/10 | 652 | ⏳ pendiente |
+| 2026-12-16 20:04 | Staryuuki | ¡Le roban el coche en la cara a Staryuuki! 🚗😂 | 8/10 | 338 | ⏳ pendiente |
+| 2026-12-16 20:04 | CrystalMolly | El susto de CrystalMolly jugando Fortnite 😂 | 8/10 | 333 | ⏳ pendiente |
 | 2026-12-16 12:02 | auronplay | Auronplay pierde los papeles con Carola en Minecraft 🤣 | 8/10 | 1812 | ⏳ pendiente |
 | 2026-12-15 20:07 | BaityBait | BaityBait explota en directo y le llaman El Xokas | - | 332 | ⏳ pendiente |
 | 2026-12-15 12:05 | auronplay | Auronplay cuenta su peor traición amorosa 💔 | 8/10 | 1676 | ⏳ pendiente |
@@ -41,9 +44,6 @@ _Actualizado: 16/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-13 12:03 | Staryuuki | Staryuuki se come un accidente brutal en GTA 😂 | 7/10 | 491 | 🚀 publicado |
 | 2026-12-12 20:03 | Silithur | @Silithur no aguanta más los gritos de ElXokas 🔇😂 | 8/10 | 630 | 🚀 publicado |
 | 2026-12-12 12:03 | IlloJuan | El momento más absurdo de @IlloJuan jugando Left 4 Dead 😂 | 8/10 | 1894 | 🚀 publicado |
-| 2026-12-12 12:03 | IlloJuan | El grito inesperado que asustó a @IlloJuan 😱 | 7/10 | 442 | 🚀 publicado |
-| 2026-12-12 12:03 | Vicens | La respuesta más humilde de @Vicens en Fortnite 🗿 | 9/10 | 303 | 🚀 publicado |
-| 2026-12-11 20:03 | IlloJuan | La surrealista forma de entrar al hospital de IlloJuan 😂 | 8/10 | 316 | 🚀 publicado |
 
 ## Configuración actual
 
