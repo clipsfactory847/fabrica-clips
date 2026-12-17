@@ -1,24 +1,24 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 17/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 17/12/2026 20:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 31 | 142 |
-| 📩 Enviados a tu Telegram | 5 | 25 |
+| 🔎 Clips revisados por la IA | 38 | 148 |
+| 📩 Enviados a tu Telegram | 3 | 23 |
 | ✅ Aprobados | 0 | 14 |
 | ❌ Descartados | 0 | 0 |
 | 🚀 Enviados a publicar | 0 | 14 |
 
-**Pendientes de revisar en Telegram:** 13
+**Pendientes de revisar en Telegram:** 14
 
 ## Últimas rondas automáticas
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-17 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/50144887673) |
+| ✅ | 2026-12-17 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/50144887673) |
 | ✅ | 2026-12-17 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/50047897403) |
 | ✅ | 2026-12-16 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49891514892) |
 | ✅ | 2026-12-16 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49791634766) |
@@ -29,6 +29,7 @@ _Actualizado: 17/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-17 20:07 | knekro | Knekro presume de nivel y pasa ESTO al instante 💀 | 8/10 | 409 | ⏳ pendiente |
 | 2026-12-17 12:05 | auronplay | Auronplay te enseña a ligar en Navidad 😂 | 8/10 | 1504 | ⏳ pendiente |
 | 2026-12-17 12:05 | CrystalMolly | CrystalMolly se lleva el susto de su vida jugando Fortnite 💀 | 8/10 | 389 | ⏳ pendiente |
 | 2026-12-16 20:04 | paache_ | Pidiéndole permiso a la novia para jugar con Paache 😂 | 7/10 | 652 | ⏳ pendiente |
@@ -43,7 +44,6 @@ _Actualizado: 17/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-14 12:04 | elxokas | ¿Mbappé le dedicó un gol a ElXokas? 😂 | 8/10 | 746 | ⏳ pendiente |
 | 2026-12-14 12:04 | Staryuuki | Staryuuki la lía conduciendo en GTA 🚗 | 7/10 | 1345 | ⏳ pendiente |
 | 2026-12-13 12:03 | Roier | ¡Roier logra el bug más loco de GTA! 😱 | 9/10 | 376 | 🚀 publicado |
-| 2026-12-13 12:03 | Staryuuki | Staryuuki se come un accidente brutal en GTA 😂 | 7/10 | 491 | 🚀 publicado |
 
 ## Configuración actual
 
