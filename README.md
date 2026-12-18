@@ -1,24 +1,24 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 18/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 18/12/2026 12:11 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 37 | 148 |
-| 📩 Enviados a tu Telegram | 3 | 23 |
+| 🔎 Clips revisados por la IA | 38 | 150 |
+| 📩 Enviados a tu Telegram | 4 | 25 |
 | ✅ Aprobados | 0 | 14 |
 | ❌ Descartados | 0 | 0 |
 | 🚀 Enviados a publicar | 0 | 14 |
 
-**Pendientes de revisar en Telegram:** 14
+**Pendientes de revisar en Telegram:** 15
 
 ## Últimas rondas automáticas
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-18 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/50290903479) |
+| ✅ | 2026-12-18 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/50290903479) |
 | ✅ | 2026-12-17 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/50144887673) |
 | ✅ | 2026-12-17 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/50047897403) |
 | ✅ | 2026-12-16 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/49891514892) |
@@ -29,6 +29,9 @@ _Actualizado: 18/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-18 12:05 | IlloJuan | IlloJuan esperando a Lucía en GTA y pasa esto 😂 | 9/10 | 2350 | ⏳ pendiente |
+| 2026-12-18 12:05 | CrystalMolly | La confesión más surrealista de CrystalMolly con su amiga 😳 | 8/10 | 976 | ⏳ pendiente |
+| 2026-12-18 12:05 | rivers_gg | Rivers desafía a las probabilidades en Minecraft y pasa esto 🐔 | 8/10 | 501 | ⏳ pendiente |
 | 2026-12-17 20:07 | knekro | Knekro presume de nivel y pasa ESTO al instante 💀 | 8/10 | 409 | ⏳ pendiente |
 | 2026-12-17 12:05 | auronplay | Auronplay te enseña a ligar en Navidad 😂 | 8/10 | 1504 | ⏳ pendiente |
 | 2026-12-17 12:05 | CrystalMolly | CrystalMolly se lleva el susto de su vida jugando Fortnite 💀 | 8/10 | 389 | ⏳ pendiente |
@@ -41,9 +44,6 @@ _Actualizado: 18/12/2026 12:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-15 12:05 | Roier | Roier encuentra a Quackity en GTA VI 😱 | 9/10 | 313 | ⏳ pendiente |
 | 2026-12-15 12:05 | nezumivy | Nezumivy hace que su madre diga esto... 🤣 | 7/10 | 686 | ⏳ pendiente |
 | 2026-12-14 20:04 | JuniorHealy | Cuando llaman al timbre y vas con estas pintas 😂 @JuniorHealy | 7/10 | 402 | ⏳ pendiente |
-| 2026-12-14 12:04 | elxokas | ¿Mbappé le dedicó un gol a ElXokas? 😂 | 8/10 | 746 | ⏳ pendiente |
-| 2026-12-14 12:04 | Staryuuki | Staryuuki la lía conduciendo en GTA 🚗 | 7/10 | 1345 | ⏳ pendiente |
-| 2026-12-13 12:03 | Roier | ¡Roier logra el bug más loco de GTA! 😱 | 9/10 | 376 | 🚀 publicado |
 
 ## Configuración actual
 
