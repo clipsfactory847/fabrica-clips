@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 19/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 19/12/2026 20:10 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 25 | 149 |
-| 📩 Enviados a tu Telegram | 3 | 23 |
+| 🔎 Clips revisados por la IA | 37 | 153 |
+| 📩 Enviados a tu Telegram | 6 | 25 |
 | ✅ Aprobados | 0 | 14 |
 | ❌ Descartados | 0 | 0 |
 | 🚀 Enviados a publicar | 0 | 14 |
@@ -18,7 +18,7 @@ _Actualizado: 19/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-19 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/50533111796) |
+| ✅ | 2026-12-19 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/50533111796) |
 | ✅ | 2026-12-19 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/50484755328) |
 | ❌ | 2026-12-18 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/50377347032) |
 | ✅ | 2026-12-18 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/50290903479) |
@@ -29,6 +29,9 @@ _Actualizado: 19/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-19 20:03 | Peereira7 | A Peereira7 le persigue un bicho en Minecraft 🦎 | 8/10 | 562 | ⏳ pendiente |
+| 2026-12-19 20:03 | Peereira7 | Peereira7 y sus peticiones surrealistas de mods 😂 | 8/10 | 476 | ⏳ pendiente |
+| 2026-12-19 20:03 | auronplay | Auronplay define cómo vive un soltero 🤣 | 8/10 | 304 | ⏳ pendiente |
 | 2026-12-19 12:14 | IlloJuan | IlloJuan pillado en el momento más inoportuno por su suegro 💀 | 9/10 | 801 | ⏳ pendiente |
 | 2026-12-19 12:14 | marinaifx | Ander suelta la razón más surrealista para no maullar 😳 | 8/10 | 312 | ⏳ pendiente |
 | 2026-12-19 12:13 | auronplay | Auronplay no entiende qué tiene guardado en el móvil 🥦 | 8/10 | 2264 | ⏳ pendiente |
@@ -41,9 +44,6 @@ _Actualizado: 19/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-16 20:04 | paache_ | Pidiéndole permiso a la novia para jugar con Paache 😂 | 7/10 | 652 | ⏳ pendiente |
 | 2026-12-16 20:04 | Staryuuki | ¡Le roban el coche en la cara a Staryuuki! 🚗😂 | 8/10 | 338 | ⏳ pendiente |
 | 2026-12-16 20:04 | CrystalMolly | El susto de CrystalMolly jugando Fortnite 😂 | 8/10 | 333 | ⏳ pendiente |
-| 2026-12-16 12:02 | auronplay | Auronplay pierde los papeles con Carola en Minecraft 🤣 | 8/10 | 1812 | ⏳ pendiente |
-| 2026-12-15 20:07 | BaityBait | BaityBait explota en directo y le llaman El Xokas | - | 332 | ⏳ pendiente |
-| 2026-12-15 12:05 | auronplay | Auronplay cuenta su peor traición amorosa 💔 | 8/10 | 1676 | ⏳ pendiente |
 
 ## Configuración actual
 
