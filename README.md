@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 19/12/2026 12:10 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 19/12/2026 12:21 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 0 | 124 |
-| 📩 Enviados a tu Telegram | 0 | 20 |
+| 🔎 Clips revisados por la IA | 25 | 149 |
+| 📩 Enviados a tu Telegram | 3 | 23 |
 | ✅ Aprobados | 0 | 14 |
 | ❌ Descartados | 0 | 0 |
 | 🚀 Enviados a publicar | 0 | 14 |
@@ -18,7 +18,7 @@ _Actualizado: 19/12/2026 12:10 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-19 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/50484755328) |
+| ✅ | 2026-12-19 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/50484755328) |
 | ❌ | 2026-12-18 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/50377347032) |
 | ✅ | 2026-12-18 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/50290903479) |
 | ✅ | 2026-12-17 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/50144887673) |
@@ -29,6 +29,9 @@ _Actualizado: 19/12/2026 12:10 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-19 12:14 | IlloJuan | IlloJuan pillado en el momento más inoportuno por su suegro 💀 | 9/10 | 801 | ⏳ pendiente |
+| 2026-12-19 12:14 | marinaifx | Ander suelta la razón más surrealista para no maullar 😳 | 8/10 | 312 | ⏳ pendiente |
+| 2026-12-19 12:13 | auronplay | Auronplay no entiende qué tiene guardado en el móvil 🥦 | 8/10 | 2264 | ⏳ pendiente |
 | 2026-12-18 12:05 | IlloJuan | IlloJuan esperando a Lucía en GTA y pasa esto 😂 | 9/10 | 2350 | ⏳ pendiente |
 | 2026-12-18 12:05 | CrystalMolly | La confesión más surrealista de CrystalMolly con su amiga 😳 | 8/10 | 976 | ⏳ pendiente |
 | 2026-12-18 12:05 | rivers_gg | Rivers desafía a las probabilidades en Minecraft y pasa esto 🐔 | 8/10 | 501 | ⏳ pendiente |
@@ -41,9 +44,6 @@ _Actualizado: 19/12/2026 12:10 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-16 12:02 | auronplay | Auronplay pierde los papeles con Carola en Minecraft 🤣 | 8/10 | 1812 | ⏳ pendiente |
 | 2026-12-15 20:07 | BaityBait | BaityBait explota en directo y le llaman El Xokas | - | 332 | ⏳ pendiente |
 | 2026-12-15 12:05 | auronplay | Auronplay cuenta su peor traición amorosa 💔 | 8/10 | 1676 | ⏳ pendiente |
-| 2026-12-15 12:05 | Roier | Roier encuentra a Quackity en GTA VI 😱 | 9/10 | 313 | ⏳ pendiente |
-| 2026-12-15 12:05 | nezumivy | Nezumivy hace que su madre diga esto... 🤣 | 7/10 | 686 | ⏳ pendiente |
-| 2026-12-14 20:04 | JuniorHealy | Cuando llaman al timbre y vas con estas pintas 😂 @JuniorHealy | 7/10 | 402 | ⏳ pendiente |
 
 ## Configuración actual
 
