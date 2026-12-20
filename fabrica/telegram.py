@@ -42,37 +42,67 @@ def video(ruta: Path, pie: str) -> None:
         raise RuntimeError(f"Telegram no aceptó el vídeo: {r.text[:300]}")
 
 
-def _pedir_updates(estado) -> requests.Response:
-    return requests.get(_api("getUpdates"), params={
-        "offset": estado.datos.get("telegram_offset", 0) + 1 if estado.datos.get("telegram_offset") else None,
-        "timeout": 0, "allowed_updates": json.dumps(["callback_query", "message"]),
-    }, timeout=60)
+def _pedir_updates(offset=None, limite=100) -> requests.Response:
+    """Pide a Telegram los botones pulsados. Con reintentos por si internet falla un momento."""
+    import time
+    ultimo_error = None
+    for intento in range(3):
+        try:
+            return requests.get(_api("getUpdates"), params={
+                "offset": offset, "limit": limite, "timeout": 0,
+                "allowed_updates": json.dumps(["callback_query", "message"]),
+            }, timeout=60)
+        except requests.RequestException as e:
+            ultimo_error = e
+            time.sleep(5 * (intento + 1))
+    raise ultimo_error
 
 
 def _leer_updates(estado) -> list:
-    """Lee los botones pulsados. Si Telegram los está mandando a otro sitio (un 'webhook'
-    puesto por otro programa), lo quita y vuelve a intentarlo. Si falla, lanza el error
-    para que no pase en silencio."""
-    r = _pedir_updates(estado)
+    """Lee los botones pulsados que aún no he procesado.
+    Importante: NO pido "a partir del número X", porque Telegram a veces reinicia la
+    numeración (tras unos días sin actividad) con números más bajos, y pedir "a partir de X"
+    los borraría sin leerlos. En su lugar pido todos los pendientes y me salto los ya vistos."""
+    r = _pedir_updates()
     if r.status_code == 409 and "webhook" in r.text.lower():
         log("Telegram tenía un webhook activo que se comía los botones: lo quito.")
         requests.post(_api("deleteWebhook"), data={"drop_pending_updates": "false"}, timeout=30)
-        r = _pedir_updates(estado)
+        r = _pedir_updates()
     if r.status_code != 200:
         raise RuntimeError(f"Telegram respondió {r.status_code}: {r.text[:300]}")
     resultado = r.json().get("result", [])
-    try:  # diagnóstico: ¿hay otro sitio recibiendo los botones?
+    vistos = set(estado.datos.get("updates_vistos", []))
+    nuevos = [u for u in resultado if u["update_id"] not in vistos]
+    try:  # diagnóstico
         w = requests.get(_api("getWebhookInfo"), timeout=30).json().get("result", {})
-        log(f"Telegram: {len(resultado)} novedades · webhook={'sí' if w.get('url') else 'no'} "
-            f"· en espera={w.get('pending_update_count')} · último error={w.get('last_error_message', '-')}")
+        log(f"Telegram: {len(nuevos)} novedades ({len(resultado)} en cola) · "
+            f"webhook={'sí' if w.get('url') else 'no'} · último error={w.get('last_error_message', '-')}")
     except Exception:
         pass
-    return resultado
+    return nuevos
+
+
+def _confirmar_leidos(estado, updates: list) -> None:
+    """Apunta los botones ya procesados y le dice a Telegram que los borre de su cola."""
+    if not updates:
+        return
+    vistos = estado.datos.get("updates_vistos", []) + [u["update_id"] for u in updates]
+    estado.datos["updates_vistos"] = vistos[-500:]
+    estado.datos["telegram_offset"] = max(u["update_id"] for u in updates)
+    try:
+        _pedir_updates(offset=estado.datos["telegram_offset"] + 1, limite=1)
+    except Exception as e:
+        log(f"No pude confirmar a Telegram los botones leídos (no pasa nada, no se repetirán): {e}")
 
 
 def _avisar_fallo_lectura(estado, error: str) -> None:
     """Avisa por Telegram si no puedo leer tus botones (como mucho una vez cada 6 horas)."""
     import time
+    fallos = estado.datos.get("fallos_seguidos_telegram", 0) + 1
+    estado.datos["fallos_seguidos_telegram"] = fallos
+    estado.guardar()
+    if fallos < 3:  # un corte de internet suelto no merece aviso: lo reintento en 10 minutos
+        return
     ahora = time.time()
     ultimo = estado.datos.get("fallo_lectura_telegram", 0)
     if ahora - ultimo < 6 * 3600:
@@ -105,10 +135,10 @@ def recoger_decisiones(estado, al_aprobar=None, al_panel=None) -> int:
         _avisar_fallo_lectura(estado, str(e))
         return 0
     estado.datos.pop("fallo_lectura_telegram", None)
+    estado.datos.pop("fallos_seguidos_telegram", None)
 
     contador = 0
     for u in updates:
-        estado.datos["telegram_offset"] = u["update_id"]
         m = u.get("message")
         if m and al_panel and str(m.get("from", {}).get("id")) == secreto("TELEGRAM_CHAT_ID"):
             texto_m = (m.get("text") or "").strip().lower()
@@ -150,6 +180,7 @@ def recoger_decisiones(estado, al_aprobar=None, al_panel=None) -> int:
                 }, timeout=30)
         except Exception:
             pass
+    _confirmar_leidos(estado, updates)
     estado.guardar()
     if contador:
         log(f"Apuntadas {contador} decisiones tuyas de Telegram.")
