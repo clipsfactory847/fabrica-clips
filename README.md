@@ -1,6 +1,6 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 20/12/2026 14:30 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 20/12/2026 14:40 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
@@ -8,11 +8,11 @@ _Actualizado: 20/12/2026 14:30 UTC · se actualiza solo cada pocos minutos_
 |---|---|---|
 | 🔎 Clips revisados por la IA | 12 | 142 |
 | 📩 Enviados a tu Telegram | 3 | 23 |
-| ✅ Aprobados | 1 | 15 |
+| ✅ Aprobados | 2 | 16 |
 | ❌ Descartados | 0 | 0 |
-| 🚀 Enviados a publicar | 1 | 15 |
+| 🚀 Enviados a publicar | 2 | 16 |
 
-**Pendientes de revisar en Telegram:** 14
+**Pendientes de revisar en Telegram:** 13
 
 ## Últimas rondas automáticas
 
@@ -30,7 +30,7 @@ _Actualizado: 20/12/2026 14:30 UTC · se actualiza solo cada pocos minutos_
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
 | 2026-12-19 20:03 | Peereira7 | A Peereira7 le persigue un bicho en Minecraft 🦎 | 8/10 | 562 | ⏳ pendiente |
-| 2026-12-19 20:03 | Peereira7 | Peereira7 y sus peticiones surrealistas de mods 😂 | 8/10 | 476 | ⏳ pendiente |
+| 2026-12-19 20:03 | Peereira7 | Peereira7 y sus peticiones surrealistas de mods 😂 | 8/10 | 476 | 🚀 publicado |
 | 2026-12-19 20:03 | auronplay | Auronplay define cómo vive un soltero 🤣 | 8/10 | 304 | 🚀 publicado |
 | 2026-12-19 12:14 | IlloJuan | IlloJuan pillado en el momento más inoportuno por su suegro 💀 | 9/10 | 801 | ⏳ pendiente |
 | 2026-12-19 12:14 | marinaifx | Ander suelta la razón más surrealista para no maullar 😳 | 8/10 | 312 | ⏳ pendiente |
