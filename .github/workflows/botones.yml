@@ -43,4 +43,7 @@ jobs:
           git config user.name "fabrica-bot"
           git config user.email "fabrica-bot@users.noreply.github.com"
           git add estado/ README.md
-          git diff --cached --quiet || (git commit -m "Decisiones de Telegram" && git pull --rebase -q && git push)
+          git diff --cached --quiet && exit 0
+          git commit -m "Decisiones de Telegram"
+          for i in 1 2 3 4; do git pull --rebase -q && git push && exit 0; sleep 15; done
+          exit 1
