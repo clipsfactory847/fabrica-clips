@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 20/12/2026 20:15 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 20/12/2026 20:32 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 0 | 142 |
-| 📩 Enviados a tu Telegram | 0 | 23 |
+| 🔎 Clips revisados por la IA | 18 | 160 |
+| 📩 Enviados a tu Telegram | 2 | 25 |
 | ✅ Aprobados | 8 | 19 |
 | ❌ Descartados | 0 | 0 |
 | 🚀 Enviados a publicar | 6 | 17 |
@@ -29,6 +29,8 @@ _Actualizado: 20/12/2026 20:15 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-20 20:05 | Peereira7 | Peereira7 explota tras la muerte de Agustin51 💥 | 9/10 | 512 | ⏳ pendiente |
+| 2026-12-20 20:05 | IlloJuan | IlloJuan vive el momento más caótico en GTA 😂 | 9/10 | 586 | ⏳ pendiente |
 | 2026-12-19 20:03 | Peereira7 | A Peereira7 le persigue un bicho en Minecraft 🦎 | 8/10 | 562 | 🚀 publicado |
 | 2026-12-19 20:03 | Peereira7 | Peereira7 y sus peticiones surrealistas de mods 😂 | 8/10 | 476 | 🚀 publicado |
 | 2026-12-19 20:03 | auronplay | Auronplay define cómo vive un soltero 🤣 | 8/10 | 304 | 🚀 publicado |
@@ -42,8 +44,6 @@ _Actualizado: 20/12/2026 20:15 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-17 12:05 | auronplay | Auronplay te enseña a ligar en Navidad 😂 | 8/10 | 1504 | ⏳ pendiente |
 | 2026-12-17 12:05 | CrystalMolly | CrystalMolly se lleva el susto de su vida jugando Fortnite 💀 | 8/10 | 389 | ⏳ pendiente |
 | 2026-12-16 20:04 | paache_ | Pidiéndole permiso a la novia para jugar con Paache 😂 | 7/10 | 652 | 🚀 publicado |
-| 2026-12-16 20:04 | Staryuuki | ¡Le roban el coche en la cara a Staryuuki! 🚗😂 | 8/10 | 338 | ⏳ pendiente |
-| 2026-12-16 20:04 | CrystalMolly | El susto de CrystalMolly jugando Fortnite 😂 | 8/10 | 333 | ⏳ pendiente |
 
 ## Configuración actual
 
