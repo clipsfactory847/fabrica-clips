@@ -1,6 +1,6 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 20/12/2026 22:28 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 20/12/2026 22:55 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
@@ -8,11 +8,11 @@ _Actualizado: 20/12/2026 22:28 UTC · se actualiza solo cada pocos minutos_
 |---|---|---|
 | 🔎 Clips revisados por la IA | 18 | 160 |
 | 📩 Enviados a tu Telegram | 2 | 25 |
-| ✅ Aprobados | 8 | 19 |
+| ✅ Aprobados | 10 | 21 |
 | ❌ Descartados | 0 | 0 |
-| 🚀 Enviados a publicar | 6 | 17 |
+| 🚀 Enviados a publicar | 8 | 19 |
 
-**Pendientes de revisar en Telegram:** 9
+**Pendientes de revisar en Telegram:** 7
 
 ## Últimas rondas automáticas
 
@@ -29,8 +29,8 @@ _Actualizado: 20/12/2026 22:28 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
-| 2026-12-20 20:05 | Peereira7 | Peereira7 explota tras la muerte de Agustin51 💥 | 9/10 | 512 | ⏳ pendiente |
-| 2026-12-20 20:05 | IlloJuan | IlloJuan vive el momento más caótico en GTA 😂 | 9/10 | 586 | ⏳ pendiente |
+| 2026-12-20 20:05 | Peereira7 | Peereira7 explota tras la muerte de Agustin51 💥 | 9/10 | 512 | 🚀 publicado |
+| 2026-12-20 20:05 | IlloJuan | IlloJuan vive el momento más caótico en GTA 😂 | 9/10 | 586 | 🚀 publicado |
 | 2026-12-19 20:03 | Peereira7 | A Peereira7 le persigue un bicho en Minecraft 🦎 | 8/10 | 562 | 🚀 publicado |
 | 2026-12-19 20:03 | Peereira7 | Peereira7 y sus peticiones surrealistas de mods 😂 | 8/10 | 476 | 🚀 publicado |
 | 2026-12-19 20:03 | auronplay | Auronplay define cómo vive un soltero 🤣 | 8/10 | 304 | 🚀 publicado |
