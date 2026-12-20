@@ -63,4 +63,7 @@ jobs:
           git config user.name "fabrica-bot"
           git config user.email "fabrica-bot@users.noreply.github.com"
           git add estado/
-          git diff --cached --quiet || (git commit -m "Registro actualizado" && git pull --rebase -q && git push)
+          git diff --cached --quiet && exit 0
+          git commit -m "Registro actualizado"
+          for i in 1 2 3 4; do git pull --rebase -q && git push && exit 0; sleep 20; done
+          exit 1
