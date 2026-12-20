@@ -1,6 +1,6 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 20/12/2026 15:34 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 20/12/2026 15:51 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
@@ -8,11 +8,11 @@ _Actualizado: 20/12/2026 15:34 UTC · se actualiza solo cada pocos minutos_
 |---|---|---|
 | 🔎 Clips revisados por la IA | 12 | 142 |
 | 📩 Enviados a tu Telegram | 3 | 23 |
-| ✅ Aprobados | 2 | 14 |
+| ✅ Aprobados | 8 | 19 |
 | ❌ Descartados | 0 | 0 |
-| 🚀 Enviados a publicar | 2 | 14 |
+| 🚀 Enviados a publicar | 6 | 17 |
 
-**Pendientes de revisar en Telegram:** 13
+**Pendientes de revisar en Telegram:** 9
 
 ## Últimas rondas automáticas
 
@@ -29,11 +29,11 @@ _Actualizado: 20/12/2026 15:34 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
-| 2026-12-19 20:03 | Peereira7 | A Peereira7 le persigue un bicho en Minecraft 🦎 | 8/10 | 562 | ⏳ pendiente |
+| 2026-12-19 20:03 | Peereira7 | A Peereira7 le persigue un bicho en Minecraft 🦎 | 8/10 | 562 | 🚀 publicado |
 | 2026-12-19 20:03 | Peereira7 | Peereira7 y sus peticiones surrealistas de mods 😂 | 8/10 | 476 | 🚀 publicado |
 | 2026-12-19 20:03 | auronplay | Auronplay define cómo vive un soltero 🤣 | 8/10 | 304 | 🚀 publicado |
-| 2026-12-19 12:14 | IlloJuan | IlloJuan pillado en el momento más inoportuno por su suegro 💀 | 9/10 | 801 | ⏳ pendiente |
-| 2026-12-19 12:14 | marinaifx | Ander suelta la razón más surrealista para no maullar 😳 | 8/10 | 312 | ⏳ pendiente |
+| 2026-12-19 12:14 | IlloJuan | IlloJuan pillado en el momento más inoportuno por su suegro 💀 | 9/10 | 801 | 🚀 publicado |
+| 2026-12-19 12:14 | marinaifx | Ander suelta la razón más surrealista para no maullar 😳 | 8/10 | 312 | 🚀 publicado |
 | 2026-12-19 12:13 | auronplay | Auronplay no entiende qué tiene guardado en el móvil 🥦 | 8/10 | 2264 | ⏳ pendiente |
 | 2026-12-18 12:05 | IlloJuan | IlloJuan esperando a Lucía en GTA y pasa esto 😂 | 9/10 | 2350 | ⏳ pendiente |
 | 2026-12-18 12:05 | CrystalMolly | La confesión más surrealista de CrystalMolly con su amiga 😳 | 8/10 | 976 | ⏳ pendiente |
@@ -41,7 +41,7 @@ _Actualizado: 20/12/2026 15:34 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-17 20:07 | knekro | Knekro presume de nivel y pasa ESTO al instante 💀 | 8/10 | 409 | ⏳ pendiente |
 | 2026-12-17 12:05 | auronplay | Auronplay te enseña a ligar en Navidad 😂 | 8/10 | 1504 | ⏳ pendiente |
 | 2026-12-17 12:05 | CrystalMolly | CrystalMolly se lleva el susto de su vida jugando Fortnite 💀 | 8/10 | 389 | ⏳ pendiente |
-| 2026-12-16 20:04 | paache_ | Pidiéndole permiso a la novia para jugar con Paache 😂 | 7/10 | 652 | ⏳ pendiente |
+| 2026-12-16 20:04 | paache_ | Pidiéndole permiso a la novia para jugar con Paache 😂 | 7/10 | 652 | 🚀 publicado |
 | 2026-12-16 20:04 | Staryuuki | ¡Le roban el coche en la cara a Staryuuki! 🚗😂 | 8/10 | 338 | ⏳ pendiente |
 | 2026-12-16 20:04 | CrystalMolly | El susto de CrystalMolly jugando Fortnite 😂 | 8/10 | 333 | ⏳ pendiente |
 
