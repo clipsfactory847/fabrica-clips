@@ -42,43 +42,50 @@ def video(ruta: Path, pie: str) -> None:
         raise RuntimeError(f"Telegram no aceptó el vídeo: {r.text[:300]}")
 
 
-def _pedir_updates(offset=None, limite=100) -> requests.Response:
+def _pedir_updates(offset=None, limite=100, espera=0) -> requests.Response:
     """Pide a Telegram los botones pulsados. Con reintentos por si internet falla un momento."""
     import time
     ultimo_error = None
     for intento in range(3):
         try:
             return requests.get(_api("getUpdates"), params={
-                "offset": offset, "limit": limite, "timeout": 0,
+                "offset": offset, "limit": limite, "timeout": espera,
                 "allowed_updates": json.dumps(["callback_query", "message"]),
-            }, timeout=60)
+            }, timeout=espera + 60)
         except requests.RequestException as e:
             ultimo_error = e
             time.sleep(5 * (intento + 1))
     raise ultimo_error
 
 
-def _leer_updates(estado) -> list:
+class Conflicto(RuntimeError):
+    """Otro programa está pidiendo los botones de este bot a la vez que nosotros."""
+
+
+def _leer_updates(estado, espera=0) -> list:
     """Lee los botones pulsados que aún no he procesado.
     Importante: NO pido "a partir del número X", porque Telegram a veces reinicia la
     numeración (tras unos días sin actividad) con números más bajos, y pedir "a partir de X"
     los borraría sin leerlos. En su lugar pido todos los pendientes y me salto los ya vistos."""
-    r = _pedir_updates()
+    r = _pedir_updates(espera=espera)
     if r.status_code == 409 and "webhook" in r.text.lower():
         log("Telegram tenía un webhook activo que se comía los botones: lo quito.")
         requests.post(_api("deleteWebhook"), data={"drop_pending_updates": "false"}, timeout=30)
         r = _pedir_updates()
+    if r.status_code == 409:
+        raise Conflicto(r.text[:200])
     if r.status_code != 200:
         raise RuntimeError(f"Telegram respondió {r.status_code}: {r.text[:300]}")
     resultado = r.json().get("result", [])
     vistos = set(estado.datos.get("updates_vistos", []))
     nuevos = [u for u in resultado if u["update_id"] not in vistos]
-    try:  # diagnóstico
-        w = requests.get(_api("getWebhookInfo"), timeout=30).json().get("result", {})
-        log(f"Telegram: {len(nuevos)} novedades ({len(resultado)} en cola) · "
-            f"webhook={'sí' if w.get('url') else 'no'} · último error={w.get('last_error_message', '-')}")
-    except Exception:
-        pass
+    if resultado and not nuevos:  # ya los había leído: que Telegram los borre de su cola
+        try:
+            _pedir_updates(offset=max(u["update_id"] for u in resultado) + 1, limite=1)
+        except Exception:
+            pass
+    if nuevos:
+        log(f"Telegram: {len(nuevos)} pulsaciones nuevas.")
     return nuevos
 
 
@@ -125,11 +132,15 @@ def botones_decision(clave: str) -> list:
     ]]
 
 
-def recoger_decisiones(estado, al_aprobar=None, al_panel=None) -> int:
+def recoger_decisiones(estado, al_aprobar=None, al_panel=None, espera=0) -> int:
     """Lee los botones que has pulsado desde la última vez, los apunta y,
     si se indica, publica los aprobados (al_aprobar devuelve el texto del resultado)."""
     try:
-        updates = _leer_updates(estado)
+        updates = _leer_updates(estado, espera)
+    except Conflicto as e:
+        estado.datos["conflictos_telegram"] = estado.datos.get("conflictos_telegram", 0) + 1
+        log(f"⚠️ Otro programa está leyendo los botones de este bot a la vez: {e}")
+        return 0
     except Exception as e:
         log(f"No pude leer tus respuestas de Telegram: {e}")
         _avisar_fallo_lectura(estado, str(e))

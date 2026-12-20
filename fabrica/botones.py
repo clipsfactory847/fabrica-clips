@@ -1,5 +1,6 @@
 """Se ejecuta cada pocos minutos: lee los botones que has pulsado en Telegram
 y publica los clips aprobados."""
+import os
 import sys
 import traceback
 
@@ -98,12 +99,43 @@ def reintentar(estado: Estado, decisiones: Decisiones, maximo: int = 4) -> None:
     decisiones.guardar()
 
 
+def avisar_conflicto(decisiones: Decisiones, veces: int) -> None:
+    """Si otro programa usa este bot a la vez, te avisa (como mucho una vez cada 12 horas)."""
+    import time
+    if time.time() - decisiones.datos.get("aviso_conflicto", 0) < 12 * 3600:
+        return
+    decisiones.datos["aviso_conflicto"] = time.time()
+    telegram.mensaje(
+        "⚠️ <b>Hay otro programa usando este bot de Telegram a la vez que yo</b> "
+        f"({veces} choques en los últimos minutos). Se queda con parte de tus pulsaciones de Aprobar/Descartar.\n"
+        "Si has puesto la clave (token) del bot en otra web, app u otro chat de IA, quítala de allí. "
+        "Si no sabes dónde, pide a @BotFather una clave nueva con /revoke y ponla SOLO en GitHub.")
+
+
 def main() -> int:
     estado = Estado()          # solo lectura: datos de los clips enviados
     decisiones = Decisiones()  # aquí se guardan tus decisiones
-    n = telegram.recoger_decisiones(decisiones, al_aprobar=lambda clave: al_aprobar(clave, estado, decisiones),
-                                    al_panel=panel.texto_telegram)
+    # Escuchamos los botones durante casi todo el rato que dura cada ejecución (unos 8 minutos):
+    # así respondes antes y no se escapa ninguna pulsación.
+    import time
+    fin = time.time() + float(os.environ.get("ESCUCHAR_SEGUNDOS", 480))
+    decisiones.datos["conflictos_telegram"] = 0
+    n = 0
+    while True:
+        queda = fin - time.time()
+        if queda <= 5:
+            break
+        inicio = time.time()
+        n += telegram.recoger_decisiones(decisiones, al_aprobar=lambda clave: al_aprobar(clave, estado, decisiones),
+                                         al_panel=panel.texto_telegram, espera=int(min(50, queda - 5)))
+        if time.time() - inicio < 2:
+            time.sleep(3)  # si Telegram contesta al instante (fallo o choque), no lo agobiamos
     log(f"Decisiones procesadas: {n}")
+    conflictos = decisiones.datos.pop("conflictos_telegram", 0)
+    if conflictos:
+        log(f"⚠️ {conflictos} choques con otro programa que usa este mismo bot.")
+        if conflictos >= 3:  # un choque suelto puede ser la ejecución anterior terminando
+            avisar_conflicto(decisiones, conflictos)
     reintentar(estado, decisiones)
     try:
         panel.escribir_readme()
