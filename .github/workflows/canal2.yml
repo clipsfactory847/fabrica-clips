@@ -29,7 +29,7 @@ env:
 jobs:
   preparar:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     outputs:
       hacer: ${{ steps.plan.outputs.hacer }}
       frames: ${{ steps.plan.outputs.frames }}
@@ -40,8 +40,10 @@ jobs:
           python-version: "3.13"
       - name: Instalar programas
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q requests pyyaml numpy
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fluidsynth fluid-soundfont-gm
+          pip install -q requests pyyaml numpy librosa mido soundfile
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q demucs
       - name: Elegir canciones y preparar la escena
         id: plan
         env:
@@ -65,7 +67,7 @@ jobs:
     strategy:
       fail-fast: true
       matrix:
-        parte: [0, 1, 2, 3, 4, 5]
+        parte: [0, 1, 2, 3, 4, 5, 6, 7]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -82,7 +84,7 @@ jobs:
       - name: Dibujar mi parte de los fotogramas en 3D
         run: |
           TOTAL=${{ needs.preparar.outputs.frames }}
-          PARTES=6
+          PARTES=8
           TROZO=$(( (TOTAL + PARTES - 1) / PARTES ))
           INI=$(( ${{ matrix.parte }} * TROZO + 1 ))
           FIN=$(( INI + TROZO - 1 )); [ $FIN -gt $TOTAL ] && FIN=$TOTAL
