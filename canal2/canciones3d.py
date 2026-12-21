@@ -88,7 +88,8 @@ hispanohablante (España y Latinoamérica). En el vídeo solo suenan trozos de c
 Elige un TEMA nuevo (p. ej. "nostalgia 2016", "reggaeton antiguo", "canciones de tu adolescencia",
 "himnos del verano", "canciones tristes que todos nos sabemos", "éxitos en inglés de los 2010"...)
 y {n + 5} canciones MUY conocidas que encajen, de artistas distintos. Que sean canciones que casi todo el
-mundo reconozca en 2 segundos. Ordénalas para que la mejor quede al final.
+mundo reconozca en 2 segundos SOLO por la melodía del estribillo (melodías cantadas muy pegadizas),
+porque en el vídeo se tocarán con un piano, nota a nota, sin letra. Ordénalas para que la mejor quede al final.
 NO repitas estos temas: {temas}
 
 Responde SOLO con JSON:
@@ -125,7 +126,9 @@ def preparar() -> int:
     g = elegir_canciones(cfg, estado)
     log(f"Tema: {g.get('tema')}")
     ya = set(estado["canciones"])
-    elegidas = []
+    elegidas, segmentos, todas_notas, golpes_tot = [], [], [], []
+    colores = random.sample(COLORES, len(COLORES))
+    from canal2 import melodia
     for c in g["canciones"]:
         d = crear.buscar_cancion(c["cancion"], c.get("artista", ""))
         if not d or d["id"] in ya or d["id"] in {e["id"] for e in elegidas}:
@@ -133,31 +136,37 @@ def preparar() -> int:
         mp3 = carpeta / f"c{len(elegidas)}.mp3"
         if not crear.descargar(d["preview"], mp3, intentos=3, espera=60):
             continue
-        elegidas.append({**d, "mp3": mp3})
-        log(f"  {len(elegidas)}. {d['titulo']} - {d['artista']}")
+        try:
+            voz = melodia.separar_voz(mp3, carpeta / "sep")
+            notas = melodia.notas_de_voz(voz)
+        except Exception as e:
+            log(f"  No pude sacar la melodía de {d['titulo']}: {e}")
+            continue
+        ini = melodia.mejor_ventana(notas, seg, crear.duracion(mp3))
+        trozo = [(a - ini, dd, m) for a, dd, m in notas if ini + 0.1 <= a < ini + seg - 0.3]
+        if len(trozo) < 10:
+            log(f"  {d['titulo']}: melodía poco clara ({len(trozo)} notas), la salto.")
+            continue
+        trozo = melodia.ajustar_octava(trozo)
+        i = len(elegidas)
+        t0 = i * seg
+        todas_notas += [(t0 + a, dd, m) for a, dd, m in trozo]
+        ultimo = -1.0
+        for a, _, _ in trozo:  # cada nota es un toque (si van muy seguidas, un solo toque)
+            if t0 + a - ultimo >= 0.14:
+                golpes_tot.append(round(t0 + a, 3))
+                ultimo = t0 + a
+        segmentos.append({"cancion": d["titulo"], "artista": d["artista"], "inicio": t0, "fin": t0 + seg,
+                          "color": colores[i % len(colores)]})
+        elegidas.append(d)
+        log(f"  {len(elegidas)}. {d['titulo']} - {d['artista']} ({len(trozo)} notas)")
         if len(elegidas) == n:
             break
     if len(elegidas) < 4:
-        raise RuntimeError("No encontré suficientes canciones con avance de audio")
-    # trozos de cada canción + golpes
-    segmentos, todos, wavs = [], [], []
-    colores = random.sample(COLORES, len(COLORES))
-    for i, c in enumerate(elegidas):
-        wav = carpeta / f"c{i}.wav"
-        dur_mp3 = crear.duracion(c["mp3"])
-        inicio = min(float(c3.get("empezar_en", 6.0)), max(0.0, dur_mp3 - seg - 0.5))
-        crear.ff("-ss", f"{inicio}", "-t", f"{seg}", "-i", str(c["mp3"]),
-                 "-af", f"afade=t=in:d=0.12,afade=t=out:st={seg - 0.25}:d=0.25,apad",
-                 "-t", f"{seg}", "-ar", "44100", "-ac", "2", "-sample_fmt", "s16", str(wav))
-        t0 = i * seg
-        gs = [round(t0 + x, 3) for x in golpes(wav) if x > 0.05]
-        segmentos.append({"cancion": c["titulo"], "artista": c["artista"], "inicio": t0, "fin": t0 + seg,
-                          "color": colores[i % len(colores)]})
-        todos += gs
-        wavs.append(wav)
-    lista = carpeta / "audio.txt"
-    lista.write_text("".join(f"file '{w.resolve()}'\n" for w in wavs))
-    crear.ff("-f", "concat", "-safe", "0", "-i", str(lista), "-c", "copy", str(carpeta / "audio.wav"))
+        raise RuntimeError("No encontré suficientes canciones con melodía clara")
+    todos = golpes_tot
+    melodia.sintetizar(todas_notas, len(elegidas) * seg, carpeta / "audio.wav",
+                       int(c3.get("instrumento", 0)))
     duracion = len(elegidas) * seg
     plan = {"semilla": random.randint(1, 10 ** 6), "duracion": duracion, "golpes": todos,
             "segmentos": segmentos, "sol": random.choice([-35, -30, -145, -150]),
@@ -167,6 +176,8 @@ def preparar() -> int:
             "tema": g.get("tema", g["titulo"]), "canciones": [c["id"] for c in elegidas],
             "lista": [f"{c['titulo']} - {c['artista']}" for c in elegidas], "fecha": hoy}
     (carpeta / "info.json").write_text(json.dumps(info, ensure_ascii=False, indent=1), encoding="utf-8")
+    import shutil
+    shutil.rmtree(carpeta / "sep", ignore_errors=True)
     for f in carpeta.glob("*.mp3"):
         f.unlink()
     for f in carpeta.glob("c*.wav"):

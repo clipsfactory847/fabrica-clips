@@ -143,7 +143,7 @@ def construir(plan: dict):
     sc.world = mundo
     mundo.use_nodes = True
     fondo = mundo.node_tree.nodes["Background"]
-    fondo.inputs[1].default_value = 0.55
+    fondo.inputs[1].default_value = 0.85
     base = suelo_mat.node_tree.nodes["Principled BSDF"].inputs["Base Color"]
     for i, seg in enumerate(plan["segmentos"]):
         c = color_lineal(seg["color"])
@@ -158,7 +158,7 @@ def construir(plan: dict):
     # sol bajo: sombras muy largas
     bpy.ops.object.light_add(type="SUN", rotation=(math.radians(79), 0, math.radians(plan.get("sol", -35))))
     sol = bpy.context.object.data
-    sol.energy = 4.2
+    sol.energy = 5.2
     sol.angle = math.radians(1.2)
 
     # recorrido: un obstáculo en cada golpe
@@ -167,8 +167,11 @@ def construir(plan: dict):
     x = y = 0.0
     puntos = []
     lado = rnd.choice([-1, 1])
+    t_prev = 0.0
     for k, t in enumerate(golpes):
-        paso = rnd.uniform(1.8, 2.8)
+        hueco = t - t_prev
+        t_prev = t
+        paso = max(0.95, min(2.8, hueco * 4.2)) * rnd.uniform(0.85, 1.15)  # notas rápidas: saltos cortos
         if rnd.random() < 0.75:  # zigzag: casi siempre cambia de lado
             lado = -lado
         direccion = lado * rnd.uniform(0.45, 1.15)
@@ -207,7 +210,7 @@ def construir(plan: dict):
             if t0 <= t <= t1:
                 u = (t - t0) / max(1e-3, t1 - t0)
                 e = u * u * (3 - 2 * u)
-                h = min(1.3, 0.35 + (t1 - t0) * 0.9)
+                h = min(1.3, 0.15 + (t1 - t0) * 1.1)
                 return x0 + (x1 - x0) * e, y0 + (y1 - y0) * e, RADIO + h * math.sin(math.pi * u)
         t1, x1, y1 = trayecto[-1]
         return x1, y1, RADIO
