@@ -20,12 +20,20 @@
    "titulo": "Canciones que pegan diferente 😭 Hits en inglés",
    "prueba": true,
    "programado": false
+  },
+  {
+   "fecha": "2026-12-21",
+   "estilo": "canciones3d",
+   "titulo": "Canciones que pegan diferente 😭 Edición Verano",
+   "prueba": true,
+   "programado": false
   }
  ],
  "temas": [
   "Aprender a soltar la culpa",
   "Himnos del Pop Latino 2000s",
-  "Canciones tristes en inglés inolvidables"
+  "Canciones tristes en inglés inolvidables",
+  "Himnos del verano inolvidables"
  ],
  "canciones": [
   3339653,
@@ -39,7 +47,13 @@
   111780376,
   99625792,
   79875054,
-  582143242
+  582143242,
+  2445182,
+  377434061,
+  990761,
+  623698142,
+  3165861441,
+  7600267
  ],
  "ultimo_dia": ""
 }
