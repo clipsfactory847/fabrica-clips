@@ -167,6 +167,10 @@ def hueco_youtube(registro: list, config_pub: dict, ahora: datetime = None, dias
             return False
         if solo_por_dia:
             return True
+        # YouTube: siempre DESPUÉS del último ya programado. Si metiéramos vídeos en huecos
+        # anteriores, la regla de las 24 h bloquearía los días siguientes (y saldría 1 al día).
+        if ocupados and t <= ocupados[-1]:
+            return False
         todos = sorted(ocupados + [t])
         # solo miramos los periodos de 24 h que incluyen la hora nueva
         return all(sum(1 for y in todos if x - ventana < y <= x) <= maximo

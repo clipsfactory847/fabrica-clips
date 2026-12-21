@@ -19,11 +19,46 @@ def _pendientes(decisiones: Decisiones) -> dict:
     return decisiones.datos.setdefault("pendientes", {})
 
 
-def al_aprobar(clave: str, estado: Estado, decisiones: Decisiones) -> str:
+def clave_completa(clave: str, estado: Estado) -> str:
+    """Los botones de Telegram solo guardan 61 letras del nombre del clip: buscamos el nombre entero."""
+    clips = estado.datos["clips"]
+    if clave in clips:
+        return clave
+    parecidos = [k for k in clips if k.startswith(clave)]
+    return parecidos[0] if len(parecidos) == 1 else clave
+
+
+def _recuperar_info(clave: str, texto: str) -> dict:
+    """Si se perdió el registro de un clip (p. ej. GitHub falló al guardar), lo rehacemos con el
+    texto del propio mensaje de Telegram y el vídeo que ya está guardado en GitHub."""
+    import os
+    import re
+    import requests
+    if not texto or "Título:" not in texto:
+        return {}
+    nombre = "".join(c if c.isalnum() or c in "-_" else "_" for c in clave)[:80] + ".mp4"
+    url = f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', '')}/releases/download/clips/{nombre}"
+    try:
+        if requests.head(url, allow_redirects=True, timeout=30).status_code != 200:
+            return {}
+    except Exception:
+        return {}
+    titulo = texto.split("Título:", 1)[1].split("Descripción:", 1)[0].strip()
+    resto = texto.split("Descripción:", 1)[1].strip() if "Descripción:" in texto else ""
+    hashtags = re.findall(r"#\w+", resto.rsplit("\n", 1)[-1]) if resto else []
+    descripcion = resto.rsplit("\n", 1)[0].strip() if hashtags else resto
+    return {"titulo": titulo, "descripcion": descripcion, "hashtags": hashtags, "video_url": url}
+
+
+def al_aprobar(clave: str, estado: Estado, decisiones: Decisiones, texto: str = "") -> str:
     clip = estado.datos["clips"].get(clave, {})
     info = clip.get("publicar")
     if not info or not info.get("video_url"):
-        return "Apuntado. (Este clip es anterior al sistema de publicación: súbelo a mano con el texto de arriba.)"
+        info = _recuperar_info(clave, texto)
+        if not info:
+            return "Apuntado. (No encuentro el vídeo de este clip: súbelo a mano con el texto de arriba.)"
+        estado.datos["clips"].setdefault(clave, {})["publicar"] = info  # para los reintentos
+        decisiones.datos.setdefault("recuperados", {})[clave] = info
     if decisiones.datos["clips"].get(clave, {}).get("publicado"):
         return "Este clip ya se había enviado a publicar."
     if not publicar.buffer_configurado():
@@ -64,6 +99,11 @@ def reintentar(estado: Estado, decisiones: Decisiones, maximo: int = 4) -> None:
                 elif pendientes[clave] and red not in pendientes[clave]:
                     pendientes[clave].append(red)
                 hechos.append(marca)
+    for clave in config.get("reintentar_todo") or []:  # a mano: publicar en todas las redes, una vez
+        if f"todo:{clave}" not in hechos:
+            if not decisiones.datos["clips"].get(clave, {}).get("publicado"):
+                pendientes.setdefault(clave, [])
+            hechos.append(f"todo:{clave}")
     if not pendientes:
         return
     try:
@@ -75,7 +115,8 @@ def reintentar(estado: Estado, decisiones: Decisiones, maximo: int = 4) -> None:
     registro_otras = decisiones.datos.setdefault("otras_programadas", [])
     for clave in list(pendientes)[:maximo]:
         redes = pendientes[clave]
-        info = estado.datos["clips"].get(clave, {}).get("publicar")
+        info = (estado.datos["clips"].get(clave, {}).get("publicar")
+                or decisiones.datos.get("recuperados", {}).get(clave))
         if not info or not info.get("video_url"):
             pendientes.pop(clave)
             continue
@@ -126,8 +167,10 @@ def main() -> int:
         if queda <= 5:
             break
         inicio = time.time()
-        n += telegram.recoger_decisiones(decisiones, al_aprobar=lambda clave: al_aprobar(clave, estado, decisiones),
-                                         al_panel=panel.texto_telegram, espera=int(min(50, queda - 5)))
+        n += telegram.recoger_decisiones(
+            decisiones, al_aprobar=lambda clave, texto="": al_aprobar(clave, estado, decisiones, texto),
+            al_panel=panel.texto_telegram, espera=int(min(50, queda - 5)),
+            resolver=lambda clave: clave_completa(clave, estado))
         if time.time() - inicio < 2:
             time.sleep(3)  # si Telegram contesta al instante (fallo o choque), no lo agobiamos
     log(f"Decisiones procesadas: {n}")

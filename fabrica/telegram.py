@@ -132,7 +132,7 @@ def botones_decision(clave: str) -> list:
     ]]
 
 
-def recoger_decisiones(estado, al_aprobar=None, al_panel=None, espera=0) -> int:
+def recoger_decisiones(estado, al_aprobar=None, al_panel=None, espera=0, resolver=None) -> int:
     """Lee los botones que has pulsado desde la última vez, los apunta y,
     si se indica, publica los aprobados (al_aprobar devuelve el texto del resultado)."""
     try:
@@ -168,6 +168,8 @@ def recoger_decisiones(estado, al_aprobar=None, al_panel=None, espera=0) -> int:
         accion, clave = q["data"].split(":", 1)
         if accion not in ("ok", "no"):
             continue
+        if resolver:  # el botón solo guarda 61 letras: recuperamos el nombre completo del clip
+            clave = resolver(clave)
         if str(q.get("from", {}).get("id")) != secreto("TELEGRAM_CHAT_ID"):
             continue  # solo cuentan tus pulsaciones
         aprobado = accion == "ok"
@@ -176,7 +178,7 @@ def recoger_decisiones(estado, al_aprobar=None, al_panel=None, espera=0) -> int:
         texto = "✅ Aprobado" if aprobado else "❌ Descartado. Apuntado para mejorar."
         if aprobado and al_aprobar:
             try:
-                resultado = al_aprobar(clave)
+                resultado = al_aprobar(clave, (q.get("message") or {}).get("text", ""))
             except Exception as e:
                 resultado = f"❌ No se pudo publicar: {str(e)[:300]}"
             mensaje(f"<b>Clip aprobado</b>\n{esc(resultado)}")
