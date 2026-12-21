@@ -167,15 +167,32 @@ def unir_videos(trozos: list, ruta: Path) -> None:
 # ----------------------------------------------------------------------
 #  CANCIONES (avances de 30 s de Deezer)
 # ----------------------------------------------------------------------
+def _normal(t: str) -> str:
+    import unicodedata
+    t = unicodedata.normalize("NFKD", t.lower())
+    return "".join(c for c in t if c.isalnum())
+
+
 def buscar_cancion(cancion: str, artista: str = "") -> dict:
+    """Busca la canción ORIGINAL (del artista pedido, no versiones ni remixes) y su avance de 30 s."""
     consultas = [f'artist:"{artista}" track:"{cancion}"', f"{artista} {cancion}"] if artista else [cancion]
+    malas = ("karaoke", "cover", "remix", "instrumental", "tribute", "version", "versión", "8d", "slowed",
+             "sped up", "lullaby", "piano")
     for q in consultas:
         try:
-            r = requests.get("https://api.deezer.com/search", params={"q": q, "limit": 5}, timeout=30)
+            r = requests.get("https://api.deezer.com/search", params={"q": q, "limit": 15}, timeout=30)
+            buenas = []
             for d in r.json().get("data", []):
-                if d.get("preview"):
-                    return {"id": d["id"], "titulo": d["title_short"] or d["title"],
-                            "artista": d["artist"]["name"], "preview": d["preview"]}
+                titulo = (d.get("title") or "").lower()
+                if not d.get("preview") or any(m in titulo for m in malas):
+                    continue
+                if artista and _normal(artista.split(",")[0].split(" feat")[0])[:8] not in _normal(d["artist"]["name"]):
+                    continue
+                buenas.append(d)
+            if buenas:
+                d = max(buenas, key=lambda d: d.get("rank", 0))
+                return {"id": d["id"], "titulo": d["title_short"] or d["title"],
+                        "artista": d["artist"]["name"], "preview": d["preview"]}
         except Exception as e:
             log(f"  Deezer falló ({e})")
     # plan B: avances de 30 s de iTunes (Apple), también gratis
