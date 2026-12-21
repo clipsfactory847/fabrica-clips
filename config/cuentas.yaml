@@ -87,6 +87,9 @@ publicacion:
   # Subidas que ya hizo YouTube (para contar bien el límite al empezar)
   youtube_ya_subidos: ["2026-11-22T15:00:00.000Z", "2026-11-22T18:30:00.000Z", "2026-11-23T18:30:00.000Z"]
   # Clips que YouTube rechazó por el límite: el bot los vuelve a programar en YouTube (una vez)
+  # Clips aprobados que no se llegaron a programar (se publican una sola vez en todas las redes)
+  reintentar_todo:
+    - AgreeableRespectfulPepperoniCharlietheUnicorn-iIigLEcWDDKrMTxo
   reintentar_youtube:
     - DeafComfortablePizzaPraiseIt-dLNZKryPccdzHwer
     - PreciousVenomousKoupreyPipeHype-fYIqv-_bI91THlDG
