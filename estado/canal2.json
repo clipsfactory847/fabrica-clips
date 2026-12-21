@@ -13,11 +13,19 @@
    "titulo": "Canciones que marcaron tu infancia 😭 Edición Pop 2000s",
    "prueba": true,
    "programado": false
+  },
+  {
+   "fecha": "2026-12-21",
+   "estilo": "canciones3d",
+   "titulo": "Canciones que pegan diferente 😭 Hits en inglés",
+   "prueba": true,
+   "programado": false
   }
  ],
  "temas": [
   "Aprender a soltar la culpa",
-  "Himnos del Pop Latino 2000s"
+  "Himnos del Pop Latino 2000s",
+  "Canciones tristes en inglés inolvidables"
  ],
  "canciones": [
   3339653,
@@ -25,7 +33,13 @@
   13208810,
   2538904,
   4114809,
-  64848628
+  64848628,
+  80300902,
+  4173612762,
+  111780376,
+  99625792,
+  79875054,
+  582143242
  ],
  "ultimo_dia": ""
 }
