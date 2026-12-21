@@ -1,6 +1,6 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 21/12/2026 15:13 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 21/12/2026 15:31 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
@@ -10,9 +10,9 @@ _Actualizado: 21/12/2026 15:13 UTC · se actualiza solo cada pocos minutos_
 | 📩 Enviados a tu Telegram | 5 | 26 |
 | ✅ Aprobados | 8 | 10 |
 | ❌ Descartados | 0 | 0 |
-| 🚀 Enviados a publicar | 6 | 8 |
+| 🚀 Enviados a publicar | 7 | 9 |
 
-**Pendientes de revisar en Telegram:** 8
+**Pendientes de revisar en Telegram:** 7
 
 ## Últimas rondas automáticas
 
@@ -39,7 +39,7 @@ _Actualizado: 21/12/2026 15:13 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-19 20:03 | auronplay | Auronplay define cómo vive un soltero 🤣 | 8/10 | 304 | 🚀 publicado |
 | 2026-12-19 12:14 | IlloJuan | IlloJuan pillado en el momento más inoportuno por su suegro 💀 | 9/10 | 801 | 🚀 publicado |
 | 2026-12-19 12:14 | marinaifx | Ander suelta la razón más surrealista para no maullar 😳 | 8/10 | 312 | 🚀 publicado |
-| 2026-12-19 12:13 | auronplay | Auronplay no entiende qué tiene guardado en el móvil 🥦 | 8/10 | 2264 | ⏳ pendiente |
+| 2026-12-19 12:13 | auronplay | Auronplay no entiende qué tiene guardado en el móvil 🥦 | 8/10 | 2264 | 🚀 publicado |
 | 2026-12-18 12:05 | IlloJuan | IlloJuan esperando a Lucía en GTA y pasa esto 😂 | 9/10 | 2350 | ⏳ pendiente |
 | 2026-12-18 12:05 | CrystalMolly | La confesión más surrealista de CrystalMolly con su amiga 😳 | 8/10 | 976 | ⏳ pendiente |
 | 2026-12-18 12:05 | rivers_gg | Rivers desafía a las probabilidades en Minecraft y pasa esto 🐔 | 8/10 | 501 | ⏳ pendiente |

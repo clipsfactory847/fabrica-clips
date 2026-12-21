@@ -386,6 +386,10 @@
       "decision": "aprobado",
       "fecha": "2026-12-20 22:48",
       "publicado": true
+    },
+    "AgreeableRespectfulPepperoniCharlietheUnicorn-iIigLEcWDDKrMTxo": {
+      "publicado": true,
+      "fecha": "2026-12-21 15:31"
     }
   },
   "telegram_offset": 495938180,
@@ -403,10 +407,10 @@
     "instagram:RichElatedApplePraiseIt-99NWXeHa20FU1DK_",
     "instagram:ThankfulStupidPotatoWTRuck-HEwlLtSzaMSPVLOj",
     "instagram:SavoryTenaciousRuffDuDudu-LZU7R5LlVwYcYErc",
-    "instagram:CalmCrypticOkapiFreakinStinkin-e5h1VtOfGHNdHYY8"
+    "instagram:CalmCrypticOkapiFreakinStinkin-e5h1VtOfGHNdHYY8",
+    "todo:AgreeableRespectfulPepperoniCharlietheUnicorn-iIigLEcWDDKrMTxo"
   ],
   "youtube_programados": [
-    "2026-12-18T13:00:00.000Z",
     "2026-12-18T17:20:00.000Z",
     "2026-12-19T13:10:00.000Z",
     "2026-12-19T17:30:00.000Z",
@@ -419,7 +423,8 @@
     "2026-12-26T12:30:00.000Z",
     "2026-12-27T12:30:00.000Z",
     "2026-12-28T12:30:00.000Z",
-    "2026-12-29T12:30:00.000Z"
+    "2026-12-29T12:30:00.000Z",
+    "2026-12-31T12:30:00.000Z"
   ],
   "pendientes": {},
   "otras_programadas": [
@@ -430,7 +435,8 @@
     "2026-12-21T21:00:00.000Z",
     "2026-12-22T13:00:00.000Z",
     "2026-12-22T17:30:00.000Z",
-    "2026-12-22T21:00:00.000Z"
+    "2026-12-22T21:00:00.000Z",
+    "2026-12-23T13:00:00.000Z"
   ],
   "updates_vistos": [
     495938162,
@@ -443,6 +449,5 @@
     495938178,
     495938179,
     495938180
-  ],
-  "conflictos_telegram": 0
+  ]
 }
