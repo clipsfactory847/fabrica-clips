@@ -1,0 +1,43 @@
+# ======================================================================
+#  CANAL 2: un vídeo al día creado desde cero y publicado solo
+# ======================================================================
+nombre: "PuraMagIA"
+
+# Estilos que se van turnando (uno distinto cada día)
+estilos: [motivacion, canciones]
+
+# Hora a la que se publica cada día (hora de Madrid) en YouTube, Instagram y TikTok
+hora_publicacion: "19:00"
+
+# Voz para los vídeos de motivación (castellano de España)
+voz: es-ES-AlvaroNeural
+velocidad_voz: "+6%"
+
+# Redes que reciben aviso al móvil en vez de publicarse solas.
+# Déjalo vacío si la cuenta de TikTok es de empresa (Business): así se publica sola.
+con_aviso: []
+
+# Categoría de YouTube: 24 = Entretenimiento
+categoria_youtube: "24"
+
+motivacion:
+  escenas: 7                 # número de dibujos por vídeo
+  estilo_dibujo: >-
+    minimalist cinematic digital illustration, lonely figure silhouette, dramatic soft light,
+    muted warm colors, emotional atmosphere, vertical composition, no text
+  # Música de fondo: canciones instrumentales famosas (se usa un trozo, muy bajito)
+  musica_fondo:
+    - "Hans Zimmer Time"
+    - "Ludovico Einaudi Experience"
+    - "Hans Zimmer Cornfield Chase"
+    - "Max Richter On the Nature of Daylight"
+    - "Ludovico Einaudi Nuvole Bianche"
+    - "Two Steps From Hell Victory"
+    - "Hans Zimmer Now We Are Free"
+
+canciones:
+  numero: 4                  # canciones por vídeo
+  segundos_por_cancion: 7
+  estilo_dibujo: >-
+    aesthetic cinematic 3d render, dreamy night atmosphere, neon and soft glow,
+    emotional nostalgic mood, vertical composition, no text, no letters
