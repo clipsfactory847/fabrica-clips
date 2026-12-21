@@ -6,11 +6,26 @@
    "titulo": "La carga secreta que arruina tu vida 🎒",
    "prueba": true,
    "programado": false
+  },
+  {
+   "fecha": "2026-12-21",
+   "estilo": "canciones3d",
+   "titulo": "Canciones que marcaron tu infancia 😭 Edición Pop 2000s",
+   "prueba": true,
+   "programado": false
   }
  ],
  "temas": [
-  "Aprender a soltar la culpa"
+  "Aprender a soltar la culpa",
+  "Himnos del Pop Latino 2000s"
  ],
- "canciones": [],
+ "canciones": [
+  3339653,
+  15604767,
+  13208810,
+  2538904,
+  4114809,
+  64848628
+ ],
  "ultimo_dia": ""
 }
