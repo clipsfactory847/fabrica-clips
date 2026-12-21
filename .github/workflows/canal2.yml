@@ -1,15 +1,11 @@
-name: Canal 2 (un video al dia)
+name: PuraMagIA (un video al dia)
 
 on:
   schedule:
-    - cron: "17 9 * * *"    # sobre las 10:17 de Madrid crea el vídeo y lo programa para las 19:00
-    - cron: "47 13 * * *"   # respaldo por si la primera falla (si ya está hecho, no hace nada)
+    - cron: "7 8 * * *"     # sobre las 9:07 de Madrid: crea el vídeo y lo programa para las 19:00
+    - cron: "37 12 * * *"   # respaldo por si la primera falla (si ya está hecho, no hace nada)
   workflow_dispatch:
     inputs:
-      estilo:
-        description: "motivacion o canciones (vacío = el que toque hoy)"
-        required: false
-        default: ""
       forzar:
         description: "Escribe 1 para crear otro aunque ya haya uno hoy"
         required: false
@@ -26,37 +22,108 @@ concurrency:
   group: canal2
   cancel-in-progress: false
 
+env:
+  FORZAR: ${{ inputs.forzar }}
+  PRUEBA: ${{ inputs.prueba }}
+
 jobs:
-  canal2:
+  preparar:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 20
+    outputs:
+      hacer: ${{ steps.plan.outputs.hacer }}
+      frames: ${{ steps.plan.outputs.frames }}
     steps:
-      - name: Descargar el proyecto
-        uses: actions/checkout@v4
-
-      - name: Preparar Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
-
+          python-version: "3.13"
       - name: Instalar programas
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
-          pip install -q requests pyyaml edge-tts
-
-      - name: Crear y programar el video del dia
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q requests pyyaml numpy
+      - name: Elegir canciones y preparar la escena
+        id: plan
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m canal2.canciones3d preparar
+      - uses: actions/upload-artifact@v4
+        if: steps.plan.outputs.hacer == '1'
+        with:
+          name: plan
+          path: trabajo_canal2/plan/
+          retention-days: 2
+
+  render:
+    needs: preparar
+    if: needs.preparar.outputs.hacer == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: true
+      matrix:
+        parte: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Instalar Blender (como librería de Python)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libgl1 libegl1 libxrender1 libxi6 libxkbcommon0 libsm6 libxxf86vm1 libxfixes3 || true
+          pip install -q bpy==5.3.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: plan
+          path: trabajo_canal2/plan/
+      - name: Dibujar mi parte de los fotogramas en 3D
+        run: |
+          TOTAL=${{ needs.preparar.outputs.frames }}
+          PARTES=6
+          TROZO=$(( (TOTAL + PARTES - 1) / PARTES ))
+          INI=$(( ${{ matrix.parte }} * TROZO + 1 ))
+          FIN=$(( INI + TROZO - 1 )); [ $FIN -gt $TOTAL ] && FIN=$TOTAL
+          echo "Fotogramas $INI a $FIN de $TOTAL"
+          python -m canal2.bola3d trabajo_canal2/plan/plan.json trabajo_canal2/frames $INI $FIN 2>&1 | grep -v "CUEW" | grep -E "Saved|rror" | tail -5
+          ls trabajo_canal2/frames | wc -l
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.parte }}
+          path: trabajo_canal2/frames/
+          retention-days: 2
+
+  montar:
+    needs: [preparar, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Instalar programas
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install -q requests pyyaml numpy
+      - uses: actions/download-artifact@v4
+        with:
+          name: plan
+          path: trabajo_canal2/plan/
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: frames-*
+          path: trabajo_canal2/frames/
+      - name: Montar, programar en las redes y mandar a Telegram
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY_2 }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          ESTILO: ${{ inputs.estilo }}
-          FORZAR: ${{ inputs.forzar }}
-          PRUEBA: ${{ inputs.prueba }}
-        run: python -m canal2.crear
-
+        run: python -m canal2.canciones3d montar
       - name: Guardar el registro
         if: always()
         run: |
@@ -64,6 +131,21 @@ jobs:
           git config user.email "fabrica-bot@users.noreply.github.com"
           git add estado/canal2.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
-          git commit -m "Canal 2: video del dia"
+          git commit -m "PuraMagIA: video del dia"
           for i in 1 2 3 4; do git pull --rebase -q && git push && exit 0; sleep 20; done
           exit 1
+
+  aviso:
+    needs: [preparar, render, montar]
+    if: failure()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -q requests pyyaml numpy
+      - env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m canal2.canciones3d "render 3D"
