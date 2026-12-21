@@ -137,8 +137,12 @@ def preparar() -> int:
         if not crear.descargar(d["preview"], mp3, intentos=3, espera=60):
             continue
         try:
-            voz = melodia.separar_voz(mp3, carpeta / "sep")
+            voz, resto = melodia.separar_voz(mp3, carpeta / "sep")
             notas = melodia.notas_de_voz(voz)
+            c_resto, cps = melodia.croma(resto)
+            tonica, modo = melodia.tonalidad(c_resto)
+            pcs = melodia.escala(tonica, modo)
+            notas = melodia.a_escala(notas, pcs)
         except Exception as e:
             log(f"  No pude sacar la melodía de {d['titulo']}: {e}")
             continue
@@ -150,12 +154,16 @@ def preparar() -> int:
         trozo = melodia.ajustar_octava(trozo)
         i = len(elegidas)
         t0 = i * seg
-        todas_notas += [(t0 + a, dd, m) for a, dd, m in trozo]
-        ultimo = -1.0
+        todas_notas += [(t0 + a, dd, m, 100) for a, dd, m in trozo]
+        ultimo, toques = -1.0, []
         for a, _, _ in trozo:  # cada nota es un toque (si van muy seguidas, un solo toque)
-            if t0 + a - ultimo >= 0.14:
-                golpes_tot.append(round(t0 + a, 3))
-                ultimo = t0 + a
+            if a - ultimo >= 0.14:
+                toques.append(a)
+                ultimo = a
+        golpes_tot += [round(t0 + a, 3) for a in toques]
+        if c3.get("acordes", True):
+            todas_notas += [(t0 + a, dd, m, v) for a, dd, m, v in
+                            melodia.acordes(toques, c_resto, cps, ini, pcs, tonica)]
         segmentos.append({"cancion": d["titulo"], "artista": d["artista"], "inicio": t0, "fin": t0 + seg,
                           "color": colores[i % len(colores)]})
         elegidas.append(d)
@@ -196,8 +204,9 @@ def subtitulos(plan: dict, ruta: Path) -> None:
     """Solo el nombre de cada canción, pequeño y limpio, arriba."""
     lineas = [crear.CABECERA_ASS.replace(
         "Style: Cancion,DejaVu Sans,74", "Style: Cancion,DejaVu Sans,64")]
-    for s in plan["segmentos"]:
-        texto = crear.ass_texto(s["cancion"])
+    total = len(plan["segmentos"])
+    for k, s in enumerate(plan["segmentos"]):
+        texto = r"{\fs40\c&H00F0C060&}" + f"{k + 1}/{total}" + r"{\fs64\c&H00FFFFFF&}  " + crear.ass_texto(s["cancion"])
         lineas.append(f"Dialogue: 1,{crear.ass_tiempo(s['inicio'] + 0.1)},{crear.ass_tiempo(s['fin'] - 0.05)},"
                       r"Cancion,,0,0,0,,{\pos(540,330)\fad(180,120)}" + texto + "\n")
     ruta.write_text("".join(lineas), encoding="utf-8")

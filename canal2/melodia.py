@@ -22,11 +22,71 @@ def separar_voz(mp3: Path, carpeta: Path) -> Path:
     if r.returncode != 0:
         raise RuntimeError(f"demucs falló: {r.stderr[-400:]}")
     voz = next(carpeta.rglob("vocals.wav"), None)
-    if not voz:
+    resto = next(carpeta.rglob("no_vocals.wav"), None)
+    if not voz or not resto:
         raise RuntimeError("demucs no generó la voz")
-    destino = carpeta / f"{mp3.stem}_voz.wav"
+    destino, destino2 = carpeta / f"{mp3.stem}_voz.wav", carpeta / f"{mp3.stem}_resto.wav"
     voz.rename(destino)
-    return destino
+    resto.rename(destino2)
+    return destino, destino2
+
+
+# perfiles de Krumhansl para saber en qué tonalidad está la canción
+_MAYOR = np.array([6.35, 2.23, 3.48, 2.33, 4.38, 4.09, 2.52, 5.19, 2.39, 3.66, 2.29, 2.88])
+_MENOR = np.array([6.33, 2.68, 3.52, 5.38, 2.60, 3.53, 2.54, 4.75, 3.98, 2.69, 3.34, 3.17])
+
+
+def croma(wav: Path):
+    import librosa
+    y, sr = librosa.load(str(wav), sr=22050, mono=True)
+    c = librosa.feature.chroma_cqt(y=y, sr=sr, hop_length=512)
+    return c, sr / 512.0
+
+
+def tonalidad(c) -> tuple:
+    """(tónica 0-11, 'mayor'/'menor') a partir del croma del acompañamiento."""
+    media = c.mean(axis=1)
+    mejor = (-9, 0, "mayor")
+    for t in range(12):
+        for modo, perfil in (("mayor", _MAYOR), ("menor", _MENOR)):
+            r = np.corrcoef(media, np.roll(perfil, t))[0, 1]
+            if r > mejor[0]:
+                mejor = (r, t, modo)
+    return mejor[1], mejor[2]
+
+
+def escala(tonica: int, modo: str) -> list:
+    pasos = [0, 2, 4, 5, 7, 9, 11] if modo == "mayor" else [0, 2, 3, 5, 7, 8, 10]
+    return [(tonica + p) % 12 for p in pasos]
+
+
+def a_escala(notas: list, pcs: list) -> list:
+    """Corrige las notas desafinadas llevándolas a la nota de la escala más cercana."""
+    fuera = []
+    for a, d, m in notas:
+        if m % 12 in pcs:
+            fuera.append((a, d, m))
+            continue
+        arriba, abajo = m + 1, m - 1
+        fuera.append((a, d, arriba if arriba % 12 in pcs else abajo))
+    return fuera
+
+
+def acordes(golpes_rel: list, c, cps: float, ini: float, pcs: list, tonica: int) -> list:
+    """Un acorde suave (fundamental + tercera + quinta) en cada toque, sacado del acompañamiento."""
+    triadas = []
+    for k, raiz in enumerate(pcs):
+        tercera, quinta = pcs[(k + 2) % 7], pcs[(k + 4) % 7]
+        triadas.append((raiz, tercera, quinta))
+    notas = []
+    for g in golpes_rel:
+        f0, f1 = int((ini + g) * cps), int((ini + g + 0.45) * cps) + 1
+        trozo = c[:, max(0, f0):max(f0 + 1, f1)].mean(axis=1)
+        raiz, ter, qui = max(triadas, key=lambda tr: trozo[tr[0]] * 1.2 + trozo[tr[1]] + trozo[tr[2]])
+        base = 48 + raiz
+        notas += [(g, 0.35, base, 52), (g, 0.35, 60 + ter if 60 + ter < 72 else 48 + ter, 44),
+                  (g, 0.35, 60 + qui if 60 + qui < 72 else 48 + qui, 44)]
+    return notas
 
 
 def notas_de_voz(wav: Path) -> list:
@@ -97,17 +157,19 @@ def sintetizar(notas: list, duracion: float, salida: Path, instrumento: int = 0)
     pista.append(mido.MetaMessage("set_tempo", tempo=500000))  # 120 bpm: 1 s = 960 ticks
     pista.append(mido.Message("program_change", program=instrumento, time=0))
     eventos = []
-    for (a, d, m) in notas:
-        eventos.append((a, 1, m))
-        eventos.append((a + max(0.12, min(d, 0.9)), 0, m))
+    for n in notas:
+        a, d, m = n[0], n[1], n[2]
+        vel = n[3] if len(n) > 3 else 100
+        eventos.append((a, 1, m, vel))
+        eventos.append((a + max(0.12, min(d, 0.9)), 0, m, 0))
     eventos.sort(key=lambda e: (e[0], e[1]))
     ahora = 0
-    for (seg, encendido, m) in eventos:
+    for (seg, encendido, m, vel) in eventos:
         tick = int(round(seg * 960))
         delta = max(0, tick - ahora)
         ahora += delta
         if encendido:
-            pista.append(mido.Message("note_on", note=int(m), velocity=100, time=delta))
+            pista.append(mido.Message("note_on", note=int(m), velocity=int(vel), time=delta))
         else:
             pista.append(mido.Message("note_off", note=int(m), velocity=0, time=delta))
     midi_ruta = salida.with_suffix(".mid")
