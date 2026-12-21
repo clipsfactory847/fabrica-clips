@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 21/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 21/12/2026 20:19 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 31 | 167 |
-| 📩 Enviados a tu Telegram | 5 | 26 |
+| 🔎 Clips revisados por la IA | 23 | 171 |
+| 📩 Enviados a tu Telegram | 4 | 26 |
 | ✅ Aprobados | 2 | 10 |
 | ❌ Descartados | 0 | 0 |
 | 🚀 Enviados a publicar | 3 | 9 |
@@ -18,7 +18,7 @@ _Actualizado: 21/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-21 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/50886724280) |
+| ✅ | 2026-12-21 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/50886724280) |
 | ✅ | 2026-12-21 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/50795952625) |
 | ✅ | 2026-12-20 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/50673030067) |
 | ✅ | 2026-12-20 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/50622331543) |
@@ -29,6 +29,7 @@ _Actualizado: 21/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-21 20:07 | Peereira7 | ¡Peereira7 descubre que la lava quema! 😂 | 9/10 | 803 | ⏳ pendiente |
 | 2026-12-21 12:11 | Peereira7 | ¡El Warden fulmina a Peereira7 de la nada! 💀 | 7/10 | 469 | ⏳ pendiente |
 | 2026-12-21 12:11 | VEGETTA777 | ¡El tremendo susto que se lleva Vegetta777! 😱 | 7/10 | 313 | ⏳ pendiente |
 | 2026-12-21 12:11 | tvandeR | ¡tvandeR intenta un robo y termina pillado! 😂 | 7/10 | 328 | ⏳ pendiente |
@@ -43,7 +44,6 @@ _Actualizado: 21/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-18 12:05 | IlloJuan | IlloJuan esperando a Lucía en GTA y pasa esto 😂 | 9/10 | 2350 | ⏳ pendiente |
 | 2026-12-18 12:05 | CrystalMolly | La confesión más surrealista de CrystalMolly con su amiga 😳 | 8/10 | 976 | ⏳ pendiente |
 | 2026-12-18 12:05 | rivers_gg | Rivers desafía a las probabilidades en Minecraft y pasa esto 🐔 | 8/10 | 501 | ⏳ pendiente |
-| 2026-12-17 20:07 | knekro | Knekro presume de nivel y pasa ESTO al instante 💀 | 8/10 | 409 | ⏳ pendiente |
 
 ## Configuración actual
 
