@@ -166,23 +166,25 @@ def construir(plan: dict):
     tipos = ["aro", "aro", "punta", "diamante", "barra", "gota"]
     x = y = 0.0
     puntos = []
-    direccion = rnd.uniform(-0.6, 0.6)
+    lado = rnd.choice([-1, 1])
     for k, t in enumerate(golpes):
-        paso = rnd.uniform(1.9, 2.9)
-        direccion += rnd.uniform(-0.9, 0.9)
-        direccion = max(-1.2, min(1.2, direccion))
+        paso = rnd.uniform(1.8, 2.8)
+        if rnd.random() < 0.75:  # zigzag: casi siempre cambia de lado
+            lado = -lado
+        direccion = lado * rnd.uniform(0.45, 1.15)
+        if abs(x) > 3.5 and (x > 0) == (direccion > 0):
+            direccion = -direccion
         x += math.sin(direccion) * paso
         y += math.cos(direccion) * paso
-        x = max(-5.0, min(5.0, x))
         puntos.append((t, x, y))
     obst = []
     for k, (t, px, py) in enumerate(puntos):
         o = obstaculo(rnd.choice(tipos), px, py, rnd.uniform(-1, 1), mats, rnd)
         obst.append((t, o))
     # adornos que no se golpean
-    for (t, px, py) in puntos[::2]:
-        for _ in range(2):
-            ax, ay = px + rnd.uniform(-5.5, 5.5), py + rnd.uniform(-3.5, 3.5)
+    for (t, px, py) in [(0, 0, -6), (0, 0, -3)] + puntos:
+        for _ in range(3):
+            ax, ay = px + rnd.uniform(-6.5, 6.5), py + rnd.uniform(-4.0, 4.0)
             if all((ax - qx) ** 2 + (ay - qy) ** 2 > 1.6 for _, qx, qy in puntos):
                 obstaculo(rnd.choice(tipos), ax, ay, rnd.uniform(-1.5, 1.5), mats, rnd)
 
@@ -215,7 +217,7 @@ def construir(plan: dict):
     camara_obj = bpy.context.object
     camara_obj.data.lens = 33
     sc.camera = camara_obj
-    cx, cy = 0.0, -2.0
+    cx, cy = 0.0, -1.0
     giro = 0.0
     for f in range(1, total_frames + 2):
         t = (f - 1) / FPS
@@ -227,8 +229,8 @@ def construir(plan: dict):
         giro += 0.03 + (0.25 if cerca < 0.12 else 0)
         simbolo.rotation_euler = (0, 0, giro)
         simbolo.keyframe_insert("rotation_euler", frame=f)
-        cx += (bx - cx) * 0.08
-        cy += (by - cy) * 0.08
+        cx += (bx - cx) * 0.10
+        cy += (by + 0.8 - cy) * 0.10
         camara_obj.location = (cx, cy - 4.6, 13.5)
         camara_obj.keyframe_insert("location", frame=f)
     # reacción de cada obstáculo al golpe: rebote de tamaño y meneo
