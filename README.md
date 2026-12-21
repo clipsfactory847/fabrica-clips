@@ -1,18 +1,18 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 21/12/2026 12:21 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 21/12/2026 12:38 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 18 | 154 |
-| 📩 Enviados a tu Telegram | 2 | 23 |
+| 🔎 Clips revisados por la IA | 31 | 167 |
+| 📩 Enviados a tu Telegram | 5 | 26 |
 | ✅ Aprobados | 10 | 10 |
 | ❌ Descartados | 0 | 0 |
 | 🚀 Enviados a publicar | 8 | 8 |
 
-**Pendientes de revisar en Telegram:** 7
+**Pendientes de revisar en Telegram:** 8
 
 ## Últimas rondas automáticas
 
@@ -29,6 +29,9 @@ _Actualizado: 21/12/2026 12:21 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-21 12:11 | Peereira7 | ¡El Warden fulmina a Peereira7 de la nada! 💀 | 7/10 | 469 | ⏳ pendiente |
+| 2026-12-21 12:11 | VEGETTA777 | ¡El tremendo susto que se lleva Vegetta777! 😱 | 7/10 | 313 | ⏳ pendiente |
+| 2026-12-21 12:11 | tvandeR | ¡tvandeR intenta un robo y termina pillado! 😂 | 7/10 | 328 | ⏳ pendiente |
 | 2026-12-20 20:05 | Peereira7 | Peereira7 explota tras la muerte de Agustin51 💥 | 9/10 | 512 | 🚀 publicado |
 | 2026-12-20 20:05 | IlloJuan | IlloJuan vive el momento más caótico en GTA 😂 | 9/10 | 586 | 🚀 publicado |
 | 2026-12-19 20:03 | Peereira7 | A Peereira7 le persigue un bicho en Minecraft 🦎 | 8/10 | 562 | 🚀 publicado |
@@ -41,9 +44,6 @@ _Actualizado: 21/12/2026 12:21 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-18 12:05 | CrystalMolly | La confesión más surrealista de CrystalMolly con su amiga 😳 | 8/10 | 976 | ⏳ pendiente |
 | 2026-12-18 12:05 | rivers_gg | Rivers desafía a las probabilidades en Minecraft y pasa esto 🐔 | 8/10 | 501 | ⏳ pendiente |
 | 2026-12-17 20:07 | knekro | Knekro presume de nivel y pasa ESTO al instante 💀 | 8/10 | 409 | ⏳ pendiente |
-| 2026-12-17 12:05 | auronplay | Auronplay te enseña a ligar en Navidad 😂 | 8/10 | 1504 | ⏳ pendiente |
-| 2026-12-17 12:05 | CrystalMolly | CrystalMolly se lleva el susto de su vida jugando Fortnite 💀 | 8/10 | 389 | ⏳ pendiente |
-| 2026-12-16 20:04 | paache_ | Pidiéndole permiso a la novia para jugar con Paache 😂 | 7/10 | 652 | 🚀 publicado |
 
 ## Configuración actual
 
