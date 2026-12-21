@@ -3,8 +3,13 @@
 # ======================================================================
 nombre: "PuraMagIA"
 
-# Estilos que se van turnando (uno distinto cada día)
-estilos: [motivacion, canciones]
+# Estilo diario: canciones famosas con la bola en 3D (canal2/canciones3d.py + canal2/bola3d.py)
+estilos: [canciones3d]
+
+canciones3d:
+  numero: 6                  # canciones por vídeo
+  segundos_por_cancion: 7.5
+  empezar_en: 6.0            # segundo del avance de 30 s desde el que se corta (suele ser el estribillo)
 
 # Hora a la que se publica cada día (hora de Madrid) en YouTube, Instagram y TikTok
 hora_publicacion: "19:00"

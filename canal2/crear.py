@@ -73,7 +73,7 @@ def descargar(url: str, ruta: Path, tipo: str = "", intentos: int = 3, espera: i
                     (not tipo or tipo in r.headers.get("content-type", "")):
                 ruta.write_bytes(r.content)
                 return True
-            log(f"  Descarga no válida ({r.status_code}, {r.headers.get('content-type')}): {url[:90]}")
+            log(f"  Descarga no válida ({r.status_code}): {r.text[:160] if 'json' in r.headers.get('content-type', '') else ''}")
         except Exception as e:
             log(f"  Fallo descargando ({e}): {url[:90]}")
         time.sleep(5 * (i + 1))
@@ -96,13 +96,47 @@ def quitar_emojis(t: str) -> str:
 # ----------------------------------------------------------------------
 #  DIBUJOS (Pollinations, gratis y sin clave)
 # ----------------------------------------------------------------------
-def dibujo(descripcion: str, estilo: str, ruta: Path, semilla: int) -> None:
-    prompt = f"{descripcion}, {estilo}"
-    url = (f"https://image.pollinations.ai/prompt/{urllib.parse.quote(prompt[:900])}"
-           f"?width={ANCHO}&height={ALTO}&nologo=true&seed={semilla}&model=flux")
-    if descargar(url, ruta, tipo="image", intentos=3, espera=180):
-        return
-    log("  No pude crear el dibujo: uso un fondo de color.")
+_ULTIMA_PETICION = [0.0]
+_DIBUJOS_BUENOS = []
+
+
+def dibujo(descripcion: str, estilo: str, ruta: Path, semilla: int) -> bool:
+    """Pide el dibujo a Pollinations (gratis). Sin cuenta solo deja 1 dibujo cada ~15 s, así que
+    esperamos entre dibujos y probamos varios modelos. Si aun así falla, reutilizamos otro dibujo
+    del mismo vídeo (mejor que un fondo liso)."""
+    prompt = urllib.parse.quote(f"{descripcion}, {estilo}"[:900])
+    base = (f"https://image.pollinations.ai/prompt/{prompt}?width={ANCHO}&height={ALTO}"
+            f"&nologo=true&seed={semilla}&referrer=puramagia")
+    for extra in ("&model=flux", "", "&model=turbo", "&model=flux"):
+        espera = 17 - (time.time() - _ULTIMA_PETICION[0])
+        if espera > 0:
+            time.sleep(espera)
+        _ULTIMA_PETICION[0] = time.time()
+        if descargar(base + extra, ruta, tipo="image", intentos=1, espera=180):
+            _DIBUJOS_BUENOS.append(ruta)
+            return True
+    return False
+
+
+def dibujos(descripciones: list, estilo: str, carpeta: Path) -> list:
+    """Crea todos los dibujos del vídeo. Los que fallen se rellenan con otro dibujo bueno del vídeo."""
+    semilla = random.randint(1, 10 ** 6)
+    rutas, fallidos = [], []
+    for i, d in enumerate(descripciones):
+        r = carpeta / f"img{i}.jpg"
+        if not dibujo(d, estilo, r, semilla + i):
+            fallidos.append(r)
+        rutas.append(r)
+    log(f"  Dibujos: {len(rutas) - len(fallidos)} de {len(rutas)} creados con IA.")
+    for k, r in enumerate(fallidos):
+        if _DIBUJOS_BUENOS:
+            r.write_bytes(_DIBUJOS_BUENOS[k % len(_DIBUJOS_BUENOS)].read_bytes())
+        else:
+            fondo_color(r)
+    return rutas
+
+
+def fondo_color(ruta: Path) -> None:
     colores = random.choice([("0x0f2027", "0x2c5364"), ("0x232526", "0x414345"),
                              ("0x1d2b64", "0xf8cdda"), ("0x141e30", "0x243b55")])
     ff("-f", "lavfi", "-i", f"gradients=s={ANCHO}x{ALTO}:c0={colores[0]}:c1={colores[1]}:speed=0.0001",
@@ -144,6 +178,16 @@ def buscar_cancion(cancion: str, artista: str = "") -> dict:
                             "artista": d["artist"]["name"], "preview": d["preview"]}
         except Exception as e:
             log(f"  Deezer falló ({e})")
+    # plan B: avances de 30 s de iTunes (Apple), también gratis
+    try:
+        r = requests.get("https://itunes.apple.com/search",
+                         params={"term": f"{artista} {cancion}".strip(), "entity": "song", "limit": 5}, timeout=30)
+        for d in r.json().get("results", []):
+            if d.get("previewUrl"):
+                return {"id": f"it{d['trackId']}", "titulo": d["trackName"], "artista": d["artistName"],
+                        "preview": d["previewUrl"]}
+    except Exception as e:
+        log(f"  iTunes falló ({e})")
     return {}
 
 
@@ -294,18 +338,15 @@ def _pedir_ia(prompt: str) -> dict:
 def crear_motivacion(cfg: dict, estado: dict, carpeta: Path) -> dict:
     g = guion_motivacion(cfg, estado)
     log(f"Guion: {g.get('titulo')} · tema: {g.get('tema')}")
-    estilo = cfg["motivacion"]["estilo_dibujo"]
-    semilla = random.randint(1, 10 ** 6)
+    imagenes = dibujos([e["imagen"] for e in g["escenas"]], cfg["motivacion"]["estilo_dibujo"], carpeta)
     trozos, audios, palabras, t = [], [], [], 0.0
     for i, esc in enumerate(g["escenas"]):
         audio = carpeta / f"voz{i}.mp3"
         pals = voz(esc["texto"], audio, cfg)
         d = duracion(audio) + 0.35
         palabras += [(a + t, b + t, w) for a, b, w in pals]
-        img = carpeta / f"img{i}.jpg"
-        dibujo(esc["imagen"], estilo, img, semilla + i)
         vid = carpeta / f"esc{i}.mp4"
-        escena_movimiento(img, d, vid, i)
+        escena_movimiento(imagenes[i], d, vid, i)
         # cada trozo de voz con su silencio final, para que todo cuadre
         audio_pad = carpeta / f"vozp{i}.wav"
         ff("-i", str(audio), "-af", "apad", "-t", f"{d:.3f}", "-ar", "44100", "-ac", "2", str(audio_pad))
@@ -360,16 +401,14 @@ def crear_canciones(cfg: dict, estado: dict, carpeta: Path) -> dict:
             break
     if len(elegidas) < 3:
         raise RuntimeError("No encontré suficientes canciones en Deezer")
-    estilo = cc["estilo_dibujo"]
-    semilla = random.randint(1, 10 ** 6)
+    imagenes = dibujos([c["imagen"] for c in elegidas], cc["estilo_dibujo"], carpeta)
     trozos, audios = [], []
     eventos = []
     total = len(elegidas) * seg
     cabecera = ass_texto(quitar_emojis(g.get("cabecera") or "CANCIONES QUE PEGAN DIFERENTE")).upper()
     for i, c in enumerate(elegidas):
-        img, vid = carpeta / f"img{i}.jpg", carpeta / f"esc{i}.mp4"
-        dibujo(c["imagen"], estilo, img, semilla + i)
-        escena_movimiento(img, seg, vid, i)
+        vid = carpeta / f"esc{i}.mp4"
+        escena_movimiento(imagenes[i], seg, vid, i)
         mp3, wav = carpeta / f"c{i}.mp3", carpeta / f"c{i}.wav"
         if not descargar(c["preview"], mp3, intentos=3, espera=60):
             raise RuntimeError(f"No pude descargar {c['titulo']}")
