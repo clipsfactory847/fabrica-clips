@@ -27,13 +27,21 @@
    "titulo": "Canciones que pegan diferente 😭 Edición Verano",
    "prueba": true,
    "programado": false
+  },
+  {
+   "fecha": "2026-12-22",
+   "estilo": "canciones3d",
+   "titulo": "Canciones que pegan diferente 😭 Edición Perreo Antiguo",
+   "prueba": false,
+   "programado": true
   }
  ],
  "temas": [
   "Aprender a soltar la culpa",
   "Himnos del Pop Latino 2000s",
   "Canciones tristes en inglés inolvidables",
-  "Himnos del verano inolvidables"
+  "Himnos del verano inolvidables",
+  "Reggaeton de la vieja escuela"
  ],
  "canciones": [
   3339653,
@@ -53,7 +61,12 @@
   990761,
   623698142,
   3165861441,
-  7600267
+  7600267,
+  84700555,
+  74976537,
+  78316091,
+  3343944481,
+  1761214637
  ],
- "ultimo_dia": ""
+ "ultimo_dia": "2026-12-22"
 }
