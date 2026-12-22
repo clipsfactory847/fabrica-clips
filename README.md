@@ -1,18 +1,18 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 22/12/2026 20:09 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 22/12/2026 20:18 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 17 | 174 |
-| 📩 Enviados a tu Telegram | 2 | 24 |
+| 🔎 Clips revisados por la IA | 31 | 188 |
+| 📩 Enviados a tu Telegram | 5 | 27 |
 | ✅ Aprobados | 0 | 10 |
 | ❌ Descartados | 0 | 0 |
 | 🚀 Enviados a publicar | 0 | 9 |
 
-**Pendientes de revisar en Telegram:** 7
+**Pendientes de revisar en Telegram:** 9
 
 ## Últimas rondas automáticas
 
@@ -29,6 +29,9 @@ _Actualizado: 22/12/2026 20:09 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-22 20:05 | Peereira7 | ¡La ironía de Peereira7 en Minecraft! 😂 | 8/10 | 3041 | ⏳ pendiente |
+| 2026-12-22 20:05 | agustin51 | El FAIL más absurdo de Agustin51 en Minecraft 💀 | 9/10 | 480 | ⏳ pendiente |
+| 2026-12-22 20:05 | agustin51 | ¡Agustin51 falla el waterdrop más fácil! 😂 | 9/10 | 404 | ⏳ pendiente |
 | 2026-12-22 12:06 | Peereira7 | ¡Peereira7 explota y cancela su serie! 😡 | 8/10 | 414 | ⏳ pendiente |
 | 2026-12-22 12:06 | juansguarnizo | ¡JuanSGuarnizo no tiene piedad en GTA VI! 😂 | 10/10 | 367 | ⏳ pendiente |
 | 2026-12-21 20:07 | Peereira7 | ¡Peereira7 descubre que la lava quema! 😂 | 9/10 | 803 | ⏳ pendiente |
@@ -41,9 +44,6 @@ _Actualizado: 22/12/2026 20:09 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-19 20:03 | Peereira7 | Peereira7 y sus peticiones surrealistas de mods 😂 | 8/10 | 476 | 🚀 publicado |
 | 2026-12-19 20:03 | auronplay | Auronplay define cómo vive un soltero 🤣 | 8/10 | 304 | 🚀 publicado |
 | 2026-12-19 12:14 | IlloJuan | IlloJuan pillado en el momento más inoportuno por su suegro 💀 | 9/10 | 801 | 🚀 publicado |
-| 2026-12-19 12:14 | marinaifx | Ander suelta la razón más surrealista para no maullar 😳 | 8/10 | 312 | 🚀 publicado |
-| 2026-12-19 12:13 | auronplay | Auronplay no entiende qué tiene guardado en el móvil 🥦 | 8/10 | 2264 | 🚀 publicado |
-| 2026-12-18 12:05 | IlloJuan | IlloJuan esperando a Lucía en GTA y pasa esto 😂 | 9/10 | 2350 | ⏳ pendiente |
 
 ## Configuración actual
 
