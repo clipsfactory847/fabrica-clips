@@ -1,6 +1,6 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 22/12/2026 22:38 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 22/12/2026 22:55 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
@@ -8,11 +8,11 @@ _Actualizado: 22/12/2026 22:38 UTC · se actualiza solo cada pocos minutos_
 |---|---|---|
 | 🔎 Clips revisados por la IA | 31 | 188 |
 | 📩 Enviados a tu Telegram | 5 | 27 |
-| ✅ Aprobados | 0 | 10 |
-| ❌ Descartados | 0 | 0 |
+| ✅ Aprobados | 1 | 11 |
+| ❌ Descartados | 4 | 4 |
 | 🚀 Enviados a publicar | 0 | 9 |
 
-**Pendientes de revisar en Telegram:** 9
+**Pendientes de revisar en Telegram:** 4
 
 ## Últimas rondas automáticas
 
@@ -29,11 +29,11 @@ _Actualizado: 22/12/2026 22:38 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
-| 2026-12-22 20:05 | Peereira7 | ¡La ironía de Peereira7 en Minecraft! 😂 | 8/10 | 3041 | ⏳ pendiente |
-| 2026-12-22 20:05 | agustin51 | El FAIL más absurdo de Agustin51 en Minecraft 💀 | 9/10 | 480 | ⏳ pendiente |
-| 2026-12-22 20:05 | agustin51 | ¡Agustin51 falla el waterdrop más fácil! 😂 | 9/10 | 404 | ⏳ pendiente |
-| 2026-12-22 12:06 | Peereira7 | ¡Peereira7 explota y cancela su serie! 😡 | 8/10 | 414 | ⏳ pendiente |
-| 2026-12-22 12:06 | juansguarnizo | ¡JuanSGuarnizo no tiene piedad en GTA VI! 😂 | 10/10 | 367 | ⏳ pendiente |
+| 2026-12-22 20:05 | Peereira7 | ¡La ironía de Peereira7 en Minecraft! 😂 | 8/10 | 3041 | ❌ descartado |
+| 2026-12-22 20:05 | agustin51 | El FAIL más absurdo de Agustin51 en Minecraft 💀 | 9/10 | 480 | ❌ descartado |
+| 2026-12-22 20:05 | agustin51 | ¡Agustin51 falla el waterdrop más fácil! 😂 | 9/10 | 404 | ❌ descartado |
+| 2026-12-22 12:06 | Peereira7 | ¡Peereira7 explota y cancela su serie! 😡 | 8/10 | 414 | ✅ aprobado |
+| 2026-12-22 12:06 | juansguarnizo | ¡JuanSGuarnizo no tiene piedad en GTA VI! 😂 | 10/10 | 367 | ❌ descartado |
 | 2026-12-21 20:07 | Peereira7 | ¡Peereira7 descubre que la lava quema! 😂 | 9/10 | 803 | ⏳ pendiente |
 | 2026-12-21 12:11 | Peereira7 | ¡El Warden fulmina a Peereira7 de la nada! 💀 | 7/10 | 469 | ⏳ pendiente |
 | 2026-12-21 12:11 | VEGETTA777 | ¡El tremendo susto que se lleva Vegetta777! 😱 | 7/10 | 313 | ⏳ pendiente |

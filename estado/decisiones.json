@@ -390,9 +390,29 @@
     "AgreeableRespectfulPepperoniCharlietheUnicorn-iIigLEcWDDKrMTxo": {
       "publicado": true,
       "fecha": "2026-12-21 15:31"
+    },
+    "AttractiveSilkyHumanSoBayed-fgdECj9xq3PaLkdE": {
+      "decision": "descartado",
+      "fecha": "2026-12-22 22:53"
+    },
+    "KindSmoggyLampPoooound-XMkGOuVOaK_fQJnL": {
+      "decision": "aprobado",
+      "fecha": "2026-12-22 22:53"
+    },
+    "MiniatureHappyScorpionGOWSkull-MuKIqjyUK4RAaAWl": {
+      "decision": "descartado",
+      "fecha": "2026-12-22 22:53"
+    },
+    "RelatedFineWombatDBstyle-uBvfTUFcPtcEkXLr": {
+      "decision": "descartado",
+      "fecha": "2026-12-22 22:53"
+    },
+    "SnappyExquisiteTurtleFunRun-pmXfb5Cp2SOhGmRB": {
+      "decision": "descartado",
+      "fecha": "2026-12-22 22:53"
     }
   },
-  "telegram_offset": 495938180,
+  "telegram_offset": 495938189,
   "reintentados": [
     "DeafComfortablePizzaPraiseIt-dLNZKryPccdzHwer",
     "PreciousVenomousKoupreyPipeHype-fYIqv-_bI91THlDG",
@@ -426,7 +446,9 @@
     "2026-12-29T12:30:00.000Z",
     "2026-12-31T12:30:00.000Z"
   ],
-  "pendientes": {},
+  "pendientes": {
+    "KindSmoggyLampPoooound-XMkGOuVOaK_fQJnL": []
+  },
   "otras_programadas": [
     "2026-12-20T17:30:00.000Z",
     "2026-12-20T21:00:00.000Z",
@@ -448,7 +470,12 @@
     495938177,
     495938178,
     495938179,
-    495938180
+    495938180,
+    495938185,
+    495938186,
+    495938187,
+    495938188,
+    495938189
   ],
   "conflictos_telegram": 0
 }
