@@ -34,6 +34,13 @@
    "titulo": "Canciones que pegan diferente 😭 Edición Perreo Antiguo",
    "prueba": false,
    "programado": true
+  },
+  {
+   "fecha": "2026-12-23",
+   "estilo": "canciones3d",
+   "titulo": "Canciones que marcaron tu infancia 😭 Edición 2010s",
+   "prueba": false,
+   "programado": true
   }
  ],
  "temas": [
@@ -41,7 +48,8 @@
   "Himnos del Pop Latino 2000s",
   "Canciones tristes en inglés inolvidables",
   "Himnos del verano inolvidables",
-  "Reggaeton de la vieja escuela"
+  "Reggaeton de la vieja escuela",
+  "Nostalgia Pop 2010-2015"
  ],
  "canciones": [
   3339653,
@@ -66,7 +74,13 @@
   74976537,
   78316091,
   3343944481,
-  1761214637
+  1761214637,
+  65759979,
+  71137166,
+  62724015,
+  1174602992,
+  71645431,
+  70079770
  ],
- "ultimo_dia": "2026-12-22"
+ "ultimo_dia": "2026-12-23"
 }
