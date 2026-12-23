@@ -1,18 +1,18 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 23/12/2026 12:09 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 23/12/2026 12:18 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 14 | 178 |
-| 📩 Enviados a tu Telegram | 3 | 26 |
+| 🔎 Clips revisados por la IA | 22 | 186 |
+| 📩 Enviados a tu Telegram | 4 | 27 |
 | ✅ Aprobados | 1 | 11 |
 | ❌ Descartados | 4 | 4 |
 | 🚀 Enviados a publicar | 0 | 9 |
 
-**Pendientes de revisar en Telegram:** 4
+**Pendientes de revisar en Telegram:** 5
 
 ## Últimas rondas automáticas
 
@@ -29,6 +29,7 @@ _Actualizado: 23/12/2026 12:09 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-23 12:04 | VEGETTA777 | ¡Vegetta777 y su ironía al volante! 😂 | 9/10 | 306 | ⏳ pendiente |
 | 2026-12-22 20:05 | Peereira7 | ¡La ironía de Peereira7 en Minecraft! 😂 | 8/10 | 3041 | ❌ descartado |
 | 2026-12-22 20:05 | agustin51 | El FAIL más absurdo de Agustin51 en Minecraft 💀 | 9/10 | 480 | ❌ descartado |
 | 2026-12-22 20:05 | agustin51 | ¡Agustin51 falla el waterdrop más fácil! 😂 | 9/10 | 404 | ❌ descartado |
@@ -43,7 +44,6 @@ _Actualizado: 23/12/2026 12:09 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-19 20:03 | Peereira7 | A Peereira7 le persigue un bicho en Minecraft 🦎 | 8/10 | 562 | 🚀 publicado |
 | 2026-12-19 20:03 | Peereira7 | Peereira7 y sus peticiones surrealistas de mods 😂 | 8/10 | 476 | 🚀 publicado |
 | 2026-12-19 20:03 | auronplay | Auronplay define cómo vive un soltero 🤣 | 8/10 | 304 | 🚀 publicado |
-| 2026-12-19 12:14 | IlloJuan | IlloJuan pillado en el momento más inoportuno por su suegro 💀 | 9/10 | 801 | 🚀 publicado |
 
 ## Configuración actual
 
