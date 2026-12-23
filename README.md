@@ -1,6 +1,6 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 23/12/2026 16:28 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 23/12/2026 16:38 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
@@ -9,10 +9,10 @@ _Actualizado: 23/12/2026 16:28 UTC · se actualiza solo cada pocos minutos_
 | 🔎 Clips revisados por la IA | 22 | 186 |
 | 📩 Enviados a tu Telegram | 4 | 27 |
 | ✅ Aprobados | 1 | 11 |
-| ❌ Descartados | 4 | 4 |
+| ❌ Descartados | 5 | 5 |
 | 🚀 Enviados a publicar | 0 | 9 |
 
-**Pendientes de revisar en Telegram:** 5
+**Pendientes de revisar en Telegram:** 4
 
 ## Últimas rondas automáticas
 
@@ -29,7 +29,7 @@ _Actualizado: 23/12/2026 16:28 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
-| 2026-12-23 12:04 | VEGETTA777 | ¡Vegetta777 y su ironía al volante! 😂 | 9/10 | 306 | ⏳ pendiente |
+| 2026-12-23 12:04 | VEGETTA777 | ¡Vegetta777 y su ironía al volante! 😂 | 9/10 | 306 | ❌ descartado |
 | 2026-12-22 20:05 | Peereira7 | ¡La ironía de Peereira7 en Minecraft! 😂 | 8/10 | 3041 | ❌ descartado |
 | 2026-12-22 20:05 | agustin51 | El FAIL más absurdo de Agustin51 en Minecraft 💀 | 9/10 | 480 | ❌ descartado |
 | 2026-12-22 20:05 | agustin51 | ¡Agustin51 falla el waterdrop más fácil! 😂 | 9/10 | 404 | ❌ descartado |

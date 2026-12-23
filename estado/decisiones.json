@@ -410,9 +410,13 @@
     "SnappyExquisiteTurtleFunRun-pmXfb5Cp2SOhGmRB": {
       "decision": "descartado",
       "fecha": "2026-12-22 22:53"
+    },
+    "AlluringGeniusHeronGivePLZ-grbL8sgY1MQTXMmr": {
+      "decision": "descartado",
+      "fecha": "2026-12-23 16:32"
     }
   },
-  "telegram_offset": 495938189,
+  "telegram_offset": 495938190,
   "reintentados": [
     "DeafComfortablePizzaPraiseIt-dLNZKryPccdzHwer",
     "PreciousVenomousKoupreyPipeHype-fYIqv-_bI91THlDG",
@@ -475,7 +479,8 @@
     495938186,
     495938187,
     495938188,
-    495938189
+    495938189,
+    495938190
   ],
   "conflictos_telegram": 0
 }
