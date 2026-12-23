@@ -1,18 +1,18 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 23/12/2026 20:09 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 23/12/2026 20:18 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 8 | 176 |
-| 📩 Enviados a tu Telegram | 1 | 24 |
+| 🔎 Clips revisados por la IA | 22 | 190 |
+| 📩 Enviados a tu Telegram | 3 | 26 |
 | ✅ Aprobados | 1 | 11 |
 | ❌ Descartados | 5 | 5 |
 | 🚀 Enviados a publicar | 0 | 9 |
 
-**Pendientes de revisar en Telegram:** 4
+**Pendientes de revisar en Telegram:** 6
 
 ## Últimas rondas automáticas
 
@@ -29,6 +29,8 @@ _Actualizado: 23/12/2026 20:09 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-23 20:04 | agustin51 | ¡AGUSTIN51 pierde la cabeza por culpa de PEPE! 🤬 | 9/10 | 688 | ⏳ pendiente |
+| 2026-12-23 20:04 | Peereira7 | PEEREIRA7 falla el waterdrop y culpa a la versión 🤡 | 8/10 | 1105 | ⏳ pendiente |
 | 2026-12-23 12:04 | VEGETTA777 | ¡Vegetta777 y su ironía al volante! 😂 | 9/10 | 306 | ❌ descartado |
 | 2026-12-22 20:05 | Peereira7 | ¡La ironía de Peereira7 en Minecraft! 😂 | 8/10 | 3041 | ❌ descartado |
 | 2026-12-22 20:05 | agustin51 | El FAIL más absurdo de Agustin51 en Minecraft 💀 | 9/10 | 480 | ❌ descartado |
@@ -42,8 +44,6 @@ _Actualizado: 23/12/2026 20:09 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-20 20:05 | Peereira7 | Peereira7 explota tras la muerte de Agustin51 💥 | 9/10 | 512 | 🚀 publicado |
 | 2026-12-20 20:05 | IlloJuan | IlloJuan vive el momento más caótico en GTA 😂 | 9/10 | 586 | 🚀 publicado |
 | 2026-12-19 20:03 | Peereira7 | A Peereira7 le persigue un bicho en Minecraft 🦎 | 8/10 | 562 | 🚀 publicado |
-| 2026-12-19 20:03 | Peereira7 | Peereira7 y sus peticiones surrealistas de mods 😂 | 8/10 | 476 | 🚀 publicado |
-| 2026-12-19 20:03 | auronplay | Auronplay define cómo vive un soltero 🤣 | 8/10 | 304 | 🚀 publicado |
 
 ## Configuración actual
 
