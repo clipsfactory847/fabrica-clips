@@ -1,18 +1,18 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 24/12/2026 12:18 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 24/12/2026 12:28 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 14 | 169 |
-| 📩 Enviados a tu Telegram | 2 | 24 |
+| 🔎 Clips revisados por la IA | 36 | 191 |
+| 📩 Enviados a tu Telegram | 5 | 27 |
 | ✅ Aprobados | 0 | 11 |
 | ❌ Descartados | 1 | 5 |
 | 🚀 Enviados a publicar | 0 | 9 |
 
-**Pendientes de revisar en Telegram:** 6
+**Pendientes de revisar en Telegram:** 9
 
 ## Últimas rondas automáticas
 
@@ -29,6 +29,9 @@ _Actualizado: 24/12/2026 12:18 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-24 12:13 | ElviraYuki | ElviraYuki y su momento más honesto 💨 | 9/10 | 1687 | ⏳ pendiente |
+| 2026-12-24 12:13 | Staryuuki | ¡Staryuuki pierde los papeles en GTA VI! 🤬 | 10/10 | 618 | ⏳ pendiente |
+| 2026-12-24 12:13 | IlloJuan | ¡IlloJuan no entiende nada en GTA VI! 🌴 | 9/10 | 442 | ⏳ pendiente |
 | 2026-12-23 20:04 | agustin51 | ¡AGUSTIN51 pierde la cabeza por culpa de PEPE! 🤬 | 9/10 | 688 | ⏳ pendiente |
 | 2026-12-23 20:04 | Peereira7 | PEEREIRA7 falla el waterdrop y culpa a la versión 🤡 | 8/10 | 1105 | ⏳ pendiente |
 | 2026-12-23 12:04 | VEGETTA777 | ¡Vegetta777 y su ironía al volante! 😂 | 9/10 | 306 | ❌ descartado |
@@ -41,9 +44,6 @@ _Actualizado: 24/12/2026 12:18 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-21 12:11 | Peereira7 | ¡El Warden fulmina a Peereira7 de la nada! 💀 | 7/10 | 469 | ⏳ pendiente |
 | 2026-12-21 12:11 | VEGETTA777 | ¡El tremendo susto que se lleva Vegetta777! 😱 | 7/10 | 313 | ⏳ pendiente |
 | 2026-12-21 12:11 | tvandeR | ¡tvandeR intenta un robo y termina pillado! 😂 | 7/10 | 328 | ⏳ pendiente |
-| 2026-12-20 20:05 | Peereira7 | Peereira7 explota tras la muerte de Agustin51 💥 | 9/10 | 512 | 🚀 publicado |
-| 2026-12-20 20:05 | IlloJuan | IlloJuan vive el momento más caótico en GTA 😂 | 9/10 | 586 | 🚀 publicado |
-| 2026-12-19 20:03 | Peereira7 | A Peereira7 le persigue un bicho en Minecraft 🦎 | 8/10 | 562 | 🚀 publicado |
 
 ## Configuración actual
 
