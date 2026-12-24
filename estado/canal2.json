@@ -41,6 +41,13 @@
    "titulo": "Canciones que marcaron tu infancia 😭 Edición 2010s",
    "prueba": false,
    "programado": true
+  },
+  {
+   "fecha": "2026-12-24",
+   "estilo": "canciones3d",
+   "titulo": "Canciones que pegan diferente 😭 Edición Rock en Español",
+   "prueba": false,
+   "programado": true
   }
  ],
  "temas": [
@@ -49,7 +56,8 @@
   "Canciones tristes en inglés inolvidables",
   "Himnos del verano inolvidables",
   "Reggaeton de la vieja escuela",
-  "Nostalgia Pop 2010-2015"
+  "Nostalgia Pop 2010-2015",
+  "Himnos del Rock en Español"
  ],
  "canciones": [
   3339653,
@@ -80,7 +88,13 @@
   62724015,
   1174602992,
   71645431,
-  70079770
+  70079770,
+  1739435377,
+  3092625,
+  3085538,
+  3538068,
+  3862759,
+  14932729
  ],
- "ultimo_dia": "2026-12-23"
+ "ultimo_dia": "2026-12-24"
 }
