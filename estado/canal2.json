@@ -48,6 +48,13 @@
    "titulo": "Canciones que pegan diferente 😭 Edición Rock en Español",
    "prueba": false,
    "programado": true
+  },
+  {
+   "fecha": "2026-12-25",
+   "estilo": "canciones3d",
+   "titulo": "Canciones que duelen diferente 💔 Edición Baladas",
+   "prueba": false,
+   "programado": true
   }
  ],
  "temas": [
@@ -57,7 +64,8 @@
   "Himnos del verano inolvidables",
   "Reggaeton de la vieja escuela",
   "Nostalgia Pop 2010-2015",
-  "Himnos del Rock en Español"
+  "Himnos del Rock en Español",
+  "Baladas de desamor inolvidables"
  ],
  "canciones": [
   3339653,
@@ -94,7 +102,13 @@
   3085538,
   3538068,
   3862759,
-  14932729
+  14932729,
+  90634975,
+  6608954,
+  13233289,
+  5277423,
+  797342032,
+  118585062
  ],
- "ultimo_dia": "2026-12-24"
+ "ultimo_dia": "2026-12-25"
 }
