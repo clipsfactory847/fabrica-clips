@@ -1,18 +1,18 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 25/12/2026 20:08 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 25/12/2026 20:18 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 3 | 164 |
-| 📩 Enviados a tu Telegram | 1 | 25 |
+| 🔎 Clips revisados por la IA | 12 | 173 |
+| 📩 Enviados a tu Telegram | 4 | 28 |
 | ✅ Aprobados | 0 | 11 |
 | ❌ Descartados | 0 | 5 |
 | 🚀 Enviados a publicar | 0 | 9 |
 
-**Pendientes de revisar en Telegram:** 9
+**Pendientes de revisar en Telegram:** 10
 
 ## Últimas rondas automáticas
 
@@ -29,6 +29,9 @@ _Actualizado: 25/12/2026 20:08 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-25 20:07 | Peereira7 | ¡Peereira7 explota y luego celebra en Minecraft! 😡🔥 | 9/10 | 302 | ⏳ pendiente |
+| 2026-12-25 20:07 | MenosTrece | MenosTrece y el chiste de la naranja en GTA VI 🍊😂 | 8/10 | 305 | ⏳ pendiente |
+| 2026-12-25 20:07 | MissaSinfonia | ¡MissaSinfonia y su perturbadora build en Minecraft! 💀 | 8/10 | 333 | ⏳ pendiente |
 | 2026-12-25 12:03 | Peereira7 | ¡El golem Terminator que arruinó la partida de Peereira7! 💀 | - | 519 | ⏳ pendiente |
 | 2026-12-24 20:03 | Peereira7 | Peereira7 cae a la lava y Agustín NO tiene agua 💀 | 8/10 | 646 | ⏳ pendiente |
 | 2026-12-24 12:13 | ElviraYuki | ElviraYuki y su momento más honesto 💨 | 9/10 | 1687 | ⏳ pendiente |
@@ -41,9 +44,6 @@ _Actualizado: 25/12/2026 20:08 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-22 20:05 | agustin51 | El FAIL más absurdo de Agustin51 en Minecraft 💀 | 9/10 | 480 | ❌ descartado |
 | 2026-12-22 20:05 | agustin51 | ¡Agustin51 falla el waterdrop más fácil! 😂 | 9/10 | 404 | ❌ descartado |
 | 2026-12-22 12:06 | Peereira7 | ¡Peereira7 explota y cancela su serie! 😡 | 8/10 | 414 | ✅ aprobado |
-| 2026-12-22 12:06 | juansguarnizo | ¡JuanSGuarnizo no tiene piedad en GTA VI! 😂 | 10/10 | 367 | ❌ descartado |
-| 2026-12-21 20:07 | Peereira7 | ¡Peereira7 descubre que la lava quema! 😂 | 9/10 | 803 | ⏳ pendiente |
-| 2026-12-21 12:11 | Peereira7 | ¡El Warden fulmina a Peereira7 de la nada! 💀 | 7/10 | 469 | ⏳ pendiente |
 
 ## Configuración actual
 
