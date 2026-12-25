@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 25/12/2026 12:09 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 25/12/2026 12:18 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 30 | 161 |
-| 📩 Enviados a tu Telegram | 4 | 24 |
+| 🔎 Clips revisados por la IA | 11 | 164 |
+| 📩 Enviados a tu Telegram | 2 | 25 |
 | ✅ Aprobados | 0 | 11 |
 | ❌ Descartados | 0 | 5 |
 | 🚀 Enviados a publicar | 0 | 9 |
@@ -29,6 +29,7 @@ _Actualizado: 25/12/2026 12:09 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-25 12:03 | Peereira7 | ¡El golem Terminator que arruinó la partida de Peereira7! 💀 | - | 519 | ⏳ pendiente |
 | 2026-12-24 20:03 | Peereira7 | Peereira7 cae a la lava y Agustín NO tiene agua 💀 | 8/10 | 646 | ⏳ pendiente |
 | 2026-12-24 12:13 | ElviraYuki | ElviraYuki y su momento más honesto 💨 | 9/10 | 1687 | ⏳ pendiente |
 | 2026-12-24 12:13 | Staryuuki | ¡Staryuuki pierde los papeles en GTA VI! 🤬 | 10/10 | 618 | ⏳ pendiente |
@@ -43,7 +44,6 @@ _Actualizado: 25/12/2026 12:09 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-22 12:06 | juansguarnizo | ¡JuanSGuarnizo no tiene piedad en GTA VI! 😂 | 10/10 | 367 | ❌ descartado |
 | 2026-12-21 20:07 | Peereira7 | ¡Peereira7 descubre que la lava quema! 😂 | 9/10 | 803 | ⏳ pendiente |
 | 2026-12-21 12:11 | Peereira7 | ¡El Warden fulmina a Peereira7 de la nada! 💀 | 7/10 | 469 | ⏳ pendiente |
-| 2026-12-21 12:11 | VEGETTA777 | ¡El tremendo susto que se lleva Vegetta777! 😱 | 7/10 | 313 | ⏳ pendiente |
 
 ## Configuración actual
 
