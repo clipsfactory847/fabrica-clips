@@ -55,6 +55,13 @@
    "titulo": "Canciones que duelen diferente 💔 Edición Baladas",
    "prueba": false,
    "programado": true
+  },
+  {
+   "fecha": "2026-12-26",
+   "estilo": "canciones3d",
+   "titulo": "Canciones que marcaron tu infancia 😭 Edición 2000s",
+   "prueba": false,
+   "programado": true
   }
  ],
  "temas": [
@@ -65,7 +72,8 @@
   "Reggaeton de la vieja escuela",
   "Nostalgia Pop 2010-2015",
   "Himnos del Rock en Español",
-  "Baladas de desamor inolvidables"
+  "Baladas de desamor inolvidables",
+  "Hits Globales de los 2000"
  ],
  "canciones": [
   3339653,
@@ -108,7 +116,13 @@
   13233289,
   5277423,
   797342032,
-  118585062
+  118585062,
+  15587465,
+  15392707,
+  925106,
+  1165301,
+  365067,
+  7706035
  ],
- "ultimo_dia": "2026-12-25"
+ "ultimo_dia": "2026-12-26"
 }
