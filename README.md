@@ -1,18 +1,18 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 26/12/2026 20:09 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 26/12/2026 20:18 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 11 | 147 |
-| 📩 Enviados a tu Telegram | 2 | 24 |
+| 🔎 Clips revisados por la IA | 15 | 151 |
+| 📩 Enviados a tu Telegram | 3 | 25 |
 | ✅ Aprobados | 2 | 13 |
 | ❌ Descartados | 1 | 6 |
 | 🚀 Enviados a publicar | 0 | 9 |
 
-**Pendientes de revisar en Telegram:** 9
+**Pendientes de revisar en Telegram:** 10
 
 ## Últimas rondas automáticas
 
@@ -29,6 +29,7 @@ _Actualizado: 26/12/2026 20:09 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-26 20:04 | paache_ | El tremendo susto de paache_ jugando a Wii Party 😱 | - | 316 | ⏳ pendiente |
 | 2026-12-26 12:09 | Peereira7 | ¡Peereira7 entra en pánico total en Minecraft! 😱 | 7/10 | 3150 | ✅ aprobado |
 | 2026-12-26 12:09 | marinaifx | ¡Marina no se cree lo que le han construido! 😂 | 9/10 | 302 | ❌ descartado |
 | 2026-12-25 20:07 | Peereira7 | ¡Peereira7 explota y luego celebra en Minecraft! 😡🔥 | 9/10 | 302 | ✅ aprobado |
@@ -43,7 +44,6 @@ _Actualizado: 26/12/2026 20:09 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-23 20:04 | Peereira7 | PEEREIRA7 falla el waterdrop y culpa a la versión 🤡 | 8/10 | 1105 | ⏳ pendiente |
 | 2026-12-23 12:04 | VEGETTA777 | ¡Vegetta777 y su ironía al volante! 😂 | 9/10 | 306 | ❌ descartado |
 | 2026-12-22 20:05 | Peereira7 | ¡La ironía de Peereira7 en Minecraft! 😂 | 8/10 | 3041 | ❌ descartado |
-| 2026-12-22 20:05 | agustin51 | El FAIL más absurdo de Agustin51 en Minecraft 💀 | 9/10 | 480 | ❌ descartado |
 
 ## Configuración actual
 
