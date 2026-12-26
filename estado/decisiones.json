@@ -414,9 +414,21 @@
     "AlluringGeniusHeronGivePLZ-grbL8sgY1MQTXMmr": {
       "decision": "descartado",
       "fecha": "2026-12-23 16:32"
+    },
+    "BelovedTawdryStrawberryKreygasm-koi9Uk4nXJXZ3sad": {
+      "decision": "descartado",
+      "fecha": "2026-12-26 12:11"
+    },
+    "UnsightlyFurtiveSardineKreygasm-WVgWf5K3qClcez1t": {
+      "decision": "aprobado",
+      "fecha": "2026-12-26 12:11"
+    },
+    "ColorfulDaintyFloofJonCarnage--ciQ8zz8tZUj-1DF": {
+      "decision": "aprobado",
+      "fecha": "2026-12-26 12:12"
     }
   },
-  "telegram_offset": 495938190,
+  "telegram_offset": 495938198,
   "reintentados": [
     "DeafComfortablePizzaPraiseIt-dLNZKryPccdzHwer",
     "PreciousVenomousKoupreyPipeHype-fYIqv-_bI91THlDG",
@@ -451,7 +463,9 @@
     "2026-12-31T12:30:00.000Z"
   ],
   "pendientes": {
-    "KindSmoggyLampPoooound-XMkGOuVOaK_fQJnL": []
+    "KindSmoggyLampPoooound-XMkGOuVOaK_fQJnL": [],
+    "UnsightlyFurtiveSardineKreygasm-WVgWf5K3qClcez1t": [],
+    "ColorfulDaintyFloofJonCarnage--ciQ8zz8tZUj-1DF": []
   },
   "otras_programadas": [
     "2026-12-20T17:30:00.000Z",
@@ -480,7 +494,10 @@
     495938187,
     495938188,
     495938189,
-    495938190
+    495938190,
+    495938196,
+    495938197,
+    495938198
   ],
   "conflictos_telegram": 0
 }
