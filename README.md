@@ -1,24 +1,24 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 27/12/2026 12:09 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 27/12/2026 12:18 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 4 | 151 |
-| 📩 Enviados a tu Telegram | 1 | 25 |
-| ✅ Aprobados | 2 | 13 |
-| ❌ Descartados | 1 | 6 |
+| 🔎 Clips revisados por la IA | 15 | 162 |
+| 📩 Enviados a tu Telegram | 4 | 28 |
+| ✅ Aprobados | 0 | 13 |
+| ❌ Descartados | 0 | 6 |
 | 🚀 Enviados a publicar | 0 | 9 |
 
-**Pendientes de revisar en Telegram:** 10
+**Pendientes de revisar en Telegram:** 12
 
 ## Últimas rondas automáticas
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-27 12:01 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/52105360462) |
+| ✅ | 2026-12-27 12:01 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/52105360462) |
 | ✅ | 2026-12-26 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/52000940204) |
 | ✅ | 2026-12-26 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/51944671987) |
 | ✅ | 2026-12-25 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/51840307690) |
@@ -29,6 +29,9 @@ _Actualizado: 27/12/2026 12:09 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-27 12:08 | AriGameplays | La inesperada confesión de AriGameplays 😂 | 7/10 | 1882 | ⏳ pendiente |
+| 2026-12-27 12:08 | juansguarnizo | El mejor truco de JuanSGuarnizo para escapar 🚓 | 9/10 | 583 | ⏳ pendiente |
+| 2026-12-27 12:08 | Staryuuki | Staryuuki entra en pánico por culpa del juego 😱 | 8/10 | 301 | ⏳ pendiente |
 | 2026-12-26 20:04 | paache_ | El tremendo susto de paache_ jugando a Wii Party 😱 | - | 316 | ⏳ pendiente |
 | 2026-12-26 12:09 | Peereira7 | ¡Peereira7 entra en pánico total en Minecraft! 😱 | 7/10 | 3150 | ✅ aprobado |
 | 2026-12-26 12:09 | marinaifx | ¡Marina no se cree lo que le han construido! 😂 | 9/10 | 302 | ❌ descartado |
@@ -41,9 +44,6 @@ _Actualizado: 27/12/2026 12:09 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-24 12:13 | Staryuuki | ¡Staryuuki pierde los papeles en GTA VI! 🤬 | 10/10 | 618 | ⏳ pendiente |
 | 2026-12-24 12:13 | IlloJuan | ¡IlloJuan no entiende nada en GTA VI! 🌴 | 9/10 | 442 | ⏳ pendiente |
 | 2026-12-23 20:04 | agustin51 | ¡AGUSTIN51 pierde la cabeza por culpa de PEPE! 🤬 | 9/10 | 688 | ⏳ pendiente |
-| 2026-12-23 20:04 | Peereira7 | PEEREIRA7 falla el waterdrop y culpa a la versión 🤡 | 8/10 | 1105 | ⏳ pendiente |
-| 2026-12-23 12:04 | VEGETTA777 | ¡Vegetta777 y su ironía al volante! 😂 | 9/10 | 306 | ❌ descartado |
-| 2026-12-22 20:05 | Peereira7 | ¡La ironía de Peereira7 en Minecraft! 😂 | 8/10 | 3041 | ❌ descartado |
 
 ## Configuración actual
 
