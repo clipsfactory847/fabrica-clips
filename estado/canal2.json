@@ -62,6 +62,13 @@
    "titulo": "Canciones que marcaron tu infancia 😭 Edición 2000s",
    "prueba": false,
    "programado": true
+  },
+  {
+   "fecha": "2026-12-27",
+   "estilo": "canciones3d",
+   "titulo": "Canciones que pegan diferente 😭 Edición Himnos de los 90",
+   "prueba": false,
+   "programado": true
   }
  ],
  "temas": [
@@ -73,7 +80,8 @@
   "Nostalgia Pop 2010-2015",
   "Himnos del Rock en Español",
   "Baladas de desamor inolvidables",
-  "Hits Globales de los 2000"
+  "Hits Globales de los 2000",
+  "Himnos mundiales de los 90"
  ],
  "canciones": [
   3339653,
@@ -122,7 +130,13 @@
   925106,
   1165301,
   365067,
-  7706035
+  7706035,
+  3133738,
+  540175,
+  13141170,
+  985745702,
+  136334560,
+  980117
  ],
- "ultimo_dia": "2026-12-26"
+ "ultimo_dia": "2026-12-27"
 }
