@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 28/12/2026 12:09 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 28/12/2026 12:18 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 8 | 151 |
-| 📩 Enviados a tu Telegram | 2 | 28 |
+| 🔎 Clips revisados por la IA | 24 | 155 |
+| 📩 Enviados a tu Telegram | 3 | 26 |
 | ✅ Aprobados | 0 | 3 |
 | ❌ Descartados | 0 | 6 |
 | 🚀 Enviados a publicar | 0 | 1 |
@@ -29,6 +29,7 @@ _Actualizado: 28/12/2026 12:09 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-28 12:07 | gorilon | ¡Gorilon casi no lo cuenta! El susto del año en Minecraft 😱 | 10/10 | 857 | ⏳ pendiente |
 | 2026-12-27 20:12 | Staryuuki | ¡Staryuuki pasa el susto de su vida! 😨 | 9/10 | 327 | ⏳ pendiente |
 | 2026-12-27 20:12 | marinaifx | ¡No se esperaba este regalo en Minecraft! 🤣 | 10/10 | 306 | ⏳ pendiente |
 | 2026-12-27 12:08 | AriGameplays | La inesperada confesión de AriGameplays 😂 | 7/10 | 1882 | ⏳ pendiente |
@@ -43,7 +44,6 @@ _Actualizado: 28/12/2026 12:09 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-25 12:03 | Peereira7 | ¡El golem Terminator que arruinó la partida de Peereira7! 💀 | - | 519 | ⏳ pendiente |
 | 2026-12-24 20:03 | Peereira7 | Peereira7 cae a la lava y Agustín NO tiene agua 💀 | 8/10 | 646 | ⏳ pendiente |
 | 2026-12-24 12:13 | ElviraYuki | ElviraYuki y su momento más honesto 💨 | 9/10 | 1687 | ⏳ pendiente |
-| 2026-12-24 12:13 | Staryuuki | ¡Staryuuki pierde los papeles en GTA VI! 🤬 | 10/10 | 618 | ⏳ pendiente |
 
 ## Configuración actual
 
