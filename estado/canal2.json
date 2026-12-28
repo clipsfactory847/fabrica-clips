@@ -69,6 +69,13 @@
    "titulo": "Canciones que pegan diferente 😭 Edición Himnos de los 90",
    "prueba": false,
    "programado": true
+  },
+  {
+   "fecha": "2026-12-28",
+   "estilo": "canciones3d",
+   "titulo": "Canciones que pegan diferente 😭 Edición EDM 2010s",
+   "prueba": false,
+   "programado": true
   }
  ],
  "temas": [
@@ -81,7 +88,8 @@
   "Himnos del Rock en Español",
   "Baladas de desamor inolvidables",
   "Hits Globales de los 2000",
-  "Himnos mundiales de los 90"
+  "Himnos mundiales de los 90",
+  "Nostalgia EDM de los 2010"
  ],
  "canciones": [
   3339653,
@@ -136,7 +144,13 @@
   13141170,
   985745702,
   136334560,
-  980117
+  980117,
+  90726629,
+  129313094,
+  657813082,
+  129310248,
+  129632340,
+  60842359
  ],
- "ultimo_dia": "2026-12-27"
+ "ultimo_dia": "2026-12-28"
 }
