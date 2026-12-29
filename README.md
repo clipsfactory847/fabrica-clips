@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 29/12/2026 12:13 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 29/12/2026 12:31 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 17 | 145 |
-| 📩 Enviados a tu Telegram | 3 | 26 |
+| 🔎 Clips revisados por la IA | 36 | 164 |
+| 📩 Enviados a tu Telegram | 5 | 28 |
 | ✅ Aprobados | 0 | 3 |
 | ❌ Descartados | 0 | 6 |
 | 🚀 Enviados a publicar | 0 | 0 |
@@ -29,6 +29,8 @@ _Actualizado: 29/12/2026 12:13 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-29 12:06 | Dydy | El fail más tonto de Dydy en Minecraft 😂 | 9/10 | 450 | ⏳ pendiente |
+| 2026-12-29 12:06 | Nixokimi | Final inesperado en GTA con Nixokimi 😲 | 8/10 | 451 | ⏳ pendiente |
 | 2026-12-28 20:09 | agustin51 | ¡EL PANICO DE AGUSTIN51 EN MINECRAFT! 😂 | 9/10 | 2952 | ⏳ pendiente |
 | 2026-12-28 20:09 | Zeling | Zeling y su reaccion mas tranquila 😂 | 8/10 | 963 | ⏳ pendiente |
 | 2026-12-28 20:09 | BaityBait | ¡TIERRA TRAGAME! La anecdota de BaityBait 🎂 | 8/10 | 512 | ⏳ pendiente |
@@ -42,8 +44,6 @@ _Actualizado: 29/12/2026 12:13 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-26 12:09 | Peereira7 | ¡Peereira7 entra en pánico total en Minecraft! 😱 | 7/10 | 3150 | ✅ aprobado |
 | 2026-12-26 12:09 | marinaifx | ¡Marina no se cree lo que le han construido! 😂 | 9/10 | 302 | ❌ descartado |
 | 2026-12-25 20:07 | Peereira7 | ¡Peereira7 explota y luego celebra en Minecraft! 😡🔥 | 9/10 | 302 | ✅ aprobado |
-| 2026-12-25 20:07 | MenosTrece | MenosTrece y el chiste de la naranja en GTA VI 🍊😂 | 8/10 | 305 | ⏳ pendiente |
-| 2026-12-25 20:07 | MissaSinfonia | ¡MissaSinfonia y su perturbadora build en Minecraft! 💀 | 8/10 | 333 | ⏳ pendiente |
 
 ## Configuración actual
 
