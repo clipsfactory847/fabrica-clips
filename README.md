@@ -1,24 +1,24 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 29/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 29/12/2026 20:18 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 36 | 164 |
-| 📩 Enviados a tu Telegram | 5 | 28 |
+| 🔎 Clips revisados por la IA | 40 | 171 |
+| 📩 Enviados a tu Telegram | 3 | 26 |
 | ✅ Aprobados | 0 | 3 |
 | ❌ Descartados | 0 | 6 |
 | 🚀 Enviados a publicar | 0 | 0 |
 
-**Pendientes de revisar en Telegram:** 12
+**Pendientes de revisar en Telegram:** 13
 
 ## Últimas rondas automáticas
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2026-12-29 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/52602324736) |
+| ✅ | 2026-12-29 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/52602324736) |
 | ✅ | 2026-12-29 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/52516072827) |
 | ✅ | 2026-12-28 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/52374377763) |
 | ✅ | 2026-12-28 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/52290532191) |
@@ -29,6 +29,7 @@ _Actualizado: 29/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-29 20:05 | Peereira7 | La discusión viral de @Peereira7: ¡Mides 1.60! 😂 | 10/10 | 708 | ⏳ pendiente |
 | 2026-12-29 12:06 | Dydy | El fail más tonto de Dydy en Minecraft 😂 | 9/10 | 450 | ⏳ pendiente |
 | 2026-12-29 12:06 | Nixokimi | Final inesperado en GTA con Nixokimi 😲 | 8/10 | 451 | ⏳ pendiente |
 | 2026-12-28 20:09 | agustin51 | ¡EL PANICO DE AGUSTIN51 EN MINECRAFT! 😂 | 9/10 | 2952 | ⏳ pendiente |
@@ -43,7 +44,6 @@ _Actualizado: 29/12/2026 20:01 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-26 20:04 | paache_ | El tremendo susto de paache_ jugando a Wii Party 😱 | - | 316 | ⏳ pendiente |
 | 2026-12-26 12:09 | Peereira7 | ¡Peereira7 entra en pánico total en Minecraft! 😱 | 7/10 | 3150 | ✅ aprobado |
 | 2026-12-26 12:09 | marinaifx | ¡Marina no se cree lo que le han construido! 😂 | 9/10 | 302 | ❌ descartado |
-| 2026-12-25 20:07 | Peereira7 | ¡Peereira7 explota y luego celebra en Minecraft! 😡🔥 | 9/10 | 302 | ✅ aprobado |
 
 ## Configuración actual
 
