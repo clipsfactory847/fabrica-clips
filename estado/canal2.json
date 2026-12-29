@@ -76,6 +76,13 @@
    "titulo": "Canciones que pegan diferente 😭 Edición EDM 2010s",
    "prueba": false,
    "programado": true
+  },
+  {
+   "fecha": "2026-12-29",
+   "estilo": "canciones3d",
+   "titulo": "Canciones que pegan diferente 😭 Edición Leyendas",
+   "prueba": false,
+   "programado": true
   }
  ],
  "temas": [
@@ -89,7 +96,8 @@
   "Baladas de desamor inolvidables",
   "Hits Globales de los 2000",
   "Himnos mundiales de los 90",
-  "Nostalgia EDM de los 2010"
+  "Nostalgia EDM de los 2010",
+  "Clásicos Atemporales en Inglés"
  ],
  "canciones": [
   3339653,
@@ -150,7 +158,13 @@
   657813082,
   129310248,
   129632340,
-  60842359
+  60842359,
+  72194071,
+  2525864,
+  432951302,
+  518458172,
+  911445762,
+  675818
  ],
- "ultimo_dia": "2026-12-28"
+ "ultimo_dia": "2026-12-29"
 }
