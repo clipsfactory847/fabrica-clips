@@ -1,18 +1,18 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 30/12/2026 20:18 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 30/12/2026 20:28 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 10 | 159 |
-| 📩 Enviados a tu Telegram | 1 | 24 |
+| 🔎 Clips revisados por la IA | 27 | 176 |
+| 📩 Enviados a tu Telegram | 4 | 27 |
 | ✅ Aprobados | 0 | 2 |
 | ❌ Descartados | 0 | 1 |
 | 🚀 Enviados a publicar | 0 | 0 |
 
-**Pendientes de revisar en Telegram:** 14
+**Pendientes de revisar en Telegram:** 15
 
 ## Últimas rondas automáticas
 
@@ -29,6 +29,9 @@ _Actualizado: 30/12/2026 20:18 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-30 20:14 | Peereira7 | ¡Peereira7 no aguanta más! 😂 | 9/10 | 2940 | ⏳ pendiente |
+| 2026-12-30 20:14 | agustin51 | La muerte de Magus con Agustin51 😱 | 8/10 | 816 | ⏳ pendiente |
+| 2026-12-30 20:14 | Peereira7 | La confesión más loca de Peereira7 🤣 | 8/10 | 325 | ⏳ pendiente |
 | 2026-12-30 12:04 | ElMariana | ¡El peor regalo de ElMariana! 📚 | 9/10 | 906 | ⏳ pendiente |
 | 2026-12-29 20:05 | Peereira7 | La discusión viral de @Peereira7: ¡Mides 1.60! 😂 | 10/10 | 708 | ⏳ pendiente |
 | 2026-12-29 12:06 | Dydy | El fail más tonto de Dydy en Minecraft 😂 | 9/10 | 450 | ⏳ pendiente |
@@ -41,9 +44,6 @@ _Actualizado: 30/12/2026 20:18 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-27 20:12 | marinaifx | ¡No se esperaba este regalo en Minecraft! 🤣 | 10/10 | 306 | ⏳ pendiente |
 | 2026-12-27 12:08 | AriGameplays | La inesperada confesión de AriGameplays 😂 | 7/10 | 1882 | ⏳ pendiente |
 | 2026-12-27 12:08 | juansguarnizo | El mejor truco de JuanSGuarnizo para escapar 🚓 | 9/10 | 583 | ⏳ pendiente |
-| 2026-12-27 12:08 | Staryuuki | Staryuuki entra en pánico por culpa del juego 😱 | 8/10 | 301 | ⏳ pendiente |
-| 2026-12-26 20:04 | paache_ | El tremendo susto de paache_ jugando a Wii Party 😱 | - | 316 | ⏳ pendiente |
-| 2026-12-26 12:09 | Peereira7 | ¡Peereira7 entra en pánico total en Minecraft! 😱 | 7/10 | 3150 | ✅ aprobado |
 
 ## Configuración actual
 
