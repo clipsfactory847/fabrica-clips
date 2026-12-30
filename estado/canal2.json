@@ -83,6 +83,13 @@
    "titulo": "Canciones que pegan diferente 😭 Edición Leyendas",
    "prueba": false,
    "programado": true
+  },
+  {
+   "fecha": "2026-12-30",
+   "estilo": "canciones3d",
+   "titulo": "Canciones de Telenovelas que pegan diferente 😭📺",
+   "prueba": false,
+   "programado": true
   }
  ],
  "temas": [
@@ -97,7 +104,8 @@
   "Hits Globales de los 2000",
   "Himnos mundiales de los 90",
   "Nostalgia EDM de los 2010",
-  "Clásicos Atemporales en Inglés"
+  "Clásicos Atemporales en Inglés",
+  "Himnos de Telenovelas Icónicas"
  ],
  "canciones": [
   3339653,
@@ -164,7 +172,13 @@
   432951302,
   518458172,
   911445762,
-  675818
+  675818,
+  13239960,
+  3927801721,
+  3265581521,
+  2096068647,
+  1249368612,
+  1065541812
  ],
- "ultimo_dia": "2026-12-29"
+ "ultimo_dia": "2026-12-30"
 }
