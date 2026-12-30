@@ -1,18 +1,18 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 30/12/2026 12:18 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 30/12/2026 12:28 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 21 | 163 |
-| 📩 Enviados a tu Telegram | 1 | 25 |
+| 🔎 Clips revisados por la IA | 31 | 173 |
+| 📩 Enviados a tu Telegram | 2 | 26 |
 | ✅ Aprobados | 0 | 2 |
 | ❌ Descartados | 0 | 2 |
 | 🚀 Enviados a publicar | 0 | 0 |
 
-**Pendientes de revisar en Telegram:** 13
+**Pendientes de revisar en Telegram:** 14
 
 ## Últimas rondas automáticas
 
@@ -29,6 +29,7 @@ _Actualizado: 30/12/2026 12:18 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-30 12:04 | ElMariana | ¡El peor regalo de ElMariana! 📚 | 9/10 | 906 | ⏳ pendiente |
 | 2026-12-29 20:05 | Peereira7 | La discusión viral de @Peereira7: ¡Mides 1.60! 😂 | 10/10 | 708 | ⏳ pendiente |
 | 2026-12-29 12:06 | Dydy | El fail más tonto de Dydy en Minecraft 😂 | 9/10 | 450 | ⏳ pendiente |
 | 2026-12-29 12:06 | Nixokimi | Final inesperado en GTA con Nixokimi 😲 | 8/10 | 451 | ⏳ pendiente |
@@ -43,7 +44,6 @@ _Actualizado: 30/12/2026 12:18 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-27 12:08 | Staryuuki | Staryuuki entra en pánico por culpa del juego 😱 | 8/10 | 301 | ⏳ pendiente |
 | 2026-12-26 20:04 | paache_ | El tremendo susto de paache_ jugando a Wii Party 😱 | - | 316 | ⏳ pendiente |
 | 2026-12-26 12:09 | Peereira7 | ¡Peereira7 entra en pánico total en Minecraft! 😱 | 7/10 | 3150 | ✅ aprobado |
-| 2026-12-26 12:09 | marinaifx | ¡Marina no se cree lo que le han construido! 😂 | 9/10 | 302 | ❌ descartado |
 
 ## Configuración actual
 
