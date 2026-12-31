@@ -90,6 +90,13 @@
    "titulo": "Canciones de Telenovelas que pegan diferente 😭📺",
    "prueba": false,
    "programado": true
+  },
+  {
+   "fecha": "2026-12-31",
+   "estilo": "canciones3d",
+   "titulo": "Canciones de 2016 que pegan diferente 😭",
+   "prueba": false,
+   "programado": true
   }
  ],
  "temas": [
@@ -105,7 +112,8 @@
   "Himnos mundiales de los 90",
   "Nostalgia EDM de los 2010",
   "Clásicos Atemporales en Inglés",
-  "Himnos de Telenovelas Icónicas"
+  "Himnos de Telenovelas Icónicas",
+  "Nostalgia Musical del 2016"
  ],
  "canciones": [
   3339653,
@@ -178,7 +186,13 @@
   3265581521,
   2096068647,
   1249368612,
-  1065541812
+  1065541812,
+  351594981,
+  131742260,
+  124603270,
+  99976952,
+  121239412,
+  112662368
  ],
- "ultimo_dia": "2026-12-30"
+ "ultimo_dia": "2026-12-31"
 }
