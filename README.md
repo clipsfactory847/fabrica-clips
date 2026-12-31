@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 31/12/2026 12:09 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 31/12/2026 12:18 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 17 | 176 |
-| 📩 Enviados a tu Telegram | 3 | 27 |
+| 🔎 Clips revisados por la IA | 24 | 161 |
+| 📩 Enviados a tu Telegram | 5 | 26 |
 | ✅ Aprobados | 0 | 2 |
 | ❌ Descartados | 0 | 1 |
 | 🚀 Enviados a publicar | 0 | 0 |
@@ -29,6 +29,8 @@ _Actualizado: 31/12/2026 12:09 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-31 12:04 | DanielaAzuaje_ | Daniela Azuaje y el poema de la cabra 🐐 | 8/10 | 477 | ⏳ pendiente |
+| 2026-12-31 12:04 | rivers_gg | Rivers no sabe usar un horno y pasa esto 😱 | 9/10 | 341 | ⏳ pendiente |
 | 2026-12-30 20:14 | Peereira7 | ¡Peereira7 no aguanta más! 😂 | 9/10 | 2940 | ⏳ pendiente |
 | 2026-12-30 20:14 | agustin51 | La muerte de Magus con Agustin51 😱 | 8/10 | 816 | ⏳ pendiente |
 | 2026-12-30 20:14 | Peereira7 | La confesión más loca de Peereira7 🤣 | 8/10 | 325 | ⏳ pendiente |
@@ -42,8 +44,6 @@ _Actualizado: 31/12/2026 12:09 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-28 12:07 | gorilon | ¡Gorilon casi no lo cuenta! El susto del año en Minecraft 😱 | 10/10 | 857 | ⏳ pendiente |
 | 2026-12-27 20:12 | Staryuuki | ¡Staryuuki pasa el susto de su vida! 😨 | 9/10 | 327 | ⏳ pendiente |
 | 2026-12-27 20:12 | marinaifx | ¡No se esperaba este regalo en Minecraft! 🤣 | 10/10 | 306 | ⏳ pendiente |
-| 2026-12-27 12:08 | AriGameplays | La inesperada confesión de AriGameplays 😂 | 7/10 | 1882 | ⏳ pendiente |
-| 2026-12-27 12:08 | juansguarnizo | El mejor truco de JuanSGuarnizo para escapar 🚓 | 9/10 | 583 | ⏳ pendiente |
 
 ## Configuración actual
 
