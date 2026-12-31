@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 31/12/2026 20:09 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 31/12/2026 20:18 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 23 | 153 |
-| 📩 Enviados a tu Telegram | 5 | 25 |
+| 🔎 Clips revisados por la IA | 17 | 163 |
+| 📩 Enviados a tu Telegram | 3 | 26 |
 | ✅ Aprobados | 5 | 7 |
 | ❌ Descartados | 2 | 3 |
 | 🚀 Enviados a publicar | 0 | 0 |
@@ -29,6 +29,7 @@ _Actualizado: 31/12/2026 20:09 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2026-12-31 20:03 | agustin51 | ¡Agustin51 la lía en directo y ni se entera! 😂 | 7/10 | 1068 | ⏳ pendiente |
 | 2026-12-31 12:04 | DanielaAzuaje_ | Daniela Azuaje y el poema de la cabra 🐐 | 8/10 | 477 | ⏳ pendiente |
 | 2026-12-31 12:04 | rivers_gg | Rivers no sabe usar un horno y pasa esto 😱 | 9/10 | 341 | ⏳ pendiente |
 | 2026-12-30 20:14 | Peereira7 | ¡Peereira7 no aguanta más! 😂 | 9/10 | 2940 | ⏳ pendiente |
@@ -43,7 +44,6 @@ _Actualizado: 31/12/2026 20:09 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-28 20:09 | BaityBait | ¡TIERRA TRAGAME! La anecdota de BaityBait 🎂 | 8/10 | 512 | ❌ descartado |
 | 2026-12-28 12:07 | gorilon | ¡Gorilon casi no lo cuenta! El susto del año en Minecraft 😱 | 10/10 | 857 | ⏳ pendiente |
 | 2026-12-27 20:12 | Staryuuki | ¡Staryuuki pasa el susto de su vida! 😨 | 9/10 | 327 | ⏳ pendiente |
-| 2026-12-27 20:12 | marinaifx | ¡No se esperaba este regalo en Minecraft! 🤣 | 10/10 | 306 | ⏳ pendiente |
 
 ## Configuración actual
 
