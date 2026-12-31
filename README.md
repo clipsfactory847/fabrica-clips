@@ -1,6 +1,6 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 31/12/2026 12:39 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 31/12/2026 12:48 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
@@ -8,11 +8,11 @@ _Actualizado: 31/12/2026 12:39 UTC · se actualiza solo cada pocos minutos_
 |---|---|---|
 | 🔎 Clips revisados por la IA | 24 | 161 |
 | 📩 Enviados a tu Telegram | 5 | 26 |
-| ✅ Aprobados | 0 | 2 |
-| ❌ Descartados | 0 | 1 |
+| ✅ Aprobados | 5 | 7 |
+| ❌ Descartados | 2 | 3 |
 | 🚀 Enviados a publicar | 0 | 0 |
 
-**Pendientes de revisar en Telegram:** 15
+**Pendientes de revisar en Telegram:** 8
 
 ## Últimas rondas automáticas
 
@@ -34,13 +34,13 @@ _Actualizado: 31/12/2026 12:39 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-30 20:14 | Peereira7 | ¡Peereira7 no aguanta más! 😂 | 9/10 | 2940 | ⏳ pendiente |
 | 2026-12-30 20:14 | agustin51 | La muerte de Magus con Agustin51 😱 | 8/10 | 816 | ⏳ pendiente |
 | 2026-12-30 20:14 | Peereira7 | La confesión más loca de Peereira7 🤣 | 8/10 | 325 | ⏳ pendiente |
-| 2026-12-30 12:04 | ElMariana | ¡El peor regalo de ElMariana! 📚 | 9/10 | 906 | ⏳ pendiente |
-| 2026-12-29 20:05 | Peereira7 | La discusión viral de @Peereira7: ¡Mides 1.60! 😂 | 10/10 | 708 | ⏳ pendiente |
-| 2026-12-29 12:06 | Dydy | El fail más tonto de Dydy en Minecraft 😂 | 9/10 | 450 | ⏳ pendiente |
-| 2026-12-29 12:06 | Nixokimi | Final inesperado en GTA con Nixokimi 😲 | 8/10 | 451 | ⏳ pendiente |
-| 2026-12-28 20:09 | agustin51 | ¡EL PANICO DE AGUSTIN51 EN MINECRAFT! 😂 | 9/10 | 2952 | ⏳ pendiente |
-| 2026-12-28 20:09 | Zeling | Zeling y su reaccion mas tranquila 😂 | 8/10 | 963 | ⏳ pendiente |
-| 2026-12-28 20:09 | BaityBait | ¡TIERRA TRAGAME! La anecdota de BaityBait 🎂 | 8/10 | 512 | ⏳ pendiente |
+| 2026-12-30 12:04 | ElMariana | ¡El peor regalo de ElMariana! 📚 | 9/10 | 906 | ❌ descartado |
+| 2026-12-29 20:05 | Peereira7 | La discusión viral de @Peereira7: ¡Mides 1.60! 😂 | 10/10 | 708 | ✅ aprobado |
+| 2026-12-29 12:06 | Dydy | El fail más tonto de Dydy en Minecraft 😂 | 9/10 | 450 | ✅ aprobado |
+| 2026-12-29 12:06 | Nixokimi | Final inesperado en GTA con Nixokimi 😲 | 8/10 | 451 | ✅ aprobado |
+| 2026-12-28 20:09 | agustin51 | ¡EL PANICO DE AGUSTIN51 EN MINECRAFT! 😂 | 9/10 | 2952 | ✅ aprobado |
+| 2026-12-28 20:09 | Zeling | Zeling y su reaccion mas tranquila 😂 | 8/10 | 963 | ✅ aprobado |
+| 2026-12-28 20:09 | BaityBait | ¡TIERRA TRAGAME! La anecdota de BaityBait 🎂 | 8/10 | 512 | ❌ descartado |
 | 2026-12-28 12:07 | gorilon | ¡Gorilon casi no lo cuenta! El susto del año en Minecraft 😱 | 10/10 | 857 | ⏳ pendiente |
 | 2026-12-27 20:12 | Staryuuki | ¡Staryuuki pasa el susto de su vida! 😨 | 9/10 | 327 | ⏳ pendiente |
 | 2026-12-27 20:12 | marinaifx | ¡No se esperaba este regalo en Minecraft! 🤣 | 10/10 | 306 | ⏳ pendiente |

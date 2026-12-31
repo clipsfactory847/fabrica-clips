@@ -426,9 +426,37 @@
     "ColorfulDaintyFloofJonCarnage--ciQ8zz8tZUj-1DF": {
       "decision": "aprobado",
       "fecha": "2026-12-26 12:12"
+    },
+    "LaconicFairKoupreyUncleNox-Hb8cIR78OZmK41NX": {
+      "decision": "aprobado",
+      "fecha": "2026-12-31 12:42"
+    },
+    "HelplessGrossPieAMPEnergy-NSdKjOuzYKuAKMlo": {
+      "decision": "aprobado",
+      "fecha": "2026-12-31 12:42"
+    },
+    "FancyDarlingMonkeyNotLikeThis-wwhZv5B_KhK1rqLy": {
+      "decision": "descartado",
+      "fecha": "2026-12-31 12:42"
+    },
+    "WrongPrettyYamCharlieBitMe-cztb-KX2Z1k5S6Lu": {
+      "decision": "aprobado",
+      "fecha": "2026-12-31 12:43"
+    },
+    "SpinelessBoldDaikonKappaWealth-2ExubWB36a-Y-S_c": {
+      "decision": "aprobado",
+      "fecha": "2026-12-31 12:43"
+    },
+    "AlertPricklyDonkeyLeeroyJenkins-Q6QOQ6JwwCB84rTs": {
+      "decision": "aprobado",
+      "fecha": "2026-12-31 12:43"
+    },
+    "IntelligentResoluteDugongHotPokket-J_N66rf-f13E56Lb": {
+      "decision": "descartado",
+      "fecha": "2026-12-31 12:43"
     }
   },
-  "telegram_offset": 495938198,
+  "telegram_offset": 495938205,
   "reintentados": [
     "DeafComfortablePizzaPraiseIt-dLNZKryPccdzHwer",
     "PreciousVenomousKoupreyPipeHype-fYIqv-_bI91THlDG",
@@ -465,7 +493,12 @@
   "pendientes": {
     "KindSmoggyLampPoooound-XMkGOuVOaK_fQJnL": [],
     "UnsightlyFurtiveSardineKreygasm-WVgWf5K3qClcez1t": [],
-    "ColorfulDaintyFloofJonCarnage--ciQ8zz8tZUj-1DF": []
+    "ColorfulDaintyFloofJonCarnage--ciQ8zz8tZUj-1DF": [],
+    "LaconicFairKoupreyUncleNox-Hb8cIR78OZmK41NX": [],
+    "HelplessGrossPieAMPEnergy-NSdKjOuzYKuAKMlo": [],
+    "WrongPrettyYamCharlieBitMe-cztb-KX2Z1k5S6Lu": [],
+    "SpinelessBoldDaikonKappaWealth-2ExubWB36a-Y-S_c": [],
+    "AlertPricklyDonkeyLeeroyJenkins-Q6QOQ6JwwCB84rTs": []
   },
   "otras_programadas": [
     "2026-12-20T17:30:00.000Z",
@@ -497,7 +530,14 @@
     495938190,
     495938196,
     495938197,
-    495938198
+    495938198,
+    495938199,
+    495938200,
+    495938201,
+    495938202,
+    495938203,
+    495938204,
+    495938205
   ],
   "conflictos_telegram": 0
 }
