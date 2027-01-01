@@ -1,13 +1,13 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 01/01/2027 12:18 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 01/01/2027 12:28 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 10 | 160 |
-| 📩 Enviados a tu Telegram | 1 | 25 |
+| 🔎 Clips revisados por la IA | 18 | 168 |
+| 📩 Enviados a tu Telegram | 3 | 27 |
 | ✅ Aprobados | 5 | 7 |
 | ❌ Descartados | 2 | 3 |
 | 🚀 Enviados a publicar | 0 | 0 |
@@ -29,6 +29,8 @@ _Actualizado: 01/01/2027 12:18 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2027-01-01 12:10 | ElMariana | El extraño ritual de ElMariana 💀 | 8/10 | 1449 | ⏳ pendiente |
+| 2027-01-01 12:10 | amablitz | ¡Amablitz pide un héroe en Fortnite! 😂 | 8/10 | 440 | ⏳ pendiente |
 | 2026-12-31 20:03 | agustin51 | ¡Agustin51 la lía en directo y ni se entera! 😂 | 7/10 | 1068 | ⏳ pendiente |
 | 2026-12-31 12:04 | DanielaAzuaje_ | Daniela Azuaje y el poema de la cabra 🐐 | 8/10 | 477 | ⏳ pendiente |
 | 2026-12-31 12:04 | rivers_gg | Rivers no sabe usar un horno y pasa esto 😱 | 9/10 | 341 | ⏳ pendiente |
@@ -42,8 +44,6 @@ _Actualizado: 01/01/2027 12:18 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-28 20:09 | agustin51 | ¡EL PANICO DE AGUSTIN51 EN MINECRAFT! 😂 | 9/10 | 2952 | ✅ aprobado |
 | 2026-12-28 20:09 | Zeling | Zeling y su reaccion mas tranquila 😂 | 8/10 | 963 | ✅ aprobado |
 | 2026-12-28 20:09 | BaityBait | ¡TIERRA TRAGAME! La anecdota de BaityBait 🎂 | 8/10 | 512 | ❌ descartado |
-| 2026-12-28 12:07 | gorilon | ¡Gorilon casi no lo cuenta! El susto del año en Minecraft 😱 | 10/10 | 857 | ⏳ pendiente |
-| 2026-12-27 20:12 | Staryuuki | ¡Staryuuki pasa el susto de su vida! 😨 | 9/10 | 327 | ⏳ pendiente |
 
 ## Configuración actual
 
