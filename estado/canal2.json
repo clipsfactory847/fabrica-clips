@@ -97,6 +97,13 @@
    "titulo": "Canciones de 2016 que pegan diferente 😭",
    "prueba": false,
    "programado": true
+  },
+  {
+   "fecha": "2027-01-01",
+   "estilo": "canciones3d",
+   "titulo": "Canciones que pegan diferente 😭 Edición Baladas de Oro",
+   "prueba": false,
+   "programado": true
   }
  ],
  "temas": [
@@ -113,7 +120,8 @@
   "Nostalgia EDM de los 2010",
   "Clásicos Atemporales en Inglés",
   "Himnos de Telenovelas Icónicas",
-  "Nostalgia Musical del 2016"
+  "Nostalgia Musical del 2016",
+  "Baladas épicas inolvidables"
  ],
  "canciones": [
   3339653,
@@ -192,7 +200,13 @@
   124603270,
   99976952,
   121239412,
-  112662368
+  112662368,
+  683846,
+  3359659,
+  966297,
+  13248020,
+  14496771,
+  760199
  ],
- "ultimo_dia": "2026-12-31"
+ "ultimo_dia": "2027-01-01"
 }
