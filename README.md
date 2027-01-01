@@ -1,18 +1,18 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 01/01/2027 20:09 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 01/01/2027 20:18 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 8 | 159 |
-| 📩 Enviados a tu Telegram | 2 | 24 |
+| 🔎 Clips revisados por la IA | 10 | 161 |
+| 📩 Enviados a tu Telegram | 3 | 25 |
 | ✅ Aprobados | 0 | 7 |
 | ❌ Descartados | 0 | 3 |
 | 🚀 Enviados a publicar | 0 | 0 |
 
-**Pendientes de revisar en Telegram:** 8
+**Pendientes de revisar en Telegram:** 9
 
 ## Últimas rondas automáticas
 
@@ -29,6 +29,7 @@ _Actualizado: 01/01/2027 20:09 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2027-01-01 20:02 | VEGETTA777 | VEGETTA777 cuenta la historia médica más surrealista de Twitch 😂 | 8/10 | 328 | ⏳ pendiente |
 | 2027-01-01 12:10 | ElMariana | El extraño ritual de ElMariana 💀 | 8/10 | 1449 | ⏳ pendiente |
 | 2027-01-01 12:10 | amablitz | ¡Amablitz pide un héroe en Fortnite! 😂 | 8/10 | 440 | ⏳ pendiente |
 | 2026-12-31 20:03 | agustin51 | ¡Agustin51 la lía en directo y ni se entera! 😂 | 7/10 | 1068 | ⏳ pendiente |
@@ -43,7 +44,6 @@ _Actualizado: 01/01/2027 20:09 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-29 12:06 | Nixokimi | Final inesperado en GTA con Nixokimi 😲 | 8/10 | 451 | ✅ aprobado |
 | 2026-12-28 20:09 | agustin51 | ¡EL PANICO DE AGUSTIN51 EN MINECRAFT! 😂 | 9/10 | 2952 | ✅ aprobado |
 | 2026-12-28 20:09 | Zeling | Zeling y su reaccion mas tranquila 😂 | 8/10 | 963 | ✅ aprobado |
-| 2026-12-28 20:09 | BaityBait | ¡TIERRA TRAGAME! La anecdota de BaityBait 🎂 | 8/10 | 512 | ❌ descartado |
 
 ## Configuración actual
 
