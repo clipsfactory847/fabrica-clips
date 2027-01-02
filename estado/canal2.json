@@ -104,6 +104,13 @@
    "titulo": "Canciones que pegan diferente 😭 Edición Baladas de Oro",
    "prueba": false,
    "programado": true
+  },
+  {
+   "fecha": "2027-01-02",
+   "estilo": "canciones3d",
+   "titulo": "Canciones de tu infancia que pegan diferente 😭 Disney",
+   "prueba": false,
+   "programado": true
   }
  ],
  "temas": [
@@ -121,7 +128,8 @@
   "Clásicos Atemporales en Inglés",
   "Himnos de Telenovelas Icónicas",
   "Nostalgia Musical del 2016",
-  "Baladas épicas inolvidables"
+  "Baladas épicas inolvidables",
+  "Nostalgia Disney Inolvidable"
  ],
  "canciones": [
   3339653,
@@ -206,7 +214,13 @@
   966297,
   13248020,
   14496771,
-  760199
+  760199,
+  "it1702595885",
+  "it1624897806",
+  "it1624897102",
+  "it1469110375",
+  74934275,
+  419915852
  ],
- "ultimo_dia": "2027-01-01"
+ "ultimo_dia": "2027-01-02"
 }
