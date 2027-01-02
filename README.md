@@ -1,24 +1,24 @@
 # 🎬 Clipéalo · Panel de control
 
-_Actualizado: 02/01/2027 12:09 UTC · se actualiza solo cada pocos minutos_
+_Actualizado: 02/01/2027 12:18 UTC · se actualiza solo cada pocos minutos_
 
 ## Resumen
 
 | | Últimas 24 h | Últimos 7 días |
 |---|---|---|
-| 🔎 Clips revisados por la IA | 10 | 150 |
-| 📩 Enviados a tu Telegram | 3 | 23 |
-| ✅ Aprobados | 0 | 7 |
-| ❌ Descartados | 0 | 3 |
+| 🔎 Clips revisados por la IA | 13 | 161 |
+| 📩 Enviados a tu Telegram | 2 | 24 |
+| ✅ Aprobados | 0 | 5 |
+| ❌ Descartados | 0 | 2 |
 | 🚀 Enviados a publicar | 0 | 0 |
 
-**Pendientes de revisar en Telegram:** 9
+**Pendientes de revisar en Telegram:** 10
 
 ## Últimas rondas automáticas
 
 | Estado | Cuándo (UTC) | Detalle |
 |---|---|---|
-| ⏳ | 2027-01-02 12:01 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/53294394434) |
+| ✅ | 2027-01-02 12:01 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/53294394434) |
 | ✅ | 2027-01-01 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/53191811252) |
 | ✅ | 2027-01-01 12:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/53135480787) |
 | ✅ | 2026-12-31 20:00 | [ver](https://github.com/clipsfactory847/fabrica-clips/actions/runs/53029737295) |
@@ -29,6 +29,7 @@ _Actualizado: 02/01/2027 12:09 UTC · se actualiza solo cada pocos minutos_
 
 | Fecha (UTC) | Streamer | Título | Nota | Vistas Twitch | Estado |
 |---|---|---|---|---|---|
+| 2027-01-02 12:08 | skain | El tremendo susto de @skain en directo 😱 | 8/10 | 457 | ⏳ pendiente |
 | 2027-01-01 20:02 | VEGETTA777 | VEGETTA777 cuenta la historia médica más surrealista de Twitch 😂 | 8/10 | 328 | ⏳ pendiente |
 | 2027-01-01 12:10 | ElMariana | El extraño ritual de ElMariana 💀 | 8/10 | 1449 | ⏳ pendiente |
 | 2027-01-01 12:10 | amablitz | ¡Amablitz pide un héroe en Fortnite! 😂 | 8/10 | 440 | ⏳ pendiente |
@@ -43,7 +44,6 @@ _Actualizado: 02/01/2027 12:09 UTC · se actualiza solo cada pocos minutos_
 | 2026-12-29 12:06 | Dydy | El fail más tonto de Dydy en Minecraft 😂 | 9/10 | 450 | ✅ aprobado |
 | 2026-12-29 12:06 | Nixokimi | Final inesperado en GTA con Nixokimi 😲 | 8/10 | 451 | ✅ aprobado |
 | 2026-12-28 20:09 | agustin51 | ¡EL PANICO DE AGUSTIN51 EN MINECRAFT! 😂 | 9/10 | 2952 | ✅ aprobado |
-| 2026-12-28 20:09 | Zeling | Zeling y su reaccion mas tranquila 😂 | 8/10 | 963 | ✅ aprobado |
 
 ## Configuración actual
 
